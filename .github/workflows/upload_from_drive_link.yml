@@ -1,0 +1,173 @@
+name: Upload to YouTube from Drive Folder Link
+
+on:
+  workflow_dispatch:
+    inputs:
+      drive_folder_url:
+        description: "Google Drive folder link or ID (single channel folder OR round parent folder)"
+        required: true
+      channel:
+        description: "auto (detect from Drive) | all | single (e.g. desktech) | comma-separated (e.g. homelab,gearlab)"
+        required: true
+        default: "auto"
+      schedule_mode:
+        description: "Upload visibility / schedule mode"
+        required: true
+        type: choice
+        default: "auto_schedule"
+        options:
+          - auto_schedule
+          - private
+          - unlisted
+          - public
+      publish_at_utc:
+        description: "Optional exact UTC timestamp (YYYY-MM-DDTHH:MM:SSZ) — overrides schedule_mode"
+        required: false
+        default: ""
+      round_fallback:
+        description: "Optional queue/<round> fallback for missing metadata (e.g. round14_ready)"
+        required: false
+        default: ""
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    outputs:
+      channels: ${{ steps.inspect.outputs.channels }}
+      folder_map: ${{ steps.inspect.outputs.folder_map }}
+    steps:
+      - name: Checkout scripts
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Google Drive API dependencies
+        run: pip install -q google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+      - id: inspect
+        name: Resolve Google Drive folder link
+        env:
+          DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
+          DRIVE_FOLDER_URL: ${{ github.event.inputs.drive_folder_url }}
+          TARGET_CHANNEL: ${{ github.event.inputs.channel }}
+        run: |
+          python scripts/download_drive_link.py \
+            --channel "$TARGET_CHANNEL" \
+            --inspect-only \
+            --github-output "$GITHUB_OUTPUT"
+
+  upload:
+    needs: resolve
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: ${{ fromJson(needs.resolve.outputs.channels) }}
+    steps:
+      - name: Checkout repository scripts and config
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Drive and YouTube API dependencies
+        run: pip install -q google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+      - name: Fetch rendered video & metadata from Drive link
+        env:
+          DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
+          FOLDER_MAP_JSON: ${{ needs.resolve.outputs.folder_map }}
+          CH: ${{ matrix.channel }}
+        run: |
+          python -c "
+          import json, os, subprocess, sys
+          fmap = json.loads(os.environ['FOLDER_MAP_JSON'])
+          fid = fmap[os.environ['CH']]
+          subprocess.run([sys.executable, 'scripts/download_drive_link.py', '--drive-url', fid, '--channel', os.environ['CH']], check=True)
+          "
+
+      - name: Optional metadata fallback & verify bundle
+        env:
+          ROUND_FALLBACK: ${{ github.event.inputs.round_fallback }}
+          CH: ${{ matrix.channel }}
+        run: |
+          python -c "
+          import os, pathlib, re, shutil, subprocess
+          ch = os.environ['CH']
+          fb = os.environ.get('ROUND_FALLBACK', '').strip()
+          if fb:
+              if not re.fullmatch(r'[A-Za-z0-9_-]+', fb):
+                  raise SystemExit(f'Invalid round_fallback folder name: {fb}')
+              subprocess.run(['git', 'sparse-checkout', 'add', f'queue/{fb}/{ch}'], check=False)
+              src = pathlib.Path('queue') / fb / ch
+              if not pathlib.Path('products.json').is_file() and (src / 'products.json').is_file():
+                  shutil.copy2(src / 'products.json', 'products.json')
+              pathlib.Path('output').mkdir(exist_ok=True)
+              for fn in ('script.json', 'shorts_meta.json', 'youtube_seo_and_description.md', 'thumbnail.jpg'):
+                  if not (pathlib.Path('output') / fn).is_file() and (src / 'output' / fn).is_file():
+                      shutil.copy2(src / 'output' / fn, pathlib.Path('output') / fn)
+          video = pathlib.Path('output/final_review_video.mp4')
+          seo = pathlib.Path('output/youtube_seo_and_description.md')
+          if not video.is_file():
+              raise SystemExit('Missing output/final_review_video.mp4 in fetched Drive folder.')
+          if not seo.is_file():
+              raise SystemExit('Missing output/youtube_seo_and_description.md (add to Drive folder or set round_fallback).')
+          print('Verified bundle ready:', [p.name for p in sorted(pathlib.Path('output').iterdir())])
+          "
+
+      - name: Prepare YouTube OAuth token
+        env:
+          CLIENT_SECRETS_JSON: ${{ secrets.CLIENT_SECRETS_JSON }}
+          YT_TOKEN_WISEBUYER: ${{ secrets.YT_TOKEN_WISEBUYER }}
+          YT_TOKEN_DESKTECH: ${{ secrets.YT_TOKEN_DESKTECH }}
+          YT_TOKEN_HOMELAB: ${{ secrets.YT_TOKEN_HOMELAB }}
+          YT_TOKEN_GEARLAB: ${{ secrets.YT_TOKEN_GEARLAB }}
+          CH: ${{ matrix.channel }}
+        run: |
+          python -c "
+          import os, pathlib
+          ch = os.environ['CH']
+          pathlib.Path('client_secrets.json').write_text(os.environ['CLIENT_SECRETS_JSON'], encoding='utf-8')
+          tok_map = {
+              'wisebuyer': ('youtube_token.json', 'YT_TOKEN_WISEBUYER'),
+              'desktech':  ('youtube_token_desktech.json', 'YT_TOKEN_DESKTECH'),
+              'homelab':   ('youtube_token_homelab.json', 'YT_TOKEN_HOMELAB'),
+              'gearlab':   ('youtube_token_gearlab.json', 'YT_TOKEN_GEARLAB'),
+          }
+          fn, env_key = tok_map[ch]
+          pathlib.Path(fn).write_text(os.environ[env_key], encoding='utf-8')
+          "
+
+      - name: Upload to YouTube
+        env:
+          CH: ${{ matrix.channel }}
+          SCHEDULE_MODE: ${{ github.event.inputs.schedule_mode }}
+          PUBLISH_AT_UTC: ${{ github.event.inputs.publish_at_utc }}
+        run: |
+          python -c "
+          import os, subprocess, sys
+          cmd = [sys.executable, 'scripts/upload_youtube.py', '--channel', os.environ['CH']]
+          pub = os.environ.get('PUBLISH_AT_UTC', '').strip()
+          mode = os.environ.get('SCHEDULE_MODE', 'auto_schedule').strip()
+          if pub:
+              cmd.extend(['--publish-at', pub])
+          elif mode == 'auto_schedule':
+              cmd.append('--auto-schedule')
+          else:
+              cmd.extend(['--privacy', mode])
+          print('>>> RUNNING:', ' '.join(cmd), flush=True)
+          subprocess.run(cmd, check=True)
+          "
