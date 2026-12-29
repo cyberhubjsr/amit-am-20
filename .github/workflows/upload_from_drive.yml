@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       round_folder:
-        description: "Round folder name inside WiseBuyerOutputs (e.g. round11_ready)"
+        description: "Round folder name inside WiseBuyerOutputs (e.g. round14_ready)"
         required: true
-        default: "round11_ready"
+        default: "round14_ready"
       channel:
         description: "all | single (e.g. gearlab) | comma-separated (e.g. homelab,gearlab)"
         required: true

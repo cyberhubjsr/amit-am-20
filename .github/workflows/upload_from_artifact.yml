@@ -7,9 +7,9 @@ on:
         description: "GitHub Actions Run ID that produced the Artifact"
         required: true
       round_folder:
-        description: "Round folder name (e.g. round10_ready)"
+        description: "Round folder name (e.g. round14_ready)"
         required: true
-        default: "round10_ready"
+        default: "round14_ready"
       channel:
         description: "all | single (e.g. gearlab) | comma-separated remaining (e.g. homelab,gearlab)"
         required: true

@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       round_folder:
-        description: "Round folder inside queue/ (e.g. round10_ready)"
+        description: "Round folder inside queue/ (e.g. round14_ready)"
         required: true
-        default: "round10_ready"
+        default: "round14_ready"
       channels:
         description: "all | single (e.g. desktech) | comma-separated (e.g. homelab,gearlab)"
         required: false
