@@ -1,0 +1,171 @@
+{
+  "channel": "gearlab",
+  "render_mode": "hook_first",
+  "niche": "3/8 cordless ratchet wrench",
+  "video_title": "Best 5 Cordless Ratchet Wrenches on Amazon!",
+  "thumb_title": "CORDLESS RATCHETS",
+  "products": [
+    {
+      "id": "product_5",
+      "rank": 5,
+      "asin": "B07X37XMX3",
+      "name": "KIMO 12V 3/8-Inch Cordless Electric Ratchet Wrench Kit",
+      "short_name": "KIMO 12V Kit",
+      "badge": "BUDGET KIT 12,600+",
+      "url": "https://www.amazon.com/dp/B07X37XMX3",
+      "rating": "4.4",
+      "rating_count": "12,644",
+      "price": "Check Live",
+      "specs": "12V | 40 ft-lbs | 400 RPM | 2 Batteries + 7 Sockets + Charger",
+      "key_specs": "40 ft-lbs | 400 RPM | 2 Batt Kit | 4.4★ (12,644) | Check Live",
+      "pros": [
+        "Complete $69 starter kit includes TWO 12V batteries, charger, and 7 sockets",
+        "400 RPM speed zips off valve-cover and skid-plate bolts fast",
+        "Over 11,200 4.6-star reviews for weekend DIY garage maintenance"
+      ],
+      "con": "40 ft-lbs torque and bulkier head than pro Milwaukee or DEWALT units",
+      "buy_if": "You are a weekend DIYer wanting a complete kit under $70",
+      "skip_if": "You wrench professionally in tight engine bays every day",
+      "review_quote": "Over 11,000 DIYers love getting two batteries and sockets ready out of the box at $69.",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_04.jpg",
+        "img_07.jpg",
+        "img_03.jpg",
+        "img_11.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "short_url": "https://link.amazon/B07WLSp4x"
+    },
+    {
+      "id": "product_4",
+      "rank": 4,
+      "asin": "B07NBR63QY",
+      "name": "ACDelco ARW1209P G12 Series 12V 3/8-Inch Cordless Ratchet Kit",
+      "short_name": "ACDelco ARW1209P",
+      "badge": "SLIM KIT ~$80",
+      "url": "https://www.amazon.com/dp/B07NBR63QY",
+      "rating": "4.6",
+      "rating_count": "5,060",
+      "price": "$79.99",
+      "specs": "12V G12 | 45 ft-lbs | Alloy Steel Head | LED Light + Battery Kit",
+      "key_specs": "45 ft-lbs | Slim Head | Kit | 4.6★ (5,060) | $79.99",
+      "pros": [
+        "Heavy-duty alloy steel head withstands manual breakaway tugging",
+        "45 ft-lbs torque + slim neck reaches behind alternators and brackets",
+        "Includes G12 battery and fast charger around $109"
+      ],
+      "con": "Brushed motor and 170 RPM speed run slower than brushless pro ratchets",
+      "buy_if": "You want a tough, affordable 12V kit with a slim metal head",
+      "skip_if": "You want high-speed brushless 250–450 RPM zip",
+      "review_quote": "Mechanics praise the rugged alloy head and reliable 12V kit value.",
+      "image_order": [
+        "img_01.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_06.jpg",
+        "img_05.jpg",
+        "img_02.jpg"
+      ],
+      "short_url": "https://link.amazon/B0dvlzbbx"
+    },
+    {
+      "id": "product_3",
+      "rank": 3,
+      "asin": "B07XPZK13F",
+      "name": "Makita 12V max CXT 3/8-Inch / 1/4-Inch Cordless Ratchet Kit (RW01R1)",
+      "short_name": "Makita 12V CXT RW01R1",
+      "badge": "BEST DUAL-ANVIL KIT",
+      "url": "https://www.amazon.com/dp/B07XPZK13F",
+      "rating": "4.6",
+      "rating_count": "696",
+      "price": "$164.95",
+      "specs": "12V max CXT | 3/8\" & 1/4\" Anvils | 35 ft-lbs | 0-800 RPM | LED | Kit",
+      "key_specs": "35 ft-lbs | 800 RPM | 3/8 & 1/4 | 4.6★ (696) | $164.95",
+      "pros": [
+        "Swappable 3/8-inch and 1/4-inch anvils cover tighter interior and engine fasteners",
+        "Fast 800 RPM spin speed removes long threaded bolts far quicker than low-RPM ratchets",
+        "Full Makita CXT reputation with built-in LED work light and kit battery included"
+      ],
+      "con": "35 ft-lbs max torque trails Milwaukee M12 FUEL's 55 ft-lbs on stubborn rusted bolts",
+      "buy_if": "You want high-speed 800 RPM spinning plus both 3/8\" and 1/4\" anvils in one kit",
+      "skip_if": "You need max 55–60 ft-lbs torque for heavy suspension or chassis bolts",
+      "review_quote": "Over 3,100 RYOBI owners love the rotating head and dual LEDs.",
+      "image_order": [
+        "img_01.jpg",
+        "img_04.jpg",
+        "img_03.jpg",
+        "img_02.jpg"
+      ],
+      "short_url": "https://link.amazon/B0i0SpUV0"
+    },
+    {
+      "id": "product_2",
+      "rank": 2,
+      "asin": "B09ZK4Z7FJ",
+      "name": "DEWALT XTREME 12V MAX 3/8-Inch Brushless Ratchet (DCF503B, Tool Only)",
+      "short_name": "DEWALT XTREME DCF503B",
+      "badge": "60 FT-LBS BARE TOOL",
+      "url": "https://www.amazon.com/dp/B09ZK4Z7FJ",
+      "rating": "4.5",
+      "rating_count": "809",
+      "price": "$114.99",
+      "specs": "12V Brushless | 60 ft-lbs | 250 RPM | Glass-Filled Nylon | Tool Only",
+      "key_specs": "60 ft-lbs | Brushless | Bare Tool | 4.5★ (809) | $114.99",
+      "pros": [
+        "Massive 60 ft-lbs brushless torque breaks loose stubborn fasteners fast",
+        "Glass-filled nylon housing resists shop oil, brake cleaner, and solvents",
+        "Compact 12V XTREME profile with trigger lock-off and bright LED"
+      ],
+      "con": "Tool-only around $169 and slightly wider head than Milwaukee M12 FUEL",
+      "buy_if": "You run DEWALT 12V batteries and want maximum 60 ft-lbs torque",
+      "skip_if": "You already own Milwaukee M12 batteries or need the slimmest head",
+      "review_quote": "4.8-star reviewers love its 60 ft-lbs punch and oil-resistant housing.",
+      "image_order": [
+        "img_02.jpg",
+        "img_01.jpg",
+        "img_03.jpg",
+        "img_04.jpg"
+      ],
+      "short_url": "https://link.amazon/B07xqBFxe"
+    },
+    {
+      "id": "product_1",
+      "rank": 1,
+      "asin": "B07779CDGX",
+      "name": "Milwaukee M12 FUEL 3/8-Inch Brushless Cordless Ratchet (2557-20)",
+      "short_name": "Milwaukee M12 2557-20",
+      "badge": "PRO GOLD STANDARD",
+      "url": "https://www.amazon.com/dp/B07779CDGX",
+      "rating": "4.7",
+      "rating_count": "3,966",
+      "price": "Check Live",
+      "specs": "M12 FUEL Brushless | 55 ft-lbs | 200 RPM | Low-Profile Head | Tool Only",
+      "key_specs": "55 ft-lbs | 200 RPM | Bare Tool | 4.7★ (3,966) | Check Live",
+      "pros": [
+        "Industry-leading 4.8 stars across 9,400+ auto tech and DIY reviews",
+        "Ultra-low-profile head slips into tight engine bays where others jam",
+        "POWERSTATE brushless motor + reinforced steel yoke handles manual breakaway"
+      ],
+      "con": "Tool-only — requires an M12 REDLITHIUM battery and charger",
+      "buy_if": "You want the undisputed mechanic's #1 slim-head cordless ratchet",
+      "skip_if": "You only work once a year and want a $69 all-in-one budget kit",
+      "review_quote": "Nearly 10,000 mechanics call the M12 FUEL 2557-20 a life-changing timesaver.",
+      "image_order": [
+        "img_01.jpg",
+        "img_05.jpg",
+        "img_02.jpg",
+        "img_04.jpg",
+        "img_03.jpg",
+        "img_06.jpg",
+        "img_07.jpg"
+      ],
+      "short_url": "https://link.amazon/B02FgZ8e2"
+    }
+  ]
+}

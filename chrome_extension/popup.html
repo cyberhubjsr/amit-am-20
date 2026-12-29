@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Amazon Media Downloader</title>
+  <style>
+    body {
+      width: 340px;
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    h1 {
+      font-size: 15px;
+      margin: 0 0 10px 0;
+      color: #f59e0b;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+    .label { color: #94a3b8; }
+    .val { font-weight: 600; color: #e2e8f0; }
+    label {
+      display: block;
+      font-size: 12px;
+      color: #cbd5e1;
+      margin-bottom: 5px;
+    }
+    select {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+    button {
+      width: 100%;
+      padding: 11px;
+      border: none;
+      border-radius: 8px;
+      background: #f59e0b;
+      color: #111827;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    button:hover { background: #fbbf24; }
+    button:disabled {
+      background: #475569;
+      color: #94a3b8;
+      cursor: not-allowed;
+    }
+    #status {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #38bdf8;
+      min-height: 18px;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body>
+  <h1>Amazon Media Downloader</h1>
+  <div class="card">
+    <div class="row"><span class="label">ASIN:</span><span class="val" id="asin">-</span></div>
+    <div class="row"><span class="label">Images Found:</span><span class="val" id="imgCount">Scanning...</span></div>
+    <div class="row"><span class="label">Videos Found:</span><span class="val" id="vidCount">Scanning...</span></div>
+    <div class="row"><span class="label">Reviews Found:</span><span class="val" id="revCount">Scanning...</span></div>
+    <div class="row"><span class="label">Rating / Price:</span><span class="val" id="metaInfo">-</span></div>
+  </div>
+
+  <label for="roundName">Round Folder Name (e.g. round14)</label>
+  <input id="roundName" type="text" placeholder="round14" value="round14" style="width:100%;box-sizing:border-box;padding:8px;border-radius:6px;border:1px solid #475569;background:#0f172a;color:#f8fafc;font-size:12px;margin-bottom:10px;" />
+
+  <label for="folderSelect">Save into Downloads/amazon_media/...</label>
+  <select id="folderSelect">
+    <option value="wisebuyer_airmonitor_product_5">WB #5 Amazon Smart Air Quality Monitor</option>
+    <option value="wisebuyer_airmonitor_product_4">WB #4 Temtop M10 Indoor Air Monitor</option>
+    <option value="wisebuyer_airmonitor_product_3">WB #3 Temtop M2000 2nd Gen</option>
+    <option value="wisebuyer_airmonitor_product_2">WB #2 Aranet4 Home CO2 Monitor</option>
+    <option value="wisebuyer_airmonitor_product_1">WB #1 Airthings View Plus 7-in-1</option>
+    <option value="desktech_product_5">DT #5 Anker 525 7-in-1 Station</option>
+    <option value="desktech_product_4">DT #4 Baseus Blade 140W GaN</option>
+    <option value="desktech_product_3">DT #3 Satechi 200W 6-Port GaN</option>
+    <option value="desktech_product_2">DT #2 UGREEN Nexode 100W GaN</option>
+    <option value="desktech_product_1">DT #1 Anker Prime 200W GaN</option>
+    <option value="homelab_product_5">HL #5 Kwikset Halo Wi-Fi Deadbolt</option>
+    <option value="homelab_product_4">HL #4 eufy Smart Lock C220</option>
+    <option value="homelab_product_3">HL #3 ULTRALOQ U-Bolt Pro WiFi</option>
+    <option value="homelab_product_2">HL #2 Yale Assure Lock 2 Wi-Fi</option>
+    <option value="homelab_product_1">HL #1 Schlage Encode Plus</option>
+    <option value="gearlab_product_5">GL #5 KIMO 12V 3/8" Ratchet Kit</option>
+    <option value="gearlab_product_4">GL #4 ACDelco ARW1209P 3/8"</option>
+    <option value="gearlab_product_3">GL #3 Makita 12V CXT RW01R1</option>
+    <option value="gearlab_product_2">GL #2 DEWALT XTREME DCF503B</option>
+    <option value="gearlab_product_1">GL #1 Milwaukee M12 FUEL 2557-20</option>
+    <option value="custom_asin">Use Product ASIN</option>
+  </select>
+
+  <button id="downloadBtn" disabled>Save Media + Reviews (Instant)</button>
+  <button id="saveMissingBtn" style="margin-top:8px;background:#38bdf8;">Save Missing 9 (WB 5 + GL #1-#4)</button>
+  <button id="saveAllBtn" style="margin-top:8px;background:#10b981;">Save All 20 Products (1-Click)</button>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

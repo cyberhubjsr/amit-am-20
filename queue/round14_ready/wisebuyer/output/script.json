@@ -1,0 +1,201 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Invisible Air Traps",
+      "text": "Shut your bedroom window on a cold winter night and carbon dioxide quietly spikes before morning. Cooking smoke, dust, and radon linger longer than you'd guess. We ranked five indoor air quality monitors on Amazon, from seventy bucks to three hundred thirty. One tracks radon over Wi-Fi. Another holds a four-point-seven rating while skipping dust completely. Here's which one actually earns a spot on your shelf."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Amazon Smart Air Quality Monitor",
+      "text": "Number five is the Amazon Smart Air Quality Monitor at sixty-nine ninety-nine, rated four-point-two across fifty-six hundred buyers. If you already run Echo speakers, this tiny plug-in cube fits right in. It checks five basics: PM2.5 dust, VOCs, carbon monoxide, humidity, and temperature. Setup takes minutes inside the Alexa app. Its best trick is automation. When cooking smoke bumps dust up, it kicks on a compatible smart purifier automatically. Now here's the catch. There's zero screen on the box itself. You need your phone or Alexa just to read numbers. Even bigger, it skips both carbon dioxide and radon. If you wake up groggy in a stuffy bedroom, this cube can't tell you why. Buy it if you love Alexa routines and want the cheapest auto-trigger sensor here. Skip it if you want a real screen you can glance at across the room.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "checks five basics",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Alexa app",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "automation",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "zero screen on the box",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "phone or Alexa",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Buy it if you love Alexa",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Temtop M10",
+      "text": "At number four is the Temtop M10, rated four-point-zero across eight hundred fifty-nine reviews. It costs a step above basic smart plugs, and you finally get a real screen. It packs a laser PM2.5 dust sensor plus VOC and formaldehyde readings. A color LED shifts from green to red when air turns rough. No app login or cloud account required. Just switch it on and read the room. Its rechargeable battery moves easily from kitchen smoke to a freshly painted nursery. Checking new furniture off-gassing takes thirty seconds instead of guessing. Here's the trade-off though. The standard M10 leaves out carbon dioxide. It also won't log months of Wi-Fi graphs on your phone. Think of it as a quick portable checker for dust and fumes, not a whole-home station. Buy M10 for a simple pocket screen. Skip it if you need CO2 tracking or remote phone alerts.",
+      "visual_cues": [
+        {
+          "match": "At number four",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "laser PM2.5 dust sensor",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "color LED shifts",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "rechargeable battery",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "new furniture off-gassing",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "standard M10 leaves out",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Buy M10 for a simple pocket screen",
+          "media": "img_08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Temtop M2000 2nd Gen",
+      "text": "Number three is the Temtop M2000 second generation at two hundred nine ninety-nine, rated four-point-three across two hundred fifty reviews. This is where serious lab-style sensors show up in one handheld tester. Along with PM2.5, PM10, formaldehyde, temp, and humidity, you finally get real NDIR carbon dioxide. Cheap estimated CO2 sensors drift badly in real homes. Real NDIR reads light absorption directly, so stuffy room spikes stay reliable. You get a bright color readout plus an audible alarm when air drops out of range. It even logs room trends internally and exports clean files over USB. Now here's the catch. At two hundred ten bucks, it actually costs twenty dollars more than the Aranet4 right above it. It also looks industrial, and the active fan drains battery fast unless you keep it plugged in. Buy M2000 if you need CO2, fine dust, and USB logging together. Skip it if you want silent multi-year battery life or built-in Wi-Fi.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "serious lab-style sensors",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "real NDIR carbon dioxide",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "bright color readout",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "exports clean files over USB",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Now here's the catch",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Buy M2000",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Aranet4 Home",
+      "text": "At number two sits the Aranet4 Home at one hundred eighty-nine dollars, carrying the top four-point-seven rating across nineteen hundred reviews. Spend five minutes on air-quality forums and this white square owns the CO2 talk. It focuses on one job and nails it: precision NDIR carbon dioxide. The glare-free E-Ink display reads like printed paper from across the room. A simple color bar tells you when to open a window immediately. Amazon lists up to four years of battery life on two plain AA batteries. Zero cords, zero fan hum beside your bed, and zero charging anxiety. Toss it in a bag for offices, hotels, classrooms, or road trips. The free Bluetooth app pulls clean hourly graphs with zero subscription. Here's why it ranks second. Nearly two hundred bucks buys zero dust, zero VOC, and zero radon tracking. Without Wi-Fi, you can't check live readings from across town either. Buy Aranet4 Home for pinpoint CO2 accuracy and quiet portability. Skip it if you want smoke or basement radon inside one box.",
+      "visual_cues": [
+        {
+          "match": "At number two sits",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "glare-free E-Ink display",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Zero cords, zero fan hum",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "free Bluetooth app",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Here's why it ranks second",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Buy Aranet4 Home",
+          "media": "img_07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Airthings View Plus",
+      "text": "And number one is the Airthings View Plus at three hundred twenty-nine ninety-nine, rated four-point-zero across over two thousand buyers. If you'd rather buy one monitor and be done for years, this is the flagship. It tracks seven metrics inside one sleek frame. Continuous radon, PM2.5 dust, NDIR CO2, VOCs, humidity, temperature, and air pressure. Most home monitors skip radon completely, even though it hides silently in basements. The glare-free E-Ink display lets you pick which numbers stay up front. Wave a hand past the front for an instant green, yellow, or red glow. Built-in Wi-Fi syncs live data and pushes phone alerts anywhere you travel. It pairs cleanly with Alexa and Google Assistant too. Here's the honest catch before you spend three-thirty. The E-Ink screen has zero backlight, so dark bedrooms need your phone. And upstairs apartments without radon risk can save one hundred forty bucks with Aranet4 for pure CO2. Buy Airthings View Plus if you want complete whole-home coverage, radon included.",
+      "visual_cues": [
+        {
+          "match": "And number one is",
+          "media": "img_10.jpg"
+        },
+        {
+          "match": "tracks seven metrics",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "radon completely",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "glare-free E-Ink display",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Built-in Wi-Fi syncs",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "honest catch",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "upstairs apartments",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Buy Airthings View Plus",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Recap — Which Monitor Fits You?",
+      "text": "Quick recap before you buy. Automatic Alexa triggers at seventy bucks? Amazon Smart Monitor at five. Simple pocket screen for dust and VOCs? Temtop M10 at four. CO2 plus PM2.5 and USB logging? Temtop M2000 at three. Best four-point-seven rating for pure CO2 and quiet AA power? Aranet4 Home at two. Whole-home coverage with radon, dust, VOCs, CO2, and Wi-Fi? Airthings View Plus wins number one. Check the description links for live US prices, drop your room type in the comments, and subscribe for more honest Amazon rankings."
+    }
+  ]
+}

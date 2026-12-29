@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "WiseBuyerPicks Studio Uploader (0 Quota)",
+  "version": "1.0.0",
+  "description": "Backup YouTube Studio metadata auto-filler for WiseBuyerPicks 4-channel pipeline when API quota is full.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://studio.youtube.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Studio Uploader"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://studio.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

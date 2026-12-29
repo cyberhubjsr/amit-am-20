@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "WiseBuyer Amazon SiteStripe Linker",
+  "version": "1.2.0",
+  "description": "Human-paced helper to collect product-wise Amazon Associates SiteStripe short links (link.amazon / amzn.to) by channel and video.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.amazon.com/*",
+    "https://amazon.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Amazon SiteStripe Affiliate Linker",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

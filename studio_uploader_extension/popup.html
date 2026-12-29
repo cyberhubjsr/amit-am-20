@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Studio Uploader</title>
+  <style>
+    body {
+      width: 300px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 12px;
+      margin: 0;
+    }
+    h3 { margin: 0 0 8px 0; font-size: 14px; }
+    select, button {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      margin-bottom: 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    button.primary {
+      background: #16c45e;
+      color: #052e16;
+      border-color: #16c45e;
+      font-weight: 700;
+    }
+    .note {
+      font-size: 11px;
+      color: #94a3b8;
+      line-height: 1.4;
+      margin-top: 6px;
+    }
+    #status { font-size: 11px; color: #fde047; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h3>Studio Uploader (0 API Quota)</h3>
+  <select id="channelSelect">
+    <option value="wisebuyer">@WiseBuyerPicks</option>
+    <option value="desktech">@desktechusa</option>
+    <option value="homelab">@homelabusa</option>
+    <option value="gearlab">@gearlabusa</option>
+  </select>
+  <button id="fillBtn" class="primary">Auto-Fill Current Video</button>
+  <div id="status">Open YouTube Studio upload dialog first.</div>
+  <div class="note">
+    Safety: You manually pick the <strong>.mp4 / .jpg</strong> file and click final <strong>Schedule</strong>.
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+name: Render 4-Channel Round (Parallel)
+
+on:
+  workflow_dispatch:
+    inputs:
+      round_folder:
+        description: "Round folder inside queue/ (e.g. round10_ready)"
+        required: true
+        default: "round10_ready"
+      channels:
+        description: "all | single (e.g. desktech) | comma-separated (e.g. homelab,gearlab)"
+        required: false
+        default: 'all'
+      auto_upload:
+        description: "Upload directly to YouTube (requires repo Secrets; strictly 1 long video/day/channel)"
+        required: false
+        default: 'false'
+      use_rapidapi:
+        description: "Refresh product metadata/images via RapidAPI before rendering (requires RAPIDAPI_KEY secret)"
+        required: false
+        default: 'false'
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    outputs:
+      channels: ${{ steps.set.outputs.channels }}
+      folder_timestamp: ${{ steps.stamp.outputs.folder_timestamp }}
+    steps:
+      - id: set
+        run: |
+          python -c "
+          import json, os
+          raw = '''${{ github.event.inputs.channels }}'''.strip()
+          valid = ['wisebuyer', 'desktech', 'homelab', 'gearlab']
+          if not raw or raw.lower() == 'all':
+              out = valid
+          elif raw.startswith('['):
+              out = [c.strip().lower() for c in json.loads(raw) if c.strip().lower() in valid]
+          else:
+              out = [c.strip().lower() for c in raw.replace(' ', ',').split(',') if c.strip().lower() in valid]
+          assert out, f'No valid channels in: {raw}'
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('channels=' + json.dumps(out) + '\n')
+          print('Resolved channels:', out)
+          "
+      - id: stamp
+        name: Create stable Dhaka Drive folder timestamp
+        run: echo "folder_timestamp=$(TZ=Asia/Dhaka date +'%Y%m%d_%H%M%S_BDT')" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: resolve
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: ${{ fromJson(needs.resolve.outputs.channels) }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            templates
+            STYLE_ASSETS
+            queue/${{ github.event.inputs.round_folder }}/${{ matrix.channel }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache rembg ONNX models
+        uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: u2net-isnet-v1
+
+      - name: Install FFmpeg & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
+          pip install -q -U edge-tts && pip install -q opencv-python-headless pillow numpy requests rembg onnxruntime google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+      - name: Prepare channel workspace
+        run: |
+          python -c "
+          import json, pathlib, shutil
+          ch = '${{ matrix.channel }}'
+          src = pathlib.Path('queue') / '${{ github.event.inputs.round_folder }}' / ch
+          assert src.exists(), f'Missing {src}'
+          shutil.copy2(src / 'products.json', 'products.json')
+          shutil.copytree(src / 'assets', 'assets', dirs_exist_ok=True)
+          pathlib.Path('output').mkdir(exist_ok=True)
+          pathlib.Path('logs').mkdir(exist_ok=True)
+          for fn in ('script.json', 'shorts_meta.json', 'youtube_seo_and_description.md', 'thumbnail.jpg'):
+              if (src / 'output' / fn).exists():
+                  shutil.copy2(src / 'output' / fn, pathlib.Path('output') / fn)
+          "
+
+      - name: Optional RapidAPI Refresh (enabled only when use_rapidapi=true)
+        if: ${{ github.event.inputs.use_rapidapi == 'true' }}
+        env:
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+        run: |
+          python -c "
+          import json, pathlib, subprocess, sys
+          meta = json.loads(pathlib.Path('products.json').read_text(encoding='utf-8'))
+          asins = [p.get('asin') for p in meta.get('products', []) if p.get('asin')]
+          if asins:
+              subprocess.run([sys.executable, 'scripts/fetch_rapidapi.py', '--asins', ','.join(asins), '--download-images'], check=True)
+          "
+
+      - name: Render TTS & Long Video (thumbnail pre-generated locally)
+        run: |
+          python -c "
+          import json, pathlib, subprocess, sys
+          import time
+          stagger = {'wisebuyer': 0, 'desktech': 18, 'homelab': 36, 'gearlab': 54}.get('${{ matrix.channel }}', 0)
+          if stagger:
+              print(f'>>> Staggering TTS start by {stagger}s to avoid Edge-TTS 4-way burst limit...', flush=True)
+              time.sleep(stagger)
+          meta = json.loads(pathlib.Path('products.json').read_text(encoding='utf-8'))
+          rmode = meta.get('render_mode', 'hook_first')
+          cmds = [
+              [sys.executable, 'scripts/generate_tts.py', '--mode', rmode],
+              [sys.executable, 'scripts/render_video.py', '--channel', '${{ matrix.channel }}', '--mode', rmode, '--resume'],
+          ]
+          for c in cmds:
+              print('>>> RUNNING:', ' '.join(c), flush=True)
+              subprocess.run(c, check=True)
+          "
+
+      - name: Post-render technical delivery check
+        run: python scripts/quality_gate.py post --output output --tech-only
+
+      - name: Back up complete batch directly to Drive (if repo secret set)
+        id: direct_drive
+        if: ${{ !cancelled() }}
+        env:
+          DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
+        run: |
+          if [ -f "output/final_review_video.mp4" ] && [ -n "$DRIVE_TOKEN_JSON" ]; then
+            echo ">>> Uploading directly to Google Drive (bypasses GitHub 500MB artifact limit)..."
+            python scripts/upload_drive.py --round '${{ github.event.inputs.round_folder }}' --channel '${{ matrix.channel }}' --timestamp '${{ needs.resolve.outputs.folder_timestamp }}'
+            touch output/.drive_uploaded
+            echo "uploaded=true" >> "$GITHUB_OUTPUT"
+          else
+            echo ">>> Skipping direct Drive backup (missing output/final_review_video.mp4 or DRIVE_TOKEN_JSON)."
+            echo "uploaded=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Stage slim output bundle for GitHub Artifact
+        if: ${{ !cancelled() }}
+        run: |
+          python -c "
+          import pathlib, shutil
+          if not pathlib.Path('output').is_dir():
+              raise SystemExit(0)
+          bundle = pathlib.Path('backup_bundle')
+          bundle.mkdir(exist_ok=True)
+          shutil.copytree(pathlib.Path('output'), bundle / 'output', dirs_exist_ok=True)
+          products = pathlib.Path('products.json')
+          if products.is_file():
+              shutil.copy2(products, bundle / products.name)
+          logs = bundle / 'logs'
+          logs.mkdir(exist_ok=True)
+          for report in pathlib.Path('logs').glob('quality_gate_*.json'):
+              shutil.copy2(report, logs / report.name)
+          "
+
+      - name: Upload rendered outputs as Artifact
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ github.event.inputs.round_folder }}-${{ matrix.channel }}
+          path: backup_bundle/
+          if-no-files-found: warn
+          retention-days: 2
+
+  deliver:
+    needs: [resolve, render]
+    if: ${{ success() }}
+    runs-on: ubuntu-latest
+    environment:
+      name: production-review
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: ${{ fromJson(needs.resolve.outputs.channels) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Drive and YouTube API dependencies
+        run: pip install -q google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+      - name: Download render artifact
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ github.event.inputs.round_folder }}-${{ matrix.channel }}
+          path: .
+
+      - name: Prepare YouTube credentials
+        if: ${{ github.event.inputs.auto_upload == 'true' }}
+        env:
+          CLIENT_SECRETS_JSON: ${{ secrets.CLIENT_SECRETS_JSON }}
+          YT_TOKEN_WISEBUYER: ${{ secrets.YT_TOKEN_WISEBUYER }}
+          YT_TOKEN_DESKTECH: ${{ secrets.YT_TOKEN_DESKTECH }}
+          YT_TOKEN_HOMELAB: ${{ secrets.YT_TOKEN_HOMELAB }}
+          YT_TOKEN_GEARLAB: ${{ secrets.YT_TOKEN_GEARLAB }}
+        run: |
+          python -c "
+          import os, pathlib
+          ch = '${{ matrix.channel }}'
+          pathlib.Path('client_secrets.json').write_text(os.environ['CLIENT_SECRETS_JSON'], encoding='utf-8')
+          tok_map = {
+              'wisebuyer': ('youtube_token.json', 'YT_TOKEN_WISEBUYER'),
+              'desktech':  ('youtube_token_desktech.json', 'YT_TOKEN_DESKTECH'),
+              'homelab':   ('youtube_token_homelab.json', 'YT_TOKEN_HOMELAB'),
+              'gearlab':   ('youtube_token_gearlab.json', 'YT_TOKEN_GEARLAB'),
+          }
+          fn, env_key = tok_map[ch]
+          pathlib.Path(fn).write_text(os.environ[env_key], encoding='utf-8')
+          "
+
+      - name: Upload reviewed long video to YouTube
+        if: ${{ github.event.inputs.auto_upload == 'true' }}
+        run: |
+          if [ -f "output/final_review_video.mp4" ]; then
+            python scripts/upload_youtube.py --channel '${{ matrix.channel }}' --auto-schedule
+          else
+            echo "::warning::Skipping YouTube upload because output/final_review_video.mp4 was not in artifact (check Google Drive backup)."
+          fi
+
+      - name: Back up complete batch to Drive
+        if: always()
+        env:
+          DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
+        run: |
+          if [ -f "output/.drive_uploaded" ]; then
+            echo "Already uploaded directly to Google Drive in render job; skipping duplicate upload."
+          elif [ -f "output/final_review_video.mp4" ] && [ -n "$DRIVE_TOKEN_JSON" ]; then
+            python scripts/upload_drive.py --round '${{ github.event.inputs.round_folder }}' --channel '${{ matrix.channel }}' --timestamp '${{ needs.resolve.outputs.folder_timestamp }}'
+          else
+            echo "Skipping fallback Drive upload in deliver job (either already uploaded directly in render or artifact unavailable)."
+          fi

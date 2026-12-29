@@ -1,0 +1,110 @@
+{
+  "round_name": "Round 10",
+  "created_at": "2026-12-20T14:30:20Z",
+  "updated_at": "2026-12-20T18:35:51Z",
+  "active_channel": null,
+  "channels": {
+    "wisebuyer": {
+      "channel": "wisebuyer",
+      "label": "WiseBuyerPicks",
+      "handle": "@WiseBuyerPicks",
+      "color": "#16C45E",
+      "topic": "Cordless String Trimmer",
+      "archive_dir": "queue/round10_ready/wisebuyer",
+      "step": "tts_done",
+      "completed_steps": [
+        "imported",
+        "tts_done"
+      ],
+      "running": false,
+      "last_error": "render_video failed (exit 1)",
+      "missing_asins": [],
+      "audit_approved": false,
+      "upload_mode": "api",
+      "pending_upload": false,
+      "video_id": "",
+      "short_ids": [],
+      "updated_at": "2026-12-20T18:35:24Z"
+    },
+    "desktech": {
+      "channel": "desktech",
+      "label": "Desk Tech USA",
+      "handle": "@desktechusa",
+      "color": "#00E5FF",
+      "topic": "Powered Bookshelf Speakers",
+      "archive_dir": "queue/round10_ready/desktech",
+      "step": "uploaded",
+      "completed_steps": [
+        "imported",
+        "tts_done",
+        "render_done",
+        "shorts_done",
+        "thumbnail_done",
+        "audit_approved",
+        "drive_done"
+      ],
+      "running": false,
+      "last_error": "upload_youtube failed (exit 1)",
+      "missing_asins": [],
+      "audit_approved": true,
+      "upload_mode": "api",
+      "pending_upload": false,
+      "video_id": "",
+      "short_ids": [],
+      "updated_at": "2026-12-20T18:35:51Z"
+    },
+    "homelab": {
+      "channel": "homelab",
+      "label": "HomeLab USA",
+      "handle": "@homelabusa",
+      "color": "#10CD8E",
+      "topic": "Drip Coffee Maker",
+      "archive_dir": "queue/round10_ready/homelab",
+      "step": "drive_done",
+      "completed_steps": [
+        "imported",
+        "tts_done",
+        "render_done",
+        "shorts_done",
+        "thumbnail_done",
+        "audit_approved"
+      ],
+      "running": false,
+      "last_error": "",
+      "missing_asins": [],
+      "audit_approved": true,
+      "upload_mode": "api",
+      "pending_upload": false,
+      "video_id": "",
+      "short_ids": [],
+      "updated_at": "2026-12-20T18:35:35Z"
+    },
+    "gearlab": {
+      "channel": "gearlab",
+      "label": "GearLab USA",
+      "handle": "@gearlabusa",
+      "color": "#FF7E0C",
+      "topic": "Cordless Circular Saw",
+      "archive_dir": "queue/round10_ready/gearlab",
+      "step": "drive_done",
+      "completed_steps": [
+        "imported",
+        "tts_done",
+        "render_done",
+        "shorts_done",
+        "thumbnail_done",
+        "audit_approved"
+      ],
+      "running": false,
+      "last_error": "",
+      "missing_asins": [],
+      "audit_approved": true,
+      "upload_mode": "api",
+      "pending_upload": false,
+      "video_id": "",
+      "short_ids": [],
+      "updated_at": "2026-12-20T18:35:31Z"
+    }
+  },
+  "workspace_channel": "desktech"
+}

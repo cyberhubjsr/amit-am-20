@@ -1,0 +1,20 @@
+# Secrets & OAuth tokens (NEVER commit)
+*token*.json
+client_secrets.json
+.env
+
+# Heavy local caches & archives
+archive/
+WiseBuyerStudio/
+logs/
+tmp_refs/
+/assets/
+/output/
+queue/*/*/output/*.mp4
+queue/*/*/output/shorts/
+queue/*/*/output/thumbnail.jpg
+queue/*/*/output/subtitles_us.srt
+queue/*/*/output/timeline.json
+__pycache__/
+*.pyc
+*.mp4.tmp

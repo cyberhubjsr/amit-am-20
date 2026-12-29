@@ -1,0 +1,189 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Busting Knuckles",
+      "text": "Spinning a manual ratchet one click at a time inside a tight engine bay wastes twenty minutes and scrapes your knuckles raw. We ranked five three-eighths cordless ratchets on Amazon, from weekend DIY kits to pro shop benchmarks. One spins at a blistering eight hundred RPM with two swappable anvils. Another holds a four-point-seven rating across nearly four thousand buyers. Here's which cordless ratchet belongs in your toolbox."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 KIMO 12V Kit",
+      "text": "Number five is the KIMO twelve-volt three-eighths ratchet kit, rated four-point-four across over twelve thousand six hundred reviews. That massive review count proves weekend DIYers love an all-in-one starter box. You get up to forty foot-pounds of torque, four hundred RPM, two batteries, charger, case, and metric sockets right out of the box. The built-in LED lights up dim brake calipers and under-dash bolts cleanly. For occasional driveway maintenance, it saves hours immediately without tying you to a pricey pro battery line. Now here's the catch. The plastic-heavy body and bulkier head don't fit as deep into cramped engine bays as Milwaukee or DeWalt. And under heavy daily shop torque, battery life and gear smoothness trail pro tools. Buy KIMO if you want a complete starter kit with two batteries and sockets included. Skip it if you already own M12 or DeWalt batteries or wrench professionally every day.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "forty foot-pounds",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "built-in LED",
+          "media": "vid_01.mp4",
+          "start": 0.8,
+          "fallback_img": "img_04.jpg"
+        },
+        {
+          "match": "occasional driveway maintenance",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Now here's the catch",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "battery life and gear smoothness",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Buy KIMO",
+          "media": "vid_03.mp4",
+          "start": 0.8,
+          "fallback_img": "img_11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 ACDelco ARW1209P",
+      "text": "At number four is the ACDelco ARW1209P G12 Series at seventy-nine ninety-nine, rated four-point-six across over five thousand reviews. If you want pro-brand ergonomics without crossing a hundred bucks, ACDelco hits a sweet spot. It packs forty-five foot-pounds of max torque inside a slim low-profile head built for narrow engine clearances. And unlike bare-tool pro rivals, this kit drops the battery, charger, and sockets into the box. Soft-grip molding stays comfortable during long valve-cover or alternator jobs, and the forward-reverse lever flips fast with gloved hands. Here's the trade-off. ACDelco's G12 battery platform is much smaller than Milwaukee's massive M12 lineup. And it still runs brushed motor internals rather than high-efficiency brushless power. Buy ACDelco if you want a four-point-six-star compact kit right around eighty dollars. Skip it if you want brushless durability or a huge expandable cordless ecosystem.",
+      "visual_cues": [
+        {
+          "match": "At number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "forty-five foot-pounds",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "drops the battery, charger",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Soft-grip molding",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Here's the trade-off",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Buy ACDelco",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Makita 12V CXT RW01R1",
+      "text": "Number three is the Makita twelve-volt CXT RW01R1 kit at one hundred sixty-four ninety-five, rated four-point-six across nearly seven hundred reviews. This pick brings two clever tricks none of the others match. First, it includes swappable three-eighths and quarter-inch square drive anvils right in the bag. One second you're zipping off engine brackets; the next you're pulling small interior fasteners. Second, it spins up to eight hundred RPM. That's four times faster than Milwaukee's two hundred RPM, tearing through long threaded bolts effortlessly. You also get Makita's compact battery, charger, and canvas bag in the kit. Here's the catch. Max torque tops out at thirty-five foot-pounds. That trails both DeWalt and Milwaukee on stubborn rusted bolts, so you'll crack tight fasteners by hand first. Buy Makita if speed and dual-anvil versatility beat raw breakaway force. Skip it if you mainly fight crusty suspension bolts.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "swappable three-eighths",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "One second you're zipping",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "compact battery, charger",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Here's the catch",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Buy Makita",
+          "media": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 DEWALT XTREME DCF503B",
+      "text": "At number two sits the DeWalt XTREME twelve-volt DCF503B bare tool at one hundred fourteen ninety-nine, rated four-point-five across eight hundred nine buyers. DeWalt engineered this brushless ratchet specifically for tight automotive workspaces. It brings sixty foot-pounds of max torque with an oil-resistant glass-filled nylon housing that laughs off brake fluid and shop grime. The sealed low-profile head clears radiator fans and firewall corners nicely, and the bright front LED illuminates dark bolt heads. If you already carry twelve-volt XTREME DeWalt batteries, slipping this in costs far less than switching ecosystems. Here's why it sits second. It's a bare tool only—zero battery or charger in the box. And make sure you don't accidentally grab a twenty-volt battery, because this twelve-volt frame won't accept them. Buy DeWalt DCF503B if you run twelve-volt DeWalt and want sleek brushless power around one-fifteen. Skip it if you need batteries included or already own Milwaukee M12.",
+      "visual_cues": [
+        {
+          "match": "At number two sits",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "sixty foot-pounds",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "sealed low-profile head",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "twenty-volt battery",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Buy DeWalt DCF503B",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Milwaukee M12 FUEL 2557-20",
+      "text": "And number one is the Milwaukee M12 FUEL twenty-five fifty-seven bare tool, holding a four-point-seven rating across nearly four thousand reviews. Walk into almost any professional mechanic shop in America and this red ratchet is sitting on the cart. It delivers fifty-five foot-pounds of max torque, two hundred RPM, and a tiny one-point-zero-six-inch head profile. That compact steel yoke sneaks right past serpentine belts, manifold bolts, and starter housings where bulkier tools quit. You can lean on it manually to crack rusted fasteners loose without wrecking the internal gears. Milwaukee's Powerstate brushless motor plus M12 ecosystem makes it a buy-once shop staple. Here's the catch before buying. It's bare-tool only, so you'll pay extra if you don't own M12 batteries yet. And at two hundred RPM, Makita spins long loose bolts far faster. Skip Milwaukee if you just need an eighty-dollar starter kit like ACDelco. Buy M12 FUEL if you want proven durability, tightest head access, and the top pro rating on Amazon. Check live bundle deals too, since kits with M12 batteries pop up on sale regularly.",
+      "visual_cues": [
+        {
+          "match": "And number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "fifty-five foot-pounds",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "compact steel yoke",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "serpentine belts",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Powerstate brushless motor",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Here's the catch",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Buy M12 FUEL",
+          "media": "img_07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Recap — Best Ratchet for Your Garage",
+      "text": "Quick garage recap before you order. Best starter kit with over twelve thousand reviews? KIMO twelve-volt at five. Best complete kit around eighty bucks? ACDelco ARW1209P at four. Fastest eight hundred RPM plus dual anvils? Makita CXT RW01R1 at three. Best brushless option for twelve-volt DeWalt fans? DCF503B at two. And for unmatched shop durability and tightest head clearance, Milwaukee M12 FUEL wins number one. Before picking any model, double-check what batteries already sit on your garage wall. Check the description links for live US prices, tell us what battery platform you run below, and subscribe for more honest tool comparisons."
+    }
+  ]
+}

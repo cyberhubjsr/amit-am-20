@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Amazon SiteStripe Linker</title>
+  <style>
+    body {
+      width: 410px;
+      margin: 0;
+      padding: 13px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    h1 {
+      font-size: 15px;
+      margin: 0 0 10px 0;
+      color: #fbbf24;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .badge {
+      font-size: 10px;
+      background: #1e293b;
+      border: 1px solid #475569;
+      color: #e2e8f0;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 9px 11px;
+      margin-bottom: 9px;
+      font-size: 12px;
+    }
+    label {
+      display: block;
+      font-size: 11px;
+      color: #cbd5e1;
+      margin-bottom: 3px;
+    }
+    select, input[type="text"], textarea {
+      width: 100%;
+      padding: 6px 7px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 11.5px;
+      margin-bottom: 7px;
+      box-sizing: border-box;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      text-align: center;
+    }
+    .stat-box {
+      background: #0f172a;
+      border-radius: 6px;
+      padding: 6px 4px;
+      border: 1px solid #334155;
+    }
+    .stat-num { font-size: 15px; font-weight: 700; }
+    .stat-lbl { font-size: 10px; color: #94a3b8; }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      margin-bottom: 7px;
+    }
+    .btn-row-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 7px;
+    }
+    button {
+      width: 100%;
+      padding: 8px 6px;
+      border: none;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+    .btn-amber { background: #f59e0b; color: #0f172a; }
+    .btn-amber:hover { background: #d97706; }
+    .btn-green { background: #10b981; color: #0f172a; }
+    .btn-green:hover { background: #059669; }
+    .btn-blue { background: #0ea5e9; color: #0f172a; }
+    .btn-sec { background: #334155; color: #e2e8f0; }
+    .btn-sec:hover { background: #475569; }
+    button:disabled { background: #334155; color: #64748b; cursor: not-allowed; }
+    .preview {
+      max-height: 145px;
+      overflow-y: auto;
+      font-size: 11px;
+      line-height: 1.4;
+    }
+    .q-item {
+      border-bottom: 1px solid #334155;
+      padding: 4px 0;
+    }
+    .q-item:last-child { border-bottom: none; }
+    .q-title { color: #f8fafc; font-weight: 600; }
+    .q-ok { color: #34d399; font-size: 10px; word-break: break-all; }
+    .q-wait { color: #94a3b8; font-size: 10px; }
+    .q-err { color: #fca5a5; font-size: 10px; }
+    .manual-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 6px;
+      align-items: center;
+    }
+    #status {
+      margin-top: 6px;
+      font-size: 11px;
+      color: #38bdf8;
+      word-break: break-word;
+      min-height: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    <span>SiteStripe Affiliate Linker</span>
+    <span class="badge" id="runnerBadge">Idle</span>
+  </h1>
+
+  <div class="card">
+    <label for="channelSelect">Channel</label>
+    <select id="channelSelect">
+      <option value="wisebuyer">@WiseBuyerPicks</option>
+      <option value="desktech">@desktechusa</option>
+      <option value="homelab">@homelabusa</option>
+      <option value="gearlab">@gearlabusa</option>
+      <option value="all">All Channels</option>
+    </select>
+
+    <label for="videoSelect">Video Filter</label>
+    <select id="videoSelect">
+      <option value="all">All Videos</option>
+    </select>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+      <div>
+        <label for="delaySelect">Speed / Delay</label>
+        <select id="delaySelect" style="margin-bottom:0;">
+          <option value="1000">1.0s Fast</option>
+          <option value="2000" selected>2.0s Balanced (Default)</option>
+          <option value="4500">4.5s Safe</option>
+          <option value="6500">6.5s Extra Safe</option>
+        </select>
+      </div>
+      <div>
+        <label for="trackingIdInput">Active Channel Override (optional)</label>
+        <input type="text" id="trackingIdInput" placeholder="Auto by channel map" style="margin-bottom:0;" />
+      </div>
+    </div>
+
+    <div style="margin-top:8px;padding-top:7px;border-top:1px solid #334155;">
+      <label style="color:#fbbf24;margin-bottom:4px;">Channel Tracking IDs (Hard-Locked Auto-Switch)</label>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px 7px;">
+        <div>
+          <label for="tagWisebuyer" style="font-size:10px;margin-bottom:1px;">@WiseBuyerPicks</label>
+          <input type="text" id="tagWisebuyer" placeholder="wisebuyerpick-20" style="margin-bottom:0;font-size:10.5px;padding:4px 6px;" />
+        </div>
+        <div>
+          <label for="tagDesktech" style="font-size:10px;margin-bottom:1px;">@desktechusa</label>
+          <input type="text" id="tagDesktech" placeholder="desktechusa-20" style="margin-bottom:0;font-size:10.5px;padding:4px 6px;" />
+        </div>
+        <div>
+          <label for="tagHomelab" style="font-size:10px;margin-bottom:1px;">@homelabusa</label>
+          <input type="text" id="tagHomelab" placeholder="homelabusa-20" style="margin-bottom:0;font-size:10.5px;padding:4px 6px;" />
+        </div>
+        <div>
+          <label for="tagGearlab" style="font-size:10px;margin-bottom:1px;">@gearlabusa</label>
+          <input type="text" id="tagGearlab" placeholder="gearlabusa-20" style="margin-bottom:0;font-size:10.5px;padding:4px 6px;" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card stats">
+    <div class="stat-box">
+      <div class="stat-num" style="color:#fbbf24;" id="pendingCount">0</div>
+      <div class="stat-lbl">Pending</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num" style="color:#34d399;" id="savedCount">0</div>
+      <div class="stat-lbl">Saved</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num" style="color:#f87171;" id="failCount">0</div>
+      <div class="stat-lbl">Failed</div>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn-green" id="grabCurrentBtn">Grab Current Tab</button>
+    <button class="btn-amber" id="nextOneBtn">Open & Grab Next 1</button>
+  </div>
+  <div class="btn-row">
+    <button class="btn-amber" id="runBatchBtn">Run Filtered Batch</button>
+    <button class="btn-sec" id="pauseBtn">Pause</button>
+  </div>
+  <div class="btn-row">
+    <button class="btn-sec" id="inspectBtn">Inspect SiteStripe</button>
+    <button class="btn-sec" id="openNextOnlyBtn">Just Open Next URL</button>
+  </div>
+
+  <div class="card">
+    <label for="manualLinkInput">Manual Fallback (paste SiteStripe link for active tab or next pending ASIN)</label>
+    <div class="manual-row">
+      <input type="text" id="manualLinkInput" placeholder="https://link.amazon/... or https://amzn.to/..." style="margin-bottom:0;" />
+      <button class="btn-blue" id="saveManualBtn" style="width:auto;padding:6px 10px;">Save</button>
+    </div>
+  </div>
+
+  <div class="card preview" id="queuePreview">Loading queue...</div>
+
+  <div class="btn-row-3">
+    <button class="btn-green" id="exportMdBtn">Export .md</button>
+    <button class="btn-blue" id="exportJsonBtn">Export .json</button>
+    <button class="btn-sec" id="copyVideoBtn">Copy List</button>
+  </div>
+  <div class="btn-row" style="margin-bottom:5px;">
+    <button class="btn-sec" id="importTriggerBtn">Import queue.json</button>
+    <button class="btn-sec" id="resetBtn">Reset Filtered</button>
+  </div>
+  <input type="file" id="importInput" accept=".json" style="display:none;" />
+
+  <div style="margin-top:4px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:3px;">
+      <span style="font-size:10px;color:#94a3b8;">Debug Log</span>
+      <button class="btn-sec" id="copyDebugBtn" style="width:auto;padding:2px 8px;font-size:10px;">Copy Debug</button>
+    </div>
+    <textarea id="debugBox" readonly style="height:48px;background:#020617;color:#a5f3fc;font-family:monospace;font-size:10px;margin-bottom:0;resize:vertical;"></textarea>
+  </div>
+
+  <div id="status">Ready</div>
+  <script src="popup.js"></script>
+</body>
+</html>

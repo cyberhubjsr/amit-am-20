@@ -1,0 +1,119 @@
+name: Upload Existing Artifact to YouTube (Zero Local Download)
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "GitHub Actions Run ID that produced the Artifact"
+        required: true
+      round_folder:
+        description: "Round folder name (e.g. round10_ready)"
+        required: true
+        default: "round10_ready"
+      channel:
+        description: "all | single (e.g. gearlab) | comma-separated remaining (e.g. homelab,gearlab)"
+        required: true
+        default: "all"
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    outputs:
+      channels: ${{ steps.set.outputs.channels }}
+    steps:
+      - id: set
+        run: |
+          python -c "
+          import json, os
+          raw = '''${{ github.event.inputs.channel }}'''.strip()
+          valid = ['wisebuyer', 'desktech', 'homelab', 'gearlab']
+          if not raw or raw.lower() == 'all':
+              out = valid
+          elif raw.startswith('['):
+              out = [c.strip().lower() for c in json.loads(raw) if c.strip().lower() in valid]
+          else:
+              out = [c.strip().lower() for c in raw.replace(' ', ',').split(',') if c.strip().lower() in valid]
+          assert out, f'No valid channels in: {raw}'
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('channels=' + json.dumps(out) + '\n')
+          print('Resolved channels:', out)
+          "
+
+  upload:
+    needs: resolve
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: ${{ fromJson(needs.resolve.outputs.channels) }}
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            queue/${{ github.event.inputs.round_folder }}/${{ matrix.channel }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install YouTube API dependencies
+        run: pip install -q google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+      - name: Download existing Artifact inside GitHub Cloud
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ github.event.inputs.round_folder }}-${{ matrix.channel }}
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: .
+
+      - name: Verify downloaded artifact layout
+        run: |
+          python -c "
+          from pathlib import Path
+          video = Path('output/final_review_video.mp4')
+          shorts = sorted(Path('output/shorts').glob('*.mp4'))
+          print('Long video:', video, 'exists=', video.is_file())
+          print('Shorts:', [p.name for p in shorts])
+          if not video.is_file():
+              raise SystemExit('Artifact is missing output/final_review_video.mp4; check the render run ID and artifact name.')
+          print('Long-video-only mode: Shorts check skipped.')
+          "
+
+      - name: Prepare metadata & OAuth token
+        env:
+          CLIENT_SECRETS_JSON: ${{ secrets.CLIENT_SECRETS_JSON }}
+          YT_TOKEN_WISEBUYER: ${{ secrets.YT_TOKEN_WISEBUYER }}
+          YT_TOKEN_DESKTECH: ${{ secrets.YT_TOKEN_DESKTECH }}
+          YT_TOKEN_HOMELAB: ${{ secrets.YT_TOKEN_HOMELAB }}
+          YT_TOKEN_GEARLAB: ${{ secrets.YT_TOKEN_GEARLAB }}
+        run: |
+          python -c "
+          import os, pathlib, shutil
+          ch = '${{ matrix.channel }}'
+          src = pathlib.Path('queue') / '${{ github.event.inputs.round_folder }}' / ch
+          shutil.copy2(src / 'products.json', 'products.json')
+          pathlib.Path('output').mkdir(exist_ok=True)
+          for fn in ('script.json', 'shorts_meta.json', 'youtube_seo_and_description.md'):
+              if (src / 'output' / fn).exists():
+                  shutil.copy2(src / 'output' / fn, pathlib.Path('output') / fn)
+          pathlib.Path('client_secrets.json').write_text(os.environ['CLIENT_SECRETS_JSON'], encoding='utf-8')
+          tok_map = {
+              'wisebuyer': ('youtube_token.json', 'YT_TOKEN_WISEBUYER'),
+              'desktech':  ('youtube_token_desktech.json', 'YT_TOKEN_DESKTECH'),
+              'homelab':   ('youtube_token_homelab.json', 'YT_TOKEN_HOMELAB'),
+              'gearlab':   ('youtube_token_gearlab.json', 'YT_TOKEN_GEARLAB'),
+          }
+          fn, env_key = tok_map[ch]
+          pathlib.Path(fn).write_text(os.environ[env_key], encoding='utf-8')
+          "
+
+      - name: Upload to YouTube (1 long video/day/channel enforced)
+        run: python scripts/upload_youtube.py --channel ${{ matrix.channel }} --auto-schedule

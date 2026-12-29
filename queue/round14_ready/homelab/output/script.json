@@ -1,0 +1,197 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Trusting Fake 4.8-Star Lists",
+      "text": "Here's a quick truth about smart door locks on Amazon: almost none of them sit near five stars. Between door-frame alignment, Wi-Fi battery drain, and app pairing quirks, live scores land around three-point-seven to four-point-two. We pulled fresh US ratings and ranked five smart locks honestly, from Kwikset to Schlage Encode Plus. No hype. Here's what you're really buying."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Kwikset Halo Wi-Fi",
+      "text": "Number five is the Kwikset Halo Wi-Fi touchscreen deadbolt at one hundred ninety-eight fifty-five, rated three-point-nine across over seventy-four hundred buyers. That huge review count tells you plenty of American homes already live with it. It carries Grade AAA security certification and connects directly to Wi-Fi with zero extra hub. You also get geofence auto-unlock, app code sharing, and Kwikset's classic SmartKey re-keying slot. If you lose a spare house key, re-keying takes under a minute instead of calling a locksmith. Temporary guest codes also expire automatically after contractors or renters leave. Now here's why it sits at three-point-nine stars. Wi-Fi keeps batteries working hard, so fresh AA cells matter. A tight door bolt rubbing the strike plate also triggers jam alerts fast. Buy Kwikset Halo if you want easy re-keying and a widely tested touchscreen deadbolt around two hundred bucks. Skip it if you demand fingerprint unlock or Apple Home Key.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Grade AAA security",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "SmartKey re-keying slot",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "Temporary guest codes",
+          "media": "vid_01.mp4",
+          "start": 0.8,
+          "fallback_img": "img_03.jpg"
+        },
+        {
+          "match": "Wi-Fi keeps batteries",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Buy Kwikset Halo",
+          "media": "vid_03.mp4",
+          "start": 0.8,
+          "fallback_img": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 eufy Smart Lock C220 Pack",
+      "text": "At number four is the eufy Security Smart Lock C220 Pack with square door handle, rated four-point-zero across twenty-one early reviews. What stands out immediately is the matched hardware in one box. Instead of leaving a mismatched lever under your new keypad, eufy pairs the deadbolt with a square door handle. You get built-in Wi-Fi, fast fingerprint entry, and keypad access with zero monthly cloud fee. It's a clean curb-appeal upgrade for front doors that need both lock and handle swapped together. Now here's the honest catch. With only twenty-one ratings on this specific handle bundle, long-term reliability data is still thin. It also skips Apple Home Key tap-to-unlock. Buy eufy C220 Pack if you want a matching lock-and-handle kit with fingerprint access and no subscription. Skip it if you prefer a proven model with thousands of real-world ratings.",
+      "visual_cues": [
+        {
+          "match": "At number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "built-in Wi-Fi, fast fingerprint",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "curb-appeal upgrade",
+          "media": "vid_01.mp4",
+          "start": 0.8,
+          "fallback_img": "img_03.jpg"
+        },
+        {
+          "match": "only twenty-one ratings",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Buy eufy C220 Pack",
+          "media": "vid_02.mp4",
+          "start": 0.8,
+          "fallback_img": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 ULTRALOQ U-Bolt Pro Handle Set",
+      "text": "Number three is the ULTRALOQ U-Bolt Pro Wi-Fi Fingerprint lock with handle, holding the highest rating here at four-point-two across three hundred fifty-nine buyers. This bundle packs ANSI Grade 1 certified hardware plus a matching front door handle. Its strength is flexibility. You can unlock by fingerprint, keypad, phone app, auto-unlock as you approach, Alexa, Google, or a hidden physical key. An included door sensor checks whether the door actually sits shut before auto-locking. That saves you from accidentally throwing the bolt into open air. Here's the catch. The compact round keypad looks unusual next to traditional flat touchscreens, and wet fingers can slow recognition. Setup also takes more patience if your door frame isn't perfectly square. Adding a quick lithium battery swap before winter keeps cold-weather response steadier too. Buy ULTRALOQ if you want the highest buyer rating here plus true multi-way entry and ANSI Grade 1 hardware. Skip it if you want native Apple Home Key support.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "ANSI Grade 1 certified",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "unlock by fingerprint",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "door sensor checks",
+          "media": "vid_01.mp4",
+          "start": 0.8,
+          "fallback_img": "img_06.jpg"
+        },
+        {
+          "match": "Setup also takes",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Buy ULTRALOQ",
+          "media": "img_08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Yale Assure Lock 2 Wi-Fi",
+      "text": "At number two sits the Yale Assure Lock 2 Wi-Fi deadbolt, rated three-point-nine across just over one thousand reviews. If most smart locks look clunky on your door, Yale fixes the bulk. Its slim touchscreen housing sits cleanly in oil-rubbed bronze and other classic trims. You get scheduled code sharing for cleaners, guests, or short-term rentals right inside the app. It also plays nicely across major smart-home platforms without piling extra hubs onto your router. DoorSense even tells your phone whether the door actually shut, instead of guessing blindly. Now here's why buyers knock points off. Like other Wi-Fi deadbolts, constant cloud connectivity chews through AA batteries quicker than hub-based locks. And pairing problems frustrate some installers during setup, plus there's zero built-in fingerprint pad. Buy Yale Assure Lock 2 if clean door aesthetics and scheduled guest codes matter most. Skip it if you refuse to swap batteries every few months or need fingerprint entry.",
+      "visual_cues": [
+        {
+          "match": "At number two sits",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "scheduled code sharing",
+          "media": "vid_01.mp4",
+          "start": 0.8,
+          "fallback_img": "img_11.jpg"
+        },
+        {
+          "match": "major smart-home platforms",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "DoorSense even tells",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "constant cloud connectivity",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Buy Yale Assure Lock 2",
+          "media": "vid_02.mp4",
+          "start": 0.8,
+          "fallback_img": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Schlage Encode Plus",
+      "text": "And number one is the Schlage Encode Plus Smart Wi-Fi deadbolt at three hundred twenty-nine dollars, rated three-point-seven across over twelve hundred sixty reviews. Wait—why does number one carry a three-point-seven rating? Fair question. Buyers hammer it mostly over price, stock swings, and finicky Apple Home setup steps. Yet when it's installed right on a square door, hardware quality still leads this group. Its signature trick is Apple Home Key: tap your iPhone or Apple Watch on the pad and walk straight inside. It works with Apple Home, Alexa, and scheduled guest codes without adding a separate bridge. Certified security and solid metal build feel built for years of front-door slams. Keep a backup physical key outside just in case your phone dies and the batteries quit together. Here's the catch before paying three-twenty-nine. Android homes won't use Apple Home Key, and there's no fingerprint reader. If you want cheaper fingerprint access, grab ULTRALOQ at three. Buy Schlage Encode Plus if you live in Apple's ecosystem and want effortless watch tap-to-unlock.",
+      "visual_cues": [
+        {
+          "match": "And number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "three-point-seven rating",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Apple Home Key",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Apple Home, Alexa",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Certified security",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "backup physical key",
+          "media": "vid_02.mp4",
+          "start": 0.8,
+          "fallback_img": "img_06.jpg"
+        },
+        {
+          "match": "Buy Schlage Encode Plus",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Recap — Best Smart Lock for Your Door",
+      "text": "Quick front-door recap before you order. Measure your door alignment first—that fixes half the bad reviews on every smart lock. Proven Wi-Fi touchscreen with re-keying at one ninety-nine? Kwikset Halo at five. Matching square handle and fingerprint pack? eufy C220 at four. Top four-point-two rating with Grade 1 hardware and handle? ULTRALOQ U-Bolt Pro at three. Sleek compact look and easy guest codes? Yale Assure 2 at two. Best Apple Watch tap-to-unlock experience? Schlage Encode Plus wins number one. Check live US links below, drop your smart-home ecosystem in the comments, and subscribe to HomeLab USA."
+    }
+  ]
+}

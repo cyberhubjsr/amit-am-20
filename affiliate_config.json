@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "include_in_shorts": false,
+  "default_tag": "wisebuyerpick-20",
+  "channel_tags": {
+    "wisebuyer": "wisebuyerpick-20",
+    "desktech": "desktechusa-20",
+    "homelab": "homelabusa-20",
+    "gearlab": "gearlabusa-20"
+  },
+  "note": "Real Amazon Associates channel tracking IDs (wisebuyerpick-20, desktechusa-20, homelabusa-20, gearlabusa-20). Official link.amazon short links in amazon_affiliate_links_all.json take priority over ?tag= fallback. Shorts keep clean descriptions pointing viewers to the Related Video (Long) where links are clickable."
+}

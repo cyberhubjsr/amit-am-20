@@ -1,0 +1,195 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Ditch the Tangled Desk Bricks",
+      "text": "Three bulky laptop bricks and a cheap power strip turn any clean desk into cable soup. We ranked five desktop GaN charging stations on Amazon using live US ratings and real port layouts. One hides AC plugs on the back while feeding sixty-five watts up front. Another packs six pure USB-C ports and two hundred watts. Here's which charger cleans up your desk best."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Anker 525 7-in-1",
+      "text": "Number five is the Anker 525 seven-in-one Charging Station, rated four-point-seven across two hundred twenty-eight buyers. If you hate staring at monitor plugs, Anker solves it simply. Three full AC outlets tuck neatly onto the back face. Up front, two USB-C and two USB-A ports stay within easy reach. Its five-foot thin cord ends in a flat wall plug that slides behind heavy desks. Primary USB-C output hits sixty-five watts—plenty for a MacBook Air, iPad, and phone. Now here's the honest catch. Plug in two hungry laptops at once and sixty-five watts splits down fast. It's also not a high-power workstation block. Buy Anker 525 if you want tidy monitor AC outlets plus everyday laptop charging in one compact strip. Skip it if you run dual heavy laptops daily.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Three full AC outlets",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "five-foot thin cord",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "Primary USB-C output",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "honest catch",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Buy Anker 525",
+          "media": "img_03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Baseus 140W + Nomos 67W Bundle",
+      "text": "At number four sits something different: the Baseus Blade 140-watt plus Nomos 67-watt Qi2 bundle. Amazon didn't show a live star count on this listing today, so check current buyer feedback through the link below. What makes this combo interesting is coverage for both desk and travel. The Blade 140-watt six-in-one strip handles a demanding sixteen-inch laptop with fast PD three-point-one power. Meanwhile, the Nomos eight-in-one station adds three AC outlets, four USB ports, and a Qi2 fifteen-watt magnetic phone pad. One kit covers your main desk and your nightstand or travel bag. You even cut out one extra magnetic puck charger from your cable pile. Here's the catch. Bundles lock you into two specific shapes, so if you only want one tiny hub, you'll pay for extra hardware. Power also splits across ports when everything charges at once. Buy this Baseus bundle if you want 140-watt laptop speed plus a Qi2 wireless dock together. Skip it if you prefer a single proven block with thousands of reviews.",
+      "visual_cues": [
+        {
+          "match": "At number four sits",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Blade 140-watt",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Nomos eight-in-one",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "covers your main desk",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Here's the catch",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Power also splits",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Buy this Baseus bundle",
+          "media": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Satechi 200W 6-Port GaN",
+      "text": "Number three is the Satechi two-hundred-watt six-port GaN Charger, rated four-point-three across one hundred forty-one buyers. This one is built straight for minimalist Mac and Thunderbolt desks. Satechi drops legacy rectangular USB-A ports completely. You get six pure USB-C ports inside a slim space-gray chassis. Its top two ports push up to one hundred forty watts each when used alone. It stands upright neatly next to a studio monitor instead of sprawling across your desk mat. Cameras, tablets, phones, and laptops all stay connected through one power cord. Now here's the trade-off. If you still own USB-A mouse receivers or older watch cables, you'll need small adapters. And with just over one hundred forty ratings, it trails UGREEN and Anker on long-term proof. Buy Satechi if your desk is already all USB-C and you love clean vertical styling. Skip it if you still plug in USB-A accessories.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "six pure USB-C ports",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "top two ports push",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "stands upright neatly",
+          "media": "vid_01.mp4",
+          "start": 0.8,
+          "fallback_img": "img_06.jpg"
+        },
+        {
+          "match": "trade-off",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Buy Satechi",
+          "media": "vid_02.mp4",
+          "start": 0.8,
+          "fallback_img": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 UGREEN Nexode 100W",
+      "text": "At number two is the UGREEN Nexode 100-watt four-port GaN charger at forty-two ninety-nine, rated four-point-six across nearly twelve thousand buyers. That review volume alone makes it the safest value pick on this list. Unlike bulky desktop stations, its foldable prongs tuck flat so it works at your desk or inside a backpack. You get three USB-C ports plus one USB-A port—enough for a MacBook Pro, tablet, phone, and earbuds. At forty-three bucks live, it beats spending over a hundred on bigger desk towers for most buyers. And it keeps temps sensible without taking up half your surge strip. Here's why it sits second. One hundred watts total slows down once two full-size laptops pull power together. Because it hangs straight off the wall outlet, loose sockets can sag under its weight too. Buy UGREEN Nexode for unbeatable value and proven travel portability. Skip it if you want a weighted desktop tower sitting flat beside your keyboard.",
+      "visual_cues": [
+        {
+          "match": "At number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "foldable prongs tuck flat",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "three USB-C ports",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "keeps temps sensible",
+          "media": "vid_01.mp4",
+          "start": 0.8,
+          "fallback_img": "img_06.jpg"
+        },
+        {
+          "match": "Here's why it sits second",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Buy UGREEN Nexode",
+          "media": "vid_02.mp4",
+          "start": 0.8,
+          "fallback_img": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Anker Prime 200W",
+      "text": "And number one is the Anker Prime 200-watt six-port GaN Desktop Station, rated four-point-six across over thirty-seven hundred reviews. This compact silver tower fixes every headache of hanging wall bricks. A single detachable cord plugs behind your desk, while six ports sit right at arm's reach. Four USB-C ports plus two USB-A ports let you power legacy cables alongside modern laptops. Even better, two USB-C ports can deliver one hundred watts each at the same time. That runs two work laptops at full speed without swapping bricks under the table. Anker's temperature monitoring also keeps the shell calm through long editing days. Here's the catch before ordering. You skip built-in AC outlets, unlike the smaller Anker 525. It's also pricier than UGREEN's forty-three-dollar travel plug—so single-laptop users can easily save cash there. Buy Anker Prime 200W if you run multiple devices every day and want clean, proven desktop power. Keep your laptop cables rated for one hundred watts too, since old sixty-watt cords throttle any GaN hub immediately.",
+      "visual_cues": [
+        {
+          "match": "And number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "detachable cord plugs",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "two USB-C ports can deliver",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "temperature monitoring",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Here's the catch",
+          "media": "vid_01.mp4",
+          "start": 0.8,
+          "fallback_img": "img_04.jpg"
+        },
+        {
+          "match": "Buy Anker Prime 200W",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Recap — Best GaN Charger for You",
+      "text": "Quick desk recap before you click buy. Need rear AC outlets plus sixty-five-watt USB-C? Anker 525 at five. Want 140-watt laptop charging paired with a Qi2 desk dock? Baseus bundle at four. Running an all-USB-C Mac setup? Satechi 200-watt at three. Best value with nearly twelve thousand reviews at forty-three bucks? UGREEN Nexode 100W at two. And for two full 100-watt laptops plus six mixed ports on one desk tower, Anker Prime 200W takes number one. Pick the wattage your actual laptop needs rather than overpaying for unused ports. Check the description links for live US prices, comment your laptop wattage below, and subscribe to DeskTech USA."
+    }
+  ]
+}

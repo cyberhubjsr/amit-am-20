@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "WiseBuyer YouTube Studio Linker",
+  "version": "1.2.3",
+  "description": "Scans your open YouTube Studio channel by date range, sets Video location to United States on Longs & Shorts, and links parent Long videos on Shorts.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://studio.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube Studio Location & Related Linker",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

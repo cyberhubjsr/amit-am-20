@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WiseBuyerPicks — 4-Channel Studio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2316c45e'/><polygon points='12,9 24,16 12,23' fill='%2306140b'/></svg>" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #121923;
+      --border: #243041;
+      --text: #e6edf3;
+      --muted: #8b9bb0;
+      --green: #16c45e;
+      --yellow: #facc15;
+      --red: #ef4444;
+      --cyan: #00e5ff;
+      --orange: #ff7e0c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px;
+      line-height: 1.45;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.2px; }
+    .sub { font-size: 12px; color: var(--muted); }
+    .btn {
+      border: 1px solid var(--border);
+      background: #1a2432;
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .btn:hover { background: #223044; }
+    .btn-primary { background: var(--green); color: #06140b; border-color: var(--green); }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-warn { background: #3b2a09; color: var(--yellow); border-color: #7c580f; }
+    .btn-danger { background: #3b1214; color: #fca5a5; border-color: #7f1d1d; }
+    .banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 13px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .pill-ok { background: rgba(22, 196, 94, 0.16); color: #4ade80; }
+    .pill-bad { background: rgba(239, 68, 68, 0.18); color: #f87171; }
+    .pill-wait { background: rgba(250, 204, 21, 0.18); color: #fde047; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(290px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 700px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .ch-name { font-size: 15px; font-weight: 700; }
+    .ch-handle { font-size: 11px; color: var(--muted); }
+    .step-row { font-size: 12px; color: var(--muted); }
+    .progress {
+      height: 6px;
+      background: #1e293b;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress > div { height: 100%; transition: width 0.3s ease; }
+    .actions { display: flex; flex-wrap: wrap; gap: 6px; }
+    .err {
+      font-size: 11px;
+      color: #fca5a5;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.25);
+      padding: 6px 8px;
+      border-radius: 6px;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .panel h2 { font-size: 14px; margin-bottom: 10px; }
+    .audit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .audit-box img {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      margin-top: 6px;
+      background: #06090e;
+    }
+    pre {
+      background: #06090e;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px;
+      font-size: 11px;
+      max-height: 220px;
+      overflow: auto;
+      color: #b7c5d6;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>WiseBuyerPicks — 4-Channel Studio</h1>
+      <div class="sub">Crash-safe local pipeline · Serial low-RAM runner · Offline affiliate check (0 HTTP hits) · Dual upload</div>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="btn" onclick="syncAffiliate()">Sync & Validate Affiliate Links</button>
+      <button class="btn btn-primary" onclick="runAll()">Run / Resume All Channels</button>
+      <button class="btn" onclick="loadStatus()">Refresh</button>
+    </div>
+  </header>
+
+  <div class="banner" id="affBanner">
+    <div><strong>Affiliate Status (Offline):</strong> Checking...</div>
+    <div class="sub" id="resumeInfo">Resume sections: 0</div>
+  </div>
+
+  <div class="banner" style="padding:9px 16px;">
+    <label style="display:flex; align-items:center; gap:8px; cursor:pointer; font-size:13px;">
+      <input type="checkbox" id="autoShutdownChk" onchange="toggleAutoShutdown(this.checked)" />
+      <span><strong>Auto-Shutdown PC</strong> after all queued videos finish (60s safety timer)</span>
+    </label>
+    <button class="btn btn-danger" onclick="cancelShutdown()">Cancel Shutdown</button>
+  </div>
+
+  <div class="grid" id="channelGrid"></div>
+
+  <div class="panel">
+    <h2>Human Audit Gate (Zero Female / Zero Amazon Logo)</h2>
+    <div class="audit-grid" id="auditGrid"></div>
+  </div>
+
+  <div class="panel">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+      <h2 style="margin:0;">Live Channel Log</h2>
+      <div style="display:flex; gap:6px;">
+        <button class="btn" onclick="loadLog('wisebuyer')">wisebuyer</button>
+        <button class="btn" onclick="loadLog('desktech')">desktech</button>
+        <button class="btn" onclick="loadLog('homelab')">homelab</button>
+        <button class="btn" onclick="loadLog('gearlab')">gearlab</button>
+      </div>
+    </div>
+    <pre id="logBox">Select a channel above to inspect its latest log output.</pre>
+  </div>
+
+  <script>
+    const STEPS = ["queued","imported","tts_done","render_done","shorts_done","thumbnail_done","audit_pending","audit_approved","drive_done","uploaded","archived"];
+    let lastGridSnapshot = "";
+    let lastAuditSnapshot = "";
+
+    function escapeHtml(s) {
+      return String(s || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadStatus() {
+      const res = await fetch('/api/status');
+      const data = await res.json();
+      const aff = data.affiliate_status || {};
+      const affEl = document.getElementById('affBanner');
+      const chk = document.getElementById('autoShutdownChk');
+      if (chk) chk.checked = Boolean(data.state && data.state.auto_shutdown);
+      const badge = aff.ok
+        ? `<span class="pill pill-ok">OK · ${aff.total} links verified offline</span>`
+        : `<span class="pill pill-bad">BLOCKED · missing=${(aff.missing||[]).length}, empty=${(aff.empty||[]).length}, dup=${(aff.duplicates||[]).length}</span>`;
+      affEl.innerHTML = `
+        <div><strong>Affiliate Status (0 HTTP hits):</strong> ${badge}</div>
+        <div class="sub">Cached resume sections: <strong>${data.resume_sections_count || 0}</strong></div>
+      `;
+
+      const SECTION_FILES = ['intro.mp4','product_5.mp4','product_4.mp4','product_3.mp4','product_2.mp4','product_1.mp4','outro.mp4'];
+      const doneSections = (data.resume_sections || []).filter(n => SECTION_FILES.includes(n));
+      const secDoneCount = doneSections.length;
+      const etaMin = Math.max(1, Math.round(((SECTION_FILES.length - secDoneCount) * 1.6)));
+
+      const gridSnapshot = JSON.stringify({ ch: data.state.channels, sec: doneSections, act: data.state.active_channel });
+      if (gridSnapshot !== lastGridSnapshot) {
+        lastGridSnapshot = gridSnapshot;
+        const grid = document.getElementById('channelGrid');
+        grid.innerHTML = '';
+        for (const key of ['wisebuyer', 'desktech', 'homelab', 'gearlab']) {
+          const ch = data.state.channels[key];
+          const doneCount = (ch.completed_steps || []).length;
+          const isRunning = ch.running || data.state.active_channel === key;
+          const pct = isRunning && ch.step === 'render_done'
+            ? Math.min(95, Math.max(18, Math.round(((secDoneCount / SECTION_FILES.length) * 100))))
+            : Math.min(100, Math.round((doneCount / STEPS.length) * 100));
+          const pillClass = isRunning ? 'pill-wait' : (ch.step === 'archived' || ch.step === 'uploaded' ? 'pill-ok' : 'pill-wait');
+          const modeApi = ch.upload_mode === 'api';
+          const liveNote = isRunning
+            ? `<div class="step-row" style="color:#fde047;"><strong>Live:</strong> ${secDoneCount}/7 video sections done · ~${etaMin} min left</div>`
+            : '';
+
+          const card = document.createElement('div');
+          card.className = 'card';
+          card.style.borderTop = `3px solid ${ch.color}`;
+          card.innerHTML = `
+            <div class="card-head">
+              <div>
+                <div class="ch-name">${ch.label}</div>
+                <div class="ch-handle">${ch.handle}</div>
+              </div>
+              <span class="pill ${pillClass}">${isRunning ? 'RUNNING' : ch.step}</span>
+            </div>
+            <div class="step-row">Topic: <strong>${escapeHtml(ch.topic || 'Not configured')}</strong></div>
+            <div class="progress"><div style="width:${pct}%; background:${ch.color};"></div></div>
+            ${liveNote}
+            <div class="step-row">Completed: ${doneCount}/${STEPS.length} · Mode: <strong style="white-space:nowrap;">${modeApi ? 'API Auto' : 'Studio Ext (0 Quota)'}</strong></div>
+            ${ch.last_error ? `<div class="err">${escapeHtml(ch.last_error)}</div>` : ''}
+            <div class="actions">
+              <button class="btn btn-primary" onclick="runChannel('${key}')">${doneCount ? 'Resume' : 'Start'}</button>
+              <button class="btn" onclick="approveAudit('${key}')">Approve Audit</button>
+              <button class="btn btn-danger" onclick="rejectAudit('${key}')">Reject</button>
+              <button class="btn btn-warn" onclick="toggleMode('${key}', '${modeApi ? 'extension' : 'api'}')">${modeApi ? 'Switch → Ext' : 'Switch → API'}</button>
+              <button class="btn" onclick="exportExt('${key}')">Export Ext JSON</button>
+            </div>
+          `;
+          grid.appendChild(card);
+        }
+      }
+
+      const auditSnapshot = JSON.stringify(data.audit_images || {});
+      if (auditSnapshot !== lastAuditSnapshot) {
+        lastAuditSnapshot = auditSnapshot;
+        const ag = document.getElementById('auditGrid');
+        const items = [
+          { k: 'audit_grid', label: 'audit_grid_1.jpg' },
+          { k: 'video_audit', label: 'video_audit.jpg' },
+          { k: 'thumbnail', label: 'thumbnail.jpg' },
+        ];
+        ag.innerHTML = items.map(it => {
+          const exists = data.audit_images && data.audit_images[it.k];
+          return `<div class="audit-box">
+            <div class="sub">${it.label}</div>
+            ${exists ? `<img src="/api/media/${it.k}?t=${Date.now()}" alt="${it.label}" />` : `<div class="sub" style="margin-top:8px;">(not generated yet)</div>`}
+          </div>`;
+        }).join('');
+      }
+    }
+
+    async function runAll() {
+      const r = await fetch('/api/run/all', { method: 'POST' });
+      alert((await r.json()).message);
+      loadStatus();
+    }
+    async function runChannel(ch) {
+      const r = await fetch(`/api/run/${ch}`, { method: 'POST' });
+      alert((await r.json()).message);
+      loadStatus();
+    }
+    async function approveAudit(ch) {
+      const r = await fetch(`/api/audit/${ch}/approve`, { method: 'POST' });
+      const d = await r.json();
+      if (!d.upload_started) {
+        alert(`Audit approved for ${ch}, but another job is currently running. Click Resume once it finishes.`);
+      }
+      loadStatus();
+    }
+    async function rejectAudit(ch) {
+      await fetch(`/api/audit/${ch}/reject`, { method: 'POST' });
+      alert(`Audit rejected for ${ch}. Delete the flagged image/clip, then click Resume.`);
+      loadStatus();
+    }
+    async function toggleMode(ch, mode) {
+      await fetch(`/api/channel/${ch}/upload-mode`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ mode }),
+      });
+      loadStatus();
+    }
+    async function exportExt(ch) {
+      const r = await fetch(`/api/upload/${ch}/export-extension`, { method: 'POST' });
+      const d = await r.json();
+      alert(`Exported ${ch} to ${d.queue_file}`);
+      loadStatus();
+    }
+    async function syncAffiliate() {
+      const r = await fetch('/api/affiliate/sync', { method: 'POST' });
+      const d = await r.json();
+      alert(`Synced ${d.synced_to_queue} links. Offline OK: ${d.ok}`);
+      loadStatus();
+    }
+    async function toggleAutoShutdown(enabled) {
+      await fetch('/api/settings/auto-shutdown', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ enabled }),
+      });
+    }
+    async function cancelShutdown() {
+      const r = await fetch('/api/settings/cancel-shutdown', { method: 'POST' });
+      const d = await r.json();
+      alert(d.message || 'Shutdown cancelled.');
+    }
+    async function loadLog(ch) {
+      const r = await fetch(`/api/logs/${ch}`);
+      const d = await r.json();
+      document.getElementById('logBox').textContent = d.log;
+    }
+
+    loadStatus();
+    setInterval(loadStatus, 5000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "round": 10,
+  "recommended_mode": "hook_first",
+  "batches": [
+    {
+      "channel": "wisebuyer",
+      "niche": "cordless string trimmer",
+      "prefix": "wisebuyer_trimmer",
+      "video_title": "Best 5 Cordless String Trimmers on Amazon | EGO 56V vs DEWALT vs WORX GT",
+      "thumb_title": "STRING TRIMMERS",
+      "products": [
+        { "rank": 5, "id": "product_5", "file": "wisebuyer_trimmer_product_5", "asin": "B00HH4K4HQ", "name": "BLACK+DECKER 20V MAX 12-Inch String Trimmer & Edger (LST300)" },
+        { "rank": 4, "id": "product_4", "file": "wisebuyer_trimmer_product_4", "asin": "B01CA4PXDW", "name": "Greenworks 40V 12-Inch Cordless String Trimmer Kit (ST40B410)" },
+        { "rank": 3, "id": "product_3", "file": "wisebuyer_trimmer_product_3", "asin": "B018S68U40", "name": "WORX 20V 12-Inch GT 3.0 Trimmer & Edger (WG163)" },
+        { "rank": 2, "id": "product_2", "file": "wisebuyer_trimmer_product_2", "asin": "B085DKD3VW", "name": "DEWALT 20V MAX XR 14-Inch Folding String Trimmer (DCST922B)" },
+        { "rank": 1, "id": "product_1", "file": "wisebuyer_trimmer_product_1", "asin": "B09RND55QM", "name": "EGO POWER+ 56V 16-Inch Line IQ + Powerload Trimmer (ST1623T)" }
+      ]
+    },
+    {
+      "channel": "desktech",
+      "niche": "powered bookshelf speakers",
+      "prefix": "desktech_speakers",
+      "video_title": "Best 5 Powered Desk Speakers on Amazon | Klipsch vs Kanto ORA vs Edifier",
+      "thumb_title": "DESK SPEAKERS",
+      "products": [
+        { "rank": 5, "id": "product_5", "file": "desktech_speakers_product_5", "asin": "B08865JM4N", "name": "Edifier R1280DBs Powered Bluetooth Bookshelf Speakers" },
+        { "rank": 4, "id": "product_4", "file": "desktech_speakers_product_4", "asin": "B087CNW9LS", "name": "Edifier R1700BTs Active Bluetooth Bookshelf Speakers" },
+        { "rank": 3, "id": "product_3", "file": "desktech_speakers_product_3", "asin": "B07MYW4Q8S", "name": "Audioengine A2+ Wireless Compact Desktop Speakers" },
+        { "rank": 2, "id": "product_2", "file": "desktech_speakers_product_2", "asin": "B0CJ41WK2D", "name": "Kanto ORA Reference Desktop Speakers (USB-C & Bluetooth)" },
+        { "rank": 1, "id": "product_1", "file": "desktech_speakers_product_1", "asin": "B0BSFX47SK", "name": "Klipsch R-40PM Powered Reference Monitors" }
+      ]
+    },
+    {
+      "channel": "homelab",
+      "niche": "drip coffee maker",
+      "prefix": "homelab_coffee",
+      "video_title": "Best 5 Drip Coffee Makers on Amazon | Moccamaster vs Breville vs Ninja",
+      "thumb_title": "COFFEE MAKERS",
+      "products": [
+        { "rank": 5, "id": "product_5", "file": "homelab_coffee_product_5", "asin": "B07S98411N", "name": "Ninja 12-Cup Programmable Coffee Brewer (CE251)" },
+        { "rank": 4, "id": "product_4", "file": "homelab_coffee_product_4", "asin": "B00MVWGQX0", "name": "Cuisinart PerfecTemp 14-Cup Programmable Coffeemaker (DCC-3200)" },
+        { "rank": 3, "id": "product_3", "file": "homelab_coffee_product_3", "asin": "B07B83DGMV", "name": "Zojirushi Fresh Brew Plus 10-Cup Thermal (EC-YTC100XB)" },
+        { "rank": 2, "id": "product_2", "file": "homelab_coffee_product_2", "asin": "B078RQVQF1", "name": "Breville Precision Brewer Thermal (BDC450BSS)" },
+        { "rank": 1, "id": "product_1", "file": "homelab_coffee_product_1", "asin": "B093DXS54M", "name": "Technivorm Moccamaster KBGV Select (Matte Black)" }
+      ]
+    },
+    {
+      "channel": "gearlab",
+      "niche": "cordless circular saw",
+      "prefix": "gearlab_circsaw",
+      "video_title": "Best 5 Cordless Circular Saws on Amazon | Milwaukee M18 vs DEWALT XR vs Makita",
+      "thumb_title": "CIRCULAR SAWS",
+      "products": [
+        { "rank": 5, "id": "product_5", "file": "gearlab_circsaw_product_5", "asin": "B099CHFN88", "name": "RYOBI ONE+ HP 18V Brushless 7-1/4-Inch Circular Saw (PBLCS300B)" },
+        { "rank": 4, "id": "product_4", "file": "gearlab_circsaw_product_4", "asin": "B007NVSTO8", "name": "DEWALT 20V MAX 6-1/2-Inch Circular Saw (DCS391B)" },
+        { "rank": 3, "id": "product_3", "file": "gearlab_circsaw_product_3", "asin": "B00NOZ08BY", "name": "Makita 18V LXT 6-1/2-Inch Cordless Circular Saw (XSS02Z)" },
+        { "rank": 2, "id": "product_2", "file": "gearlab_circsaw_product_2", "asin": "B06ZZY8KDL", "name": "DEWALT 20V MAX XR Brushless 7-1/4-Inch Saw (DCS570B)" },
+        { "rank": 1, "id": "product_1", "file": "gearlab_circsaw_product_1", "asin": "B00G0GLZF2", "name": "Milwaukee M18 FUEL 6-1/2-Inch Circular Saw (2730-20)" }
+      ]
+    }
+  ]
+}

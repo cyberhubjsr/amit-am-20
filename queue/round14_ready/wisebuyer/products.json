@@ -1,0 +1,166 @@
+{
+  "channel": "wisebuyer",
+  "render_mode": "hook_first",
+  "niche": "indoor air quality monitor",
+  "video_title": "Best 5 Air Quality Monitors on Amazon!",
+  "thumb_title": "AIR MONITORS",
+  "products": [
+    {
+      "id": "product_5",
+      "rank": 5,
+      "asin": "B08W8KS8D3",
+      "name": "Amazon Smart Air Quality Monitor (Works with Alexa)",
+      "short_name": "Amazon Smart Monitor",
+      "badge": "BUDGET ALEXA PICK",
+      "url": "https://www.amazon.com/dp/B08W8KS8D3",
+      "rating": "4.2",
+      "rating_count": "5,641",
+      "price": "$69.99",
+      "specs": "PM2.5 | VOC | CO | Humidity & Temp | Alexa Routines | Plug-In",
+      "key_specs": "PM2.5/VOC/CO | Alexa | Plug-In | 4.2★ (5,641) | $69.99",
+      "pros": [
+        "Lowest price here with direct Alexa alerts and purifier automation",
+        "Tracks PM2.5, VOCs, carbon monoxide, humidity, and temperature"
+      ],
+      "con": "No built-in screen (needs app/Echo) and skips CO2 and radon",
+      "buy_if": "You use Alexa and want an affordable auto-trigger sensor",
+      "skip_if": "You want a standalone screen with CO2 or radon readings",
+      "image_order": [
+        "img_01.jpg",
+        "img_04.jpg",
+        "img_03.jpg",
+        "img_07.jpg",
+        "img_05.jpg",
+        "img_02.jpg",
+        "img_06.jpg",
+        "img_08.jpg"
+      ],
+      "short_url": "https://link.amazon/B0dW10U1T"
+    },
+    {
+      "id": "product_4",
+      "rank": 4,
+      "asin": "B07DHXQXGK",
+      "name": "Temtop M10 Indoor Air Quality Monitor (PM2.5, TVOC, HCHO)",
+      "short_name": "Temtop M10",
+      "badge": "COMPACT SCREEN",
+      "url": "https://www.amazon.com/dp/B07DHXQXGK",
+      "rating": "4.0",
+      "rating_count": "859",
+      "price": "Check Live",
+      "specs": "PM2.5 Laser | TVOC | Formaldehyde | Color AQI LED | Rechargeable",
+      "key_specs": "PM2.5/VOC/HCHO | Screen | Portable | 4.0★ (859) | Check Live",
+      "pros": [
+        "Clean screen shows PM2.5, VOCs, HCHO, and AQI at a glance",
+        "Rechargeable pocket body moves easily between rooms"
+      ],
+      "con": "No CO2 sensor and no Wi-Fi app history logging",
+      "buy_if": "You want a portable checker for dust, smoke, and VOCs",
+      "skip_if": "You need CO2 tracking for stuffy bedrooms or app graphs",
+      "image_order": [
+        "img_01.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_09.jpg",
+        "img_05.jpg",
+        "img_02.jpg",
+        "img_08.jpg",
+        "img_07.jpg"
+      ],
+      "short_url": "https://link.amazon/B0gl0DAzg"
+    },
+    {
+      "id": "product_3",
+      "rank": 3,
+      "asin": "B085C45TX9",
+      "name": "Temtop M2000 2nd Gen Air Quality Monitor (CO2, PM2.5, PM10)",
+      "short_name": "Temtop M2000",
+      "badge": "BEST ALL-ROUNDER",
+      "url": "https://www.amazon.com/dp/B085C45TX9",
+      "rating": "4.3",
+      "rating_count": "250",
+      "price": "$209.99",
+      "specs": "NDIR CO2 | PM2.5 & PM10 | HCHO | Temp/Humidity | USB Export",
+      "key_specs": "PM2.5/PM10/CO2 | USB Export | 4.3★ (250) | $209.99",
+      "pros": [
+        "Real NDIR CO2 plus PM2.5, PM10, HCHO, and audible alarm",
+        "Exports logged room airflow data directly over USB"
+      ],
+      "con": "Bulkier body with shorter battery life than E-Ink picks",
+      "buy_if": "You want full CO2, dust, and chemical tests under $150",
+      "skip_if": "You need Wi-Fi alerts, radon, or multi-year battery life",
+      "image_order": [
+        "img_01.jpg",
+        "img_04.jpg",
+        "img_06.jpg",
+        "img_05.jpg",
+        "img_08.jpg",
+        "img_02.jpg",
+        "img_09.jpg",
+        "img_03.jpg",
+        "img_07.jpg"
+      ],
+      "short_url": "https://link.amazon/B0f024Qzs"
+    },
+    {
+      "id": "product_2",
+      "rank": 2,
+      "asin": "B07YY7BH2W",
+      "name": "Aranet4 Home Wireless CO2 Monitor (E-Ink, NDIR)",
+      "short_name": "Aranet4 Home",
+      "badge": "BEST CO2 ACCURACY",
+      "url": "https://www.amazon.com/dp/B07YY7BH2W",
+      "rating": "4.7",
+      "rating_count": "1,918",
+      "price": "$189.00",
+      "specs": "NDIR CO2 sensor, temperature, humidity, pressure, glare-free E-Ink display, Bluetooth app logging, up to 4-year AA battery life (per Amazon listing).",
+      "key_specs": "NDIR CO2 | E-Ink | Up to 4-Yr AA | 4.7★ (1,918) | $189.00",
+      "pros": [
+        "Trusted Swiss NDIR CO2 sensor for bedrooms and offices",
+        "Crisp E-Ink screen runs up to 4 years on two AA batteries"
+      ],
+      "con": "Pricey for CO2 only—no PM2.5, VOC, or radon sensors",
+      "buy_if": "You want top CO2 accuracy, silent E-Ink, and travel use",
+      "skip_if": "You need dust (PM2.5) or basement radon in one unit",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_07.jpg",
+        "img_05.jpg"
+      ],
+      "short_url": "https://link.amazon/B0eChXYwx"
+    },
+    {
+      "id": "product_1",
+      "rank": 1,
+      "asin": "B097YW5Q72",
+      "name": "Airthings View Plus Smart Air Monitor (Radon, CO2, PM2.5)",
+      "short_name": "Airthings View Plus",
+      "badge": "BEST OVERALL 7-IN-1",
+      "url": "https://www.amazon.com/dp/B097YW5Q72",
+      "rating": "4.0",
+      "rating_count": "2,040",
+      "price": "$329.99",
+      "specs": "Radon | PM2.5 | CO2 | VOC | Humidity | Temp | Pressure | Wi-Fi | E-Ink",
+      "key_specs": "7-in-1 + Radon | Wi-Fi | E-Ink | 4.0★ (2,040) | $329.99",
+      "pros": [
+        "Tracks radon, PM2.5, CO2, VOCs, temp, humidity, and pressure",
+        "Glare-free E-Ink screen with Wi-Fi phone alerts and wave check"
+      ],
+      "con": "Flagship ~$299 price is overkill for basic dust-only checks",
+      "buy_if": "You want one whole-home monitor covering radon, CO2, and smoke",
+      "skip_if": "You only need a basic ~$70–$80 room sensor",
+      "image_order": [
+        "img_10.jpg",
+        "img_04.jpg",
+        "img_07.jpg",
+        "img_01.jpg",
+        "img_06.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_05.jpg"
+      ],
+      "short_url": "https://link.amazon/B04k58TA9"
+    }
+  ]
+}

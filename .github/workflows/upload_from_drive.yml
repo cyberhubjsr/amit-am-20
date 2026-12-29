@@ -1,0 +1,119 @@
+name: Upload from Google Drive to YouTube (Zero Artifact Limit)
+
+on:
+  workflow_dispatch:
+    inputs:
+      round_folder:
+        description: "Round folder name inside WiseBuyerOutputs (e.g. round11_ready)"
+        required: true
+        default: "round11_ready"
+      channel:
+        description: "all | single (e.g. gearlab) | comma-separated (e.g. homelab,gearlab)"
+        required: true
+        default: "all"
+      drive_subfolder:
+        description: "Optional exact Drive subfolder name (leave blank for latest)"
+        required: false
+        default: ""
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    outputs:
+      channels: ${{ steps.set.outputs.channels }}
+    steps:
+      - id: set
+        run: |
+          python -c "
+          import json, os
+          raw = '''${{ github.event.inputs.channel }}'''.strip()
+          valid = ['wisebuyer', 'desktech', 'homelab', 'gearlab']
+          if not raw or raw.lower() == 'all':
+              out = valid
+          elif raw.startswith('['):
+              out = [c.strip().lower() for c in json.loads(raw) if c.strip().lower() in valid]
+          else:
+              out = [c.strip().lower() for c in raw.replace(' ', ',').split(',') if c.strip().lower() in valid]
+          assert out, f'No valid channels in: {raw}'
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('channels=' + json.dumps(out) + '\n')
+          print('Resolved channels:', out)
+          "
+
+  upload:
+    needs: resolve
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: ${{ fromJson(needs.resolve.outputs.channels) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            queue/${{ github.event.inputs.round_folder }}/${{ matrix.channel }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Drive and YouTube API dependencies
+        run: pip install -q google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+      - name: Download latest rendered output from Google Drive
+        env:
+          DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
+        run: |
+          python scripts/download_drive_batch.py \
+            --round '${{ github.event.inputs.round_folder }}' \
+            --channel '${{ matrix.channel }}' \
+            --folder '${{ github.event.inputs.drive_subfolder }}'
+
+      - name: Verify downloaded Drive layout
+        run: |
+          python -c "
+          from pathlib import Path
+          video = Path('output/final_review_video.mp4')
+          shorts = sorted(Path('output/shorts').glob('*.mp4'))
+          print('Long video:', video, 'exists=', video.is_file())
+          print('Shorts:', [p.name for p in shorts])
+          if not video.is_file():
+              raise SystemExit('Missing output/final_review_video.mp4 in Drive batch.')
+          print('Long-video-only mode: Shorts check skipped.')
+          "
+
+      - name: Prepare metadata fallback & YouTube OAuth token
+        env:
+          CLIENT_SECRETS_JSON: ${{ secrets.CLIENT_SECRETS_JSON }}
+          YT_TOKEN_WISEBUYER: ${{ secrets.YT_TOKEN_WISEBUYER }}
+          YT_TOKEN_DESKTECH: ${{ secrets.YT_TOKEN_DESKTECH }}
+          YT_TOKEN_HOMELAB: ${{ secrets.YT_TOKEN_HOMELAB }}
+          YT_TOKEN_GEARLAB: ${{ secrets.YT_TOKEN_GEARLAB }}
+        run: |
+          python -c "
+          import os, pathlib, shutil
+          ch = '${{ matrix.channel }}'
+          src = pathlib.Path('queue') / '${{ github.event.inputs.round_folder }}' / ch
+          if not pathlib.Path('products.json').is_file() and (src / 'products.json').is_file():
+              shutil.copy2(src / 'products.json', 'products.json')
+          pathlib.Path('output').mkdir(exist_ok=True)
+          for fn in ('script.json', 'shorts_meta.json', 'youtube_seo_and_description.md'):
+              if not (pathlib.Path('output') / fn).is_file() and (src / 'output' / fn).is_file():
+                  shutil.copy2(src / 'output' / fn, pathlib.Path('output') / fn)
+          pathlib.Path('client_secrets.json').write_text(os.environ['CLIENT_SECRETS_JSON'], encoding='utf-8')
+          tok_map = {
+              'wisebuyer': ('youtube_token.json', 'YT_TOKEN_WISEBUYER'),
+              'desktech':  ('youtube_token_desktech.json', 'YT_TOKEN_DESKTECH'),
+              'homelab':   ('youtube_token_homelab.json', 'YT_TOKEN_HOMELAB'),
+              'gearlab':   ('youtube_token_gearlab.json', 'YT_TOKEN_GEARLAB'),
+          }
+          fn, env_key = tok_map[ch]
+          pathlib.Path(fn).write_text(os.environ[env_key], encoding='utf-8')
+          "
+
+      - name: Upload to YouTube (1 long video/day/channel enforced)
+        run: python scripts/upload_youtube.py --channel '${{ matrix.channel }}' --auto-schedule

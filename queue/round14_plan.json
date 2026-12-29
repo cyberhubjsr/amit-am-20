@@ -1,0 +1,149 @@
+{
+  "round": 14,
+  "channels": {
+    "wisebuyer": {
+      "niche": "indoor air quality monitor",
+      "video_title": "Best 5 Air Quality Monitors on Amazon!",
+      "products": [
+        {
+          "rank": 5,
+          "asin": "B08W8KS8D3",
+          "short_name": "Amazon Smart Monitor",
+          "url": "https://www.amazon.com/dp/B08W8KS8D3"
+        },
+        {
+          "rank": 4,
+          "asin": "B07DHXQXGK",
+          "short_name": "Temtop M10",
+          "url": "https://www.amazon.com/dp/B07DHXQXGK"
+        },
+        {
+          "rank": 3,
+          "asin": "B085C45TX9",
+          "short_name": "Temtop M2000",
+          "url": "https://www.amazon.com/dp/B085C45TX9"
+        },
+        {
+          "rank": 2,
+          "asin": "B07YY7BH2W",
+          "short_name": "Aranet4 Home",
+          "url": "https://www.amazon.com/dp/B07YY7BH2W"
+        },
+        {
+          "rank": 1,
+          "asin": "B097YW5Q72",
+          "short_name": "Airthings View Plus",
+          "url": "https://www.amazon.com/dp/B097YW5Q72"
+        }
+      ]
+    },
+    "desktech": {
+      "niche": "desktop gan charging station",
+      "video_title": "Best 5 Desktop GaN Chargers on Amazon!",
+      "products": [
+        {
+          "rank": 5,
+          "asin": "B0CFTVT8V5",
+          "short_name": "Anker 525 7-in-1",
+          "url": "https://www.amazon.com/dp/B0CFTVT8V5"
+        },
+        {
+          "rank": 4,
+          "asin": "B0G25JW8LT",
+          "short_name": "Baseus 140W GaN",
+          "url": "https://www.amazon.com/dp/B0G25JW8LT"
+        },
+        {
+          "rank": 3,
+          "asin": "B0BXBQL713",
+          "short_name": "Satechi 200W 6-Port",
+          "url": "https://www.amazon.com/dp/B0BXBQL713"
+        },
+        {
+          "rank": 2,
+          "asin": "B091Z6JNX4",
+          "short_name": "UGREEN Nexode 100W",
+          "url": "https://www.amazon.com/dp/B091Z6JNX4"
+        },
+        {
+          "rank": 1,
+          "asin": "B0CT2NQ7WG",
+          "short_name": "Anker Prime 200W",
+          "url": "https://www.amazon.com/dp/B0CT2NQ7WG"
+        }
+      ]
+    },
+    "homelab": {
+      "niche": "smart door lock",
+      "video_title": "Best 5 Smart Door Locks on Amazon!",
+      "products": [
+        {
+          "rank": 5,
+          "asin": "B081FYNZ7B",
+          "short_name": "Kwikset Halo Wi-Fi",
+          "url": "https://www.amazon.com/dp/B081FYNZ7B"
+        },
+        {
+          "rank": 4,
+          "asin": "B0D1QF2Y8P",
+          "short_name": "eufy Smart Lock C220",
+          "url": "https://www.amazon.com/dp/B0D1QF2Y8P"
+        },
+        {
+          "rank": 3,
+          "asin": "B0CW3BVMQB",
+          "short_name": "ULTRALOQ U-Bolt Pro",
+          "url": "https://www.amazon.com/dp/B0CW3BVMQB"
+        },
+        {
+          "rank": 2,
+          "asin": "B0B9HVJZQV",
+          "short_name": "Yale Assure Lock 2",
+          "url": "https://www.amazon.com/dp/B0B9HVJZQV"
+        },
+        {
+          "rank": 1,
+          "asin": "B09RS6C1SJ",
+          "short_name": "Schlage Encode Plus",
+          "url": "https://www.amazon.com/dp/B09RS6C1SJ"
+        }
+      ]
+    },
+    "gearlab": {
+      "niche": "3/8 cordless ratchet wrench",
+      "video_title": "Best 5 Cordless Ratchet Wrenches on Amazon!",
+      "products": [
+        {
+          "rank": 5,
+          "asin": "B07X37XMX3",
+          "short_name": "KIMO 12V Kit",
+          "url": "https://www.amazon.com/dp/B07X37XMX3"
+        },
+        {
+          "rank": 4,
+          "asin": "B07NBR63QY",
+          "short_name": "ACDelco ARW1209P",
+          "url": "https://www.amazon.com/dp/B07NBR63QY"
+        },
+        {
+          "rank": 3,
+          "asin": "B07XPZK13F",
+          "short_name": "Makita 12V CXT RW01R1",
+          "url": "https://www.amazon.com/dp/B07XPZK13F"
+        },
+        {
+          "rank": 2,
+          "asin": "B09ZK4Z7FJ",
+          "short_name": "DEWALT XTREME DCF503B",
+          "url": "https://www.amazon.com/dp/B09ZK4Z7FJ"
+        },
+        {
+          "rank": 1,
+          "asin": "B07779CDGX",
+          "short_name": "Milwaukee M12 2557-20",
+          "url": "https://www.amazon.com/dp/B07779CDGX"
+        }
+      ]
+    }
+  }
+}

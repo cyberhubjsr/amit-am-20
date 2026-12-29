@@ -1,0 +1,45 @@
+{
+  "rotation_rule": "Rotate sequentially per channel so no two consecutive videos share the same backdrop template.",
+  "channels": {
+    "wisebuyer": {
+      "next_index": 0,
+      "templates": [
+        { "file": "templates/thumbnails/wisebuyer/tpl_01_emerald_shelf.jpg", "best_for": "General garden, lawn, outdoor living, everyday home appliances" },
+        { "file": "templates/thumbnails/wisebuyer/tpl_02_sunny_patio.jpg", "best_for": "Outdoor patio, yard tools, hoses, snow/seasonal outdoor gear" },
+        { "file": "templates/thumbnails/wisebuyer/tpl_03_clean_home_split.jpg", "best_for": "Indoor cleaning, air purifiers, humidifiers, steam mops, vacuums" },
+        { "file": "templates/thumbnails/wisebuyer/tpl_04_sky_outdoor_stage.jpg", "best_for": "Golden-hour outdoor living, blowers, mowers, pressure/patio gear" },
+        { "file": "templates/thumbnails/wisebuyer/tpl_05_crisp_mint_studio.jpg", "best_for": "Fresh air comfort, dehumidifiers, water/cleaning appliances" }
+      ]
+    },
+    "desktech": {
+      "next_index": 0,
+      "templates": [
+        { "file": "templates/thumbnails/desktech/tpl_01_dark_neon_desk.jpg", "best_for": "Keyboards, mice, headsets, creator audio/video, RGB gear" },
+        { "file": "templates/thumbnails/desktech/tpl_02_cyber_split.jpg", "best_for": "Wi-Fi routers, SSDs, hubs, speed/performance tech comparisons" },
+        { "file": "templates/thumbnails/desktech/tpl_03_modern_office_blur.jpg", "best_for": "Monitor arms, light bars, standing desks, ergonomic office gear" },
+        { "file": "templates/thumbnails/desktech/tpl_04_carbon_spotlight.jpg", "best_for": "Premium mics, webcams, docks, dark flagship tech reviews" },
+        { "file": "templates/thumbnails/desktech/tpl_05_gradient_slate.jpg", "best_for": "Minimalist monitors, laptops, chargers, Apple-style clean setups" }
+      ]
+    },
+    "homelab": {
+      "next_index": 0,
+      "templates": [
+        { "file": "templates/thumbnails/homelab/tpl_01_marble_kitchen.jpg", "best_for": "Everyday kitchen appliances, blenders, slow cookers, vacuum sealers" },
+        { "file": "templates/thumbnails/homelab/tpl_02_warm_espresso_bar.jpg", "best_for": "Coffee makers, espresso machines, kettles, warm countertop gear" },
+        { "file": "templates/thumbnails/homelab/tpl_03_stainless_chef.jpg", "best_for": "Indoor grills, air fryers, smart ovens, heavy-duty cooking gear" },
+        { "file": "templates/thumbnails/homelab/tpl_04_citrus_bright_studio.jpg", "best_for": "Juicers, nugget ice makers, prep gadgets, bright compact appliances" },
+        { "file": "templates/thumbnails/homelab/tpl_05_midnight_smart_home.jpg", "best_for": "Smart home hubs, security/lighting, modern luxury kitchen tech" }
+      ]
+    },
+    "gearlab": {
+      "next_index": 0,
+      "templates": [
+        { "file": "templates/thumbnails/gearlab/tpl_01_amber_workshop.jpg", "best_for": "Cordless drills, orbital sanders, saws, woodworking workshop tools" },
+        { "file": "templates/thumbnails/gearlab/tpl_02_concrete_grunge.jpg", "best_for": "Impact wrenches, torque wrenches, heavy-duty steel/garage equipment" },
+        { "file": "templates/thumbnails/gearlab/tpl_03_vs_garage_split.jpg", "best_for": "Head-to-head tool battles, pressure washers, jump starters, laser levels" },
+        { "file": "templates/thumbnails/gearlab/tpl_04_yellow_accent_studio.jpg", "best_for": "DEWALT/pro power tool roundups, high-contrast studio showcases" },
+        { "file": "templates/thumbnails/gearlab/tpl_05_auto_bay_bokeh.jpg", "best_for": "Automotive gear, OBD2 scanners, tire inflators, garage shop vacuums" }
+      ]
+    }
+  }
+}
