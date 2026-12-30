@@ -1,0 +1,197 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Balancing a Phone Flashlight",
+      "text": "Trying to hold a phone flashlight in your teeth under a car hood gets old fast. A strong rechargeable magnetic work light snaps straight to steel, aims where your hands work, and frees both arms. We compared five popular garage picks on Amazon from roughly thirty-five bucks to seventy dollars. Two big tool names go head to head right at the top—and the winner costs ten bucks less than you'd guess."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 OLIGHT Swivel 400-Lumen",
+      "text": "Number five is the OLIGHT Swivel Compact Rechargeable COB Work Light, rated four-point-seven stars by nearly eight hundred buyers. If you hate bulky lights weighing down your pocket, this tiny green folder is slick. It packs a bright four-hundred-lumen flood beam plus a focused front flashlight mode, all hanging from a strong magnet base and carabiner clip. The one-hundred-eighty-degree swivel stand folds flat for engine bays, electrical panels, or tent ceilings. There's even a glow-in-the-dark strip around the LED so you can spot it during blackouts. Battery life stretches long on low output, making it great for overnight roadside fixes or power outages. What's the limitation? Four hundred lumens won't light up a whole dark two-car garage the way bigger bars do, and pricing floats around thirty-five bucks when stocked. Buy OLIGHT Swivel as an ultra-compact backup tucked inside your glovebox or tool pouch. Skip it if you need high-lumen jobsite flood coverage.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "four-hundred-lumen flood",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "focused front flashlight",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "strong magnet base",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "swivel stand folds",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "glow-in-the-dark strip",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Buy OLIGHT Swivel",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 NEBO SLYDE KING 2K",
+      "text": "Number four is the NEBO SLYDE KING Two-K at forty-six ninety-nine, carrying four-point-four stars across nearly four thousand reviews. Seven hundred-plus buyers grabbed one this past month. NEBO hides a neat trick inside a classic aluminum torch body. Slide the barrel open and it exposes a hidden side COB work light bar, complete with a strong magnetic tail cap and emergency red flashing mode. Closed, it throws a serious two-thousand-lumen zoomable spotlight down the driveway. It recharges over USB-C and shrugs off rain with IPX7 waterproofing. Both brightness modes dim smoothly so you don't blind yourself staring at shiny bolts up close. Here's the catch though. Because it's shaped like a round flashlight instead of a flat hinged stand, angling the side light sideways inside tight wheel wells takes more fussing. It's also heavier in a shirt pocket than compact folders. Buy NEBO SLYDE KING if you want one tough two-in-one flashlight and emergency car light. Skip it if you live under tight hoods daily.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "two-thousand-lumen",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Slide the barrel open",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "emergency red flashing",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "strong magnetic tail",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "recharges over USB-C",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "IPX7 waterproofing",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Buy NEBO SLYDE",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Klein Tools 56403",
+      "text": "Number three is the Klein Tools fifty-six-four-zero-three at forty-nine ninety-seven, rated four-point-six stars across over thirty-three hundred buyers. Klein built this square worklight straight for electricians and panel techs. The head spins three-hundred-sixty degrees inside a rugged pivoting kickstand with built-in rare-earth magnets and nail notches for hanging anywhere. You get bright, even flood coverage on steel breaker boxes plus a rear USB port that tops up a dead phone in a pinch. Its bright safety-orange trim makes it hard to leave behind inside dark crawl spaces. Rubberized corners soak up accidental ladder knocks without rattling the lens loose. Where does it fall short? It still charges via older Micro-USB instead of modern USB-C—annoying when every other cable in your truck is Type-C. Runtime on high also drains faster than bigger packs. Spend fifty bucks on Klein for rock-solid electrical panel versatility. Skip it if Micro-USB cables drive you crazy.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "built-in rare-earth",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "steel breaker boxes",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "pivoting kickstand",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "nail notches",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "older Micro-USB",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Spend fifty bucks",
+          "media": "img_11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Milwaukee Low-Profile Magnetic Task Light",
+      "text": "Number two is the Milwaukee Low-Profile Rechargeable Magnetic Task Light at sixty-nine ninety-seven, holding an eye-opening four-point-nine stars across ninety-six verified owners. Milwaukee clearly designed this for cramped engine bays and tight under-sink cabinets. That flat red aluminum head packs strong rear magnets, folds flat right into your pocket, and throws clean true-color light so wire colors don't wash out. The battery gauge glows right on the side so you never start a brake job blind. Its metal belt clip and carabiner mount snap onto lift arms or pockets fast. It also survives oil, brake cleaner splashes, and daily shop knocks effortlessly. Now here's the honest downside. At seventy bucks, it's the priciest light in our whole test—ten dollars more than DEWALT right ahead. Its smaller listing also carries fewer total buyer reviews than Klein or NEBO. Buy Milwaukee if you demand pocket-flat toughness and spot-on color accuracy. Skip it if you want bigger value per dollar.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "flat red aluminum",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "strong rear magnets",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "cramped engine bays",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "brake job",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "pocket-flat toughness",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 DEWALT DCL183 Magnetic Jobsite Light",
+      "text": "Number one is the DEWALT DCL-one-eighty-three at fifty-nine ninety-nine, scoring four-point-seven stars across over four hundred fifty owners. Here's why DEWALT beats Milwaukee by a hair for most garages. First, you save ten full bucks while getting modern USB-C fast charging, high-output LED flood and spotlight modes, and rock-solid IP54 dust and water resistance. Second, the magnetic body sticks firmly to steel struts, truck hoods, and breaker panels without creeping downward over bumps. Its tough yellow overmold bounces back from concrete shop drops without cracking lenses. That slim rectangular profile slips easily into gloveboxes and tool drawers instead of rolling off benches like round flashlights. Plus bright high-vis yellow stands out fast when dropped in dark wheel wells. Honestly, the only real gripe is zero hanging hook on the compact tip—it relies mainly on the magnet and belt clip. Don't overspend on brand hype when DEWALT gives you USB-C, rugged drops, and crisp beam power at sixty bucks.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "high-output LED",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "rectangular profile",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "sticks firmly to steel",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "gloveboxes and tool drawers",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "concrete shop drops",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick recap before you grab one. Check whether you prefer USB-C charging or a built-in swivel hook—that decides most daily shop frustrations fast. Take OLIGHT Swivel for tiny pocket emergencies. Grab NEBO SLYDE KING for a powerful flashlight-and-worklight combo. Pick Klein Tools for electrical panels—if you don't mind Micro-USB. Choose Milwaukee for ultra-flat color accuracy. And buy DEWALT DCL-one-eighty-three for the best blend of price, USB-C charging, and shop toughness. All five verified Amazon links sit right below—drop your favorite in the comments and subscribe."
+    }
+  ]
+}

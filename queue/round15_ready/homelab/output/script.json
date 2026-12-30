@@ -1,0 +1,193 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Don't Overbuy a Stand Mixer",
+      "text": "A great stand mixer turns heavy bread dough and cookie batches from a wrist workout into ten effortless minutes. Problem is, prices on Amazon stretch from sixty bucks all the way past five hundred. Spend too little and gears groan on stiff dough. Spend too much and you're paying for power you never touch. We ranked five top-selling stand mixers side by side so you buy once and buy smart."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Hamilton Beach Classic 4-Qt",
+      "text": "Number five is the Hamilton Beach Classic Four-Quart Stand and Hand Mixer at sixty-two ninety-five. Over sixteen thousand buyers rate it four-point-two stars. Its clever party trick is versatility. Unlatch the top unit in two seconds and it turns into a portable handheld mixer for quick whipping. Six speeds plus a QuickBurst button handle cake batter, mashed potatoes, and pancake mixes without breaking a sweat. Its shift-and-stir lever lets you slide the four-quart stainless bowl sideways while mixing. It also tucks into tiny apartment cabinets far easier than heavy countertop giants. Now here's the honest catch. With just under three hundred peak watts and a light plastic frame, stiff pizza or bread dough will make it bounce and strain. It's also missing true planetary mixing action, so you still scrape the edges occasionally. Don't buy this expecting heavy sourdough loaves. Buy Hamilton Beach if you bake light desserts on a tight sixty-three-dollar budget. Skip it for dense bread dough.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Unlatch the top unit",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "cake batter",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "shift-and-stir lever",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Six speeds",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "four-quart stainless bowl",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "Buy Hamilton Beach",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Aucma 6.5-Qt 660W Stand Mixer",
+      "text": "Number four is the Aucma Six-Point-Five-Quart Stand Mixer at one hundred sixteen ninety-nine, rated four-point-six stars across over fifteen thousand reviews. Seven hundred-plus shoppers bought one this past month. If big batches matter more than a legacy badge, Aucma punches way above its price tag. You get a generous six-and-a-half-quart stainless bowl, a six-hundred-sixty-watt motor, six speeds, and suction-cup feet that lock onto smooth counters. It ships with whisk, dough hook, flat beater, and a clear splash guard. Multiple color finishes keep it looking sharp on open shelving. That big bowl handles double holiday cookie batches without spilling over the rim. What's the trade-off? It runs noticeably louder on top speed than cast-metal classics, and there's zero front power hub for pasta rollers or meat grinders. Those lightweight attachments also call for hand washing instead of the dishwasher. Buy Aucma for double-batch cookie capacity around one-twenty. Skip it if you want lifelong metal attachments.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "suction-cup feet",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "generous six-and-a-half-quart",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "splash guard",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "whisk, dough hook",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "Multiple color finishes",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "Buy Aucma for",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Cuisinart Precision Master 5.5-Qt",
+      "text": "Number three is the Cuisinart Precision Master Five-Point-Five-Quart at one hundred eighty-seven sixty-five, earning a huge four-point-seven stars across over ten thousand reviews. Honestly, this is the sweet-spot value king for most US kitchens. It swaps plastic shells for heavy die-cast metal construction, packs a sturdy five-hundred-watt motor, and jumps all the way to twelve speed settings. That slow fold setting keeps flour clouds off your shirt while mixing gently. Its brushed stainless bowl holds five-and-a-half quarts—larger than KitchenAid's Artisan—and comes with a chef's whisk, dough hook, paddle, and pour-spout shield. You even get a front power outlet for Cuisinart's pasta maker and meat grinder. Here's why it sits at number three instead of one. The attachment ecosystem is way smaller than KitchenAid's huge third-party library, and some bakers notice the head tilting slightly under thick rye dough. Even so, saving one hundred sixty bucks over KitchenAid is huge. Buy Cuisinart for serious metal value under two hundred.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "twelve speed settings",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "brushed stainless bowl",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "chef's whisk",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "dough hook",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "pour-spout shield",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Buy Cuisinart for",
+          "media": "img_11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Bosch Universal Plus 6.5-Qt",
+      "text": "Number two is the Bosch Universal Plus, a legend for serious home bread bakers sitting in the five-hundred-dollar tier. Over eleven hundred reviewers average four-point-six stars. Look at its unusual shape—Bosch puts the powerful motor underneath the bowl instead of hanging overhead. That low center of gravity lets it knead up to fourteen pounds of heavy whole-wheat yeast dough without dancing across your counter or overheating. Its huge six-point-five-quart open bowl makes adding flour mid-mix dead easy, and dual whips crush meringues in seconds. Suction feet keep it anchored even when kneading stiff bagel dough at speed. The honest drawbacks? It looks like kitchen lab gear rather than a retro centerpiece, and it's pricey if you only bake birthday cakes twice a year. Its plastic bowl doesn't feel as heirloom-heavy as polished steel either. Still, for weekly bread makers, nothing beats Bosch torque. Buy Bosch if heavy dough is your weekly routine. Skip it for casual weekend baking.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "dual whips",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "heavy whole-wheat yeast",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "weekly bread makers",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Buy Bosch if",
+          "media": "img_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 KitchenAid Artisan 5-Qt",
+      "text": "And number one is the KitchenAid Artisan Five-Quart Tilt-Head at three hundred forty-nine ninety-six, rated four-point-seven stars by nearly thirty-one thousand owners. There's a reason it owns countertops across America. That all-metal body lasts decades, holds still on the counter with heavy weight, and repairs easily if a gear ever wears out. Ten smooth speeds handle everything from airy whipped cream to sturdy pizza dough. Even better is the front power hub. One machine becomes a fresh pasta maker, meat grinder, ice cream churn, or vegetable spiralizer with dozens of attachments. You also get dozens of iconic enamel colors to match any kitchen style. Sure, it costs way more than the Cuisinart, and it's heavy enough that you'll want a permanent counter spot instead of lifting it from a cabinet. If you bake cookies once a season, grab Cuisinart or Aucma and pocket the difference. But if you want the iconic all-rounder built to outlive trends, KitchenAid Artisan still takes the crown.",
+      "visual_cues": [
+        {
+          "match": "And number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "all-metal body",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Ten smooth speeds",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "vegetable spiralizer",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "permanent counter spot",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "iconic all-rounder",
+          "media": "img_10.jpg"
+        },
+        {
+          "match": "takes the crown",
+          "media": "img_12.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Fast wrap-up. Always measure under-cabinet height before ordering, since tilt-head mixers need room to lift. Pick Hamilton Beach under sixty-five bucks for light baking. Grab Aucma if you need big six-and-a-half-quart batches on a budget. Go Cuisinart Precision Master for unbeatable metal value under two hundred. Choose Bosch Universal Plus strictly for serious weekly bread dough. And grab KitchenAid Artisan for the timeless forever mixer. Links sit below in the description and pinned comment."
+    }
+  ]
+}

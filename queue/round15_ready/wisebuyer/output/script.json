@@ -1,0 +1,197 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Overpaying to Stay Warm",
+      "text": "Cranking the house thermostat up five degrees all winter burns real cash fast. A good heated throw warms your chair for pennies an hour. We lined up five popular Amazon electric throws, all sitting between forty and forty-nine bucks. Every single one is fifty by sixty inches, yet heat levels, timers, and feel vary wildly. Here's which one belongs on your couch."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Beautyrest Plush Sherpa Heated Throw",
+      "text": "Number five is the Beautyrest Reversible Plush Sherpa Heated Throw at thirty-nine ninety-four. Over six thousand buyers rate it four-point-two stars. You get super soft plush on one side and warm sherpa on the other. The controller is dead simple. Three heat settings and a two-hour auto shutoff handle quick movie nights without menu clutter. It's also machine washable once you unplug the cord. Just skip heavy fabric softeners so the fibers stay fluffy. Beautyrest wraps it with a five-year warranty too, which beats most budget throws. Here's the catch though. Three heat steps don't give much fine tuning if level one feels cool and level two runs hot. That fixed two-hour timer also clicks off halfway through a long game or nap. Still, for under forty bucks, it's cozy and reliable. Buy it if you want a simple, gift-ready plush throw. Skip it if you need overnight timers or ten heat steps.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "controller is dead simple",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "three heat settings",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "machine washable",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "wraps it with",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "fixed two-hour timer",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "Buy it if you want",
+          "media": "img_11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Sunbeam Royal Ultra Heated Throw",
+      "text": "At number four is the Sunbeam Royal Ultra Heated Throw in gray plaid, listed at forty-four ninety-nine. Nearly sixteen thousand reviewers average four-point-two stars. Sunbeam has been building heated bedding forever, and that track record shows in safety features. This throw uses four push-button heat levels plus a four-hour auto shutoff. Insulated wire protection spreads warmth evenly instead of leaving cold corners. The royal ultra fleece stays lighter than heavy sherpa, so it doesn't feel stiff draped over your knees. Washing is easy too—unplug the controller and toss it in a gentle cold cycle. Line drying keeps the internal wires in great shape. Now here's the downside. Four heat levels still jump noticeably between settings, and the classic gray plaid style leans pretty basic. Some long-time Sunbeam owners also say newer controllers feel lighter than older models. One nice bonus: the low setting sips power, which helps if you work chilly home-office shifts. Buy Sunbeam if you trust a legacy safety brand with a four-hour timer. Skip it if you crave thick, double-layered sherpa.",
+      "visual_cues": [
+        {
+          "match": "At number four",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "four push-button heat",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Insulated wire protection",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "draped over your knees",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Washing is easy",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "gray plaid style",
+          "media": "img_11.jpg"
+        },
+        {
+          "match": "Buy Sunbeam if you",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Westinghouse 50x60 Heated Throw",
+      "text": "Number three goes to the Westinghouse fifty-by-sixty Heated Throw at forty-eight ninety-nine, carrying four-point-three stars across almost eighteen thousand ratings. That's the biggest review crowd in this whole lineup. Its standout upgrade is control range. You get six heat levels instead of three or four, plus selectable two-to-ten-hour auto shutoff. That solves the biggest annoyance of budget throws—no more waking up freezing when a short timer dies early. Flannel faces one side while sherpa lines the other, and ETL certification backs overheat protection. It also warms up quickly enough to take the bite off a cold sofa in about ten minutes. Here's what to watch out for. It costs nine bucks more than Beautyrest and hits the top price in our group. The flannel exterior also collects pet hair faster than slick fleece. Still, three thousand-plus buyers grabbed this last month alone for a reason. Buy Westinghouse if long ten-hour timers and broad heat control matter most. Skip it if you share the couch with shedding dogs.",
+      "visual_cues": [
+        {
+          "match": "Number three goes",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "six heat levels",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "two-to-ten-hour auto shutoff",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "ETL certification backs",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "overheat protection",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "biggest annoyance",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Buy Westinghouse if",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Sealy 6-Level Fast Heat Throw",
+      "text": "Number two is the Sealy Heated Throw at forty-seven ninety-nine, rated four-point-four stars across over twenty-four hundred reviews. Look closely at what Sealy gets right. Its six heat levels warm up fast and hold steady temperature without roller-coaster swings. You also get two-to-ten-hour auto shutoff, overheat protection, and even a preheat memory feature that remembers your favorite level. The digital controller screen is big, bright, and easy to read in a dark living room without squinting. Build quality feels plush right out of the box, and unplugging the cord makes laundry day simple. Avoid wringing or folding it while plugged in, and those heating wires stay flat and comfortable. What's the catch? It's priced just a dollar below Westinghouse while offering a smaller total review history. A handful of buyers also wish the power cord reached a little farther from wall outlets behind deep sectionals. Even so, it edges ahead on comfort and crisp controls. Buy Sealy for balanced warmth and an easy-read screen. Skip it if your nearest outlet sits far from your chair.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "six heat levels",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "digital controller screen",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "laundry day simple",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "edges ahead",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "Buy Sealy for",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Bedsure Thick Striped Heated Throw",
+      "text": "Taking number one is the Bedsure Thick Striped Electric Heated Throw at forty-five ninety-seven, scoring a lineup-best four-point-five stars across twelve hundred-plus buyers. Five thousand-plus shoppers picked it up this past month alone. Why does it beat costlier Westinghouse and Sealy? First, it's cheaper than both while still giving you six heat levels, ten timer options, and a one-touch preheat button. Second, the ribbed faux-rabbit texture feels genuinely thick and high-end instead of thin budget fleece. It heats evenly across its fifty-by-sixty frame, holds memory settings, and passes FCC and safety shutoff checks automatically after eight hours. It's also lightweight enough to fold neatly over an armchair without looking bulky. Honestly, there's very little to knock here. The thick ribbed pile holds onto heat even switched off, though it does take slightly longer to line dry after washing. Don't waste forty-nine bucks on older flannel models when Bedsure delivers softer fabric and faster preheat for forty-six.",
+      "visual_cues": [
+        {
+          "match": "Taking number one",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "six heat levels",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "heats evenly across",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "ribbed faux-rabbit texture",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "memory settings",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "slightly longer to line dry",
+          "media": "img_10.jpg"
+        },
+        {
+          "match": "don't waste",
+          "media": "img_12.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Here's the fast breakdown. Always unplug the controller before washing, and never plug a heated throw into a worn power strip. Grab Beautyrest under forty bucks for simple three-step naps. Pick Sunbeam if you want a classic lightweight fleece. Go Westinghouse or Sealy for ten-hour timers. And buy Bedsure if you want the softest, highest-rated throw under forty-six dollars. Every exact Amazon link sits right below in the description and pinned comment. Stay warm, and hit subscribe for the next honest breakdown."
+    }
+  ]
+}

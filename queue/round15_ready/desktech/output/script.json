@@ -1,0 +1,201 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Buying Ink Just for Labels",
+      "text": "Messy desk cables, mystery storage bins, and peeling handwritten tape make any office look cluttered. Bluetooth thermal label makers fix that fast with zero ink cartridges to dry out. We compared five top sellers on Amazon ranging from seventeen bucks up to one hundred fifteen. Some print tiny cable flags. One handles durable laminated tape built to survive years. Let's pick the right one for your desk."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Nelko P21 Bluetooth Label Maker",
+      "text": "Number five is the Nelko P21 at just sixteen ninety-eight, rated four-point-four stars by over twenty-six thousand buyers. For pocket change, you get a tiny wireless printer that fits inside a shirt pocket. It pairs straight to your phone over Bluetooth and ships with a starter tape roll. Inside the app, hundreds of templates let you knock out cable tags, kitchen jars, and folder tabs fast. Print speed hits twenty millimeters per second with a built-in cutter. USB charging keeps it ready without tossing dead batteries every month. Here's the catch though. Those direct thermal labels are small and paper-thin, so heat or sunlight fades them over time. You also have to run Nelko's proprietary rolls, and the mobile app prompts account setup that some folks dislike. Don't expect permanent industrial tags from a seventeen-dollar gadget. Buy Nelko P21 for quick, dirt-cheap home and desk labeling. Skip it for hot garages or outdoor bins.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "hundreds of templates",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Print speed hits",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "kitchen jars",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "starter tape roll",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "proprietary rolls",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "Buy Nelko P21",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Phomemo M110 Bluetooth Label Maker",
+      "text": "Number four is the Phomemo M110 at thirty-three twenty-one, holding four-point-two stars across fifty-five hundred reviews. Over one thousand buyers grabbed it this past month. Step up from the tiny Nelko and you finally get wider printing—up to two inches across. That unlocks real small-business labels, QR codes, barcodes, price tags, and clean shipping stickers. Its battery charges over USB, and the bright side LED screen shows battery and connection status at a glance. The Print Master app links cleanly to both phones and computers when you need bulk layouts. Swapping paper rolls takes seconds with the spring-loaded holder inside. Now here's the downside. Like other direct thermal printers, it only prints sharp black-and-white—zero color ink. Loading third-party label rolls can throw alignment glitches unless you buy official sizes. Still, for thirty-three bucks, it's a workhorse for side hustles. Buy M110 for wider barcode and packaging labels. Skip it if you only need skinny wire tags.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "small-business labels",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "phones and computers",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Print Master app",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "side LED screen",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "zero color ink",
+          "media": "img_12.jpg"
+        },
+        {
+          "match": "Buy M110 for",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 DYMO LetraTag 200B Value Pack",
+      "text": "Number three is the DYMO LetraTag 200B Value Pack at forty-nine ninety-nine, rated four-point-three stars across sixteen hundred buyers. If you prefer a household office brand over import apps, DYMO makes setup dead simple. It comes boxed with extra plastic and paper tape cassettes so you don't run dry on day one. Auto Bluetooth pairing connects in seconds without hunting through device menus. Smudge-free printing works great on binders, chargers, water bottles, and supply drawers. Plus the cassette shells use eighty percent recycled plastic. You can also toss it straight inside a backpack pocket for travel or classroom gear. Here's where it stumbles. Resolution sits at one hundred sixty DPI, noticeably softer than sharper thermal rivals if you print tiny fonts. Replacement DYMO cassettes also cost more per foot than bulk thermal rolls. You'll also need AA batteries unless you run rechargeables. Spend fifty bucks here for reliable brand-name simplicity and included starter tapes. Skip it if you print crisp logos or dozens of barcodes daily.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Auto Bluetooth pairing",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Smudge-free printing",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "recycled plastic",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "brand-name simplicity",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "binders",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Skip it if",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 NIIMBOT B21 Retro Label Maker",
+      "text": "Number two is the NIIMBOT B21 at sixty-five ninety-nine, earning four-point-five stars from forty-six hundred buyers. Honestly, it's easily the best-looking printer on this desk lineup. That vintage typewriter shell comes in rich red, cream, green, and black—and looks cool sitting beside a monitor. Function backs up the look too. It prints labels up to two inches wide, auto-recognizes loaded roll sizes, and cranks out crisp barcodes, pantry stickers, and boutique tags without ink. Battery life lasts days per charge on light office work. Printing batches of twenty shelf labels happens smoothly without paper jams or crooked feed. Here's the catch to know before clicking buy. NIIMBOT locks you to RFID-chipped official label rolls. Generic third-party rolls won't print, pushing long-term tape costs up if you label heavily. The desktop driver is also pickier than its smooth mobile app. Buy NIIMBOT B21 for sharp wider stickers and standout desk style. Skip it if you refuse brand-locked tape rolls.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "looks cool sitting",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "pantry stickers",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "auto-recognizes loaded",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "official label rolls",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "rich red, cream",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "Buy NIIMBOT B21",
+          "media": "img_11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Brother P-touch Cube Plus PT-P710BT",
+      "text": "Number one is the Brother P-touch Cube Plus PT-P710BT at one hundred fourteen ninety-nine, rated four-point-five stars across twenty-five hundred buyers. Yes, it costs nearly twice the NIIMBOT. Here's why it's still worth every extra dollar for a serious desk or IT setup. Unlike basic direct-thermal printers, Brother prints onto laminated TZe tape up to twenty-four millimeters wide. Those labels laugh off water, grease, sunlight, scratches, and peeling inside hot PC cases or garages. It connects over Bluetooth to phones or USB to your Windows or Mac desktop, and automatically cuts every label clean. Rechargeable power eliminates AA batteries forever. Brother's desktop editor also handles sequential serial numbers and custom SVG icons cleanly. The honest downside? Official TZe cartridges cost more upfront, and the boxy Cube stays parked on a desk rather than riding in jeans. Don't drop one-fifteen if you only label spice jars once a year—grab the Nelko. Buy Brother when labels need to survive years.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "clean",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Windows or Mac desktop",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "spice jars",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "laminated TZe tape",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "Rechargeable power",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Buy Brother when",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Here's your shortcut. Before buying, check replacement tape roll prices—that's where cheap printers sneak up on you over a year. Grab Nelko P21 at seventeen bucks for quick home drawers. Pick Phomemo M110 for wider shipping and barcode stickers. Go DYMO for classic cassettes, or NIIMBOT B21 for great looks and two-inch rolls. And step up to Brother Cube Plus if you need permanent, waterproof desk labels. All five verified Amazon links are waiting below in the description and pinned comment."
+    }
+  ]
+}
