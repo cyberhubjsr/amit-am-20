@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       round_folder:
-        description: "Round folder inside queue/ (e.g. round14_ready)"
+        description: "Round folder inside queue/ (e.g. round15_ready)"
         required: true
-        default: "round14_ready"
+        default: "round15_ready"
       channels:
         description: "all | single (e.g. desktech) | comma-separated (e.g. homelab,gearlab)"
         required: false
@@ -136,54 +136,24 @@ jobs:
       - name: Post-render technical delivery check
         run: python scripts/quality_gate.py post --output output --tech-only
 
-      - name: Back up complete batch directly to Drive (if repo secret set)
-        id: direct_drive
-        if: ${{ !cancelled() }}
+      - name: Upload complete batch directly to Google Drive
         env:
           DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
         run: |
-          if [ -f "output/final_review_video.mp4" ] && [ -n "$DRIVE_TOKEN_JSON" ]; then
-            echo ">>> Uploading directly to Google Drive (bypasses GitHub 500MB artifact limit)..."
-            python scripts/upload_drive.py --round '${{ github.event.inputs.round_folder }}' --channel '${{ matrix.channel }}' --timestamp '${{ needs.resolve.outputs.folder_timestamp }}'
-            touch output/.drive_uploaded
-            echo "uploaded=true" >> "$GITHUB_OUTPUT"
-          else
-            echo ">>> Skipping direct Drive backup (missing output/final_review_video.mp4 or DRIVE_TOKEN_JSON)."
-            echo "uploaded=false" >> "$GITHUB_OUTPUT"
+          if [ ! -f "output/final_review_video.mp4" ]; then
+            echo "::error::Missing output/final_review_video.mp4 after render."
+            exit 1
           fi
-
-      - name: Stage slim output bundle for GitHub Artifact
-        if: ${{ !cancelled() }}
-        run: |
-          python -c "
-          import pathlib, shutil
-          if not pathlib.Path('output').is_dir():
-              raise SystemExit(0)
-          bundle = pathlib.Path('backup_bundle')
-          bundle.mkdir(exist_ok=True)
-          shutil.copytree(pathlib.Path('output'), bundle / 'output', dirs_exist_ok=True)
-          products = pathlib.Path('products.json')
-          if products.is_file():
-              shutil.copy2(products, bundle / products.name)
-          logs = bundle / 'logs'
-          logs.mkdir(exist_ok=True)
-          for report in pathlib.Path('logs').glob('quality_gate_*.json'):
-              shutil.copy2(report, logs / report.name)
-          "
-
-      - name: Upload rendered outputs as Artifact
-        if: always()
-        continue-on-error: true
-        uses: actions/upload-artifact@v4
-        with:
-          name: ${{ github.event.inputs.round_folder }}-${{ matrix.channel }}
-          path: backup_bundle/
-          if-no-files-found: warn
-          retention-days: 2
+          if [ -z "$DRIVE_TOKEN_JSON" ]; then
+            echo "::error::DRIVE_TOKEN_JSON secret is required for direct Google Drive upload."
+            exit 1
+          fi
+          echo ">>> Uploading directly to Google Drive (no GitHub Artifact/zip)..."
+          python scripts/upload_drive.py --round '${{ github.event.inputs.round_folder }}' --channel '${{ matrix.channel }}' --timestamp '${{ needs.resolve.outputs.folder_timestamp }}'
 
   deliver:
     needs: [resolve, render]
-    if: ${{ success() }}
+    if: ${{ success() && github.event.inputs.auto_upload == 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: production-review
@@ -207,15 +177,16 @@ jobs:
       - name: Install Drive and YouTube API dependencies
         run: pip install -q google-api-python-client google-auth-httplib2 google-auth-oauthlib
 
-      - name: Download render artifact
-        continue-on-error: true
-        uses: actions/download-artifact@v4
-        with:
-          name: ${{ github.event.inputs.round_folder }}-${{ matrix.channel }}
-          path: .
+      - name: Download rendered batch directly from Google Drive
+        env:
+          DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
+        run: |
+          python scripts/download_drive_batch.py \
+            --round '${{ github.event.inputs.round_folder }}' \
+            --channel '${{ matrix.channel }}' \
+            --folder '${{ matrix.channel }}_${{ needs.resolve.outputs.folder_timestamp }}'
 
       - name: Prepare YouTube credentials
-        if: ${{ github.event.inputs.auto_upload == 'true' }}
         env:
           CLIENT_SECRETS_JSON: ${{ secrets.CLIENT_SECRETS_JSON }}
           YT_TOKEN_WISEBUYER: ${{ secrets.YT_TOKEN_WISEBUYER }}
@@ -238,23 +209,10 @@ jobs:
           "
 
       - name: Upload reviewed long video to YouTube
-        if: ${{ github.event.inputs.auto_upload == 'true' }}
         run: |
           if [ -f "output/final_review_video.mp4" ]; then
             python scripts/upload_youtube.py --channel '${{ matrix.channel }}' --auto-schedule
           else
-            echo "::warning::Skipping YouTube upload because output/final_review_video.mp4 was not in artifact (check Google Drive backup)."
-          fi
-
-      - name: Back up complete batch to Drive
-        if: always()
-        env:
-          DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
-        run: |
-          if [ -f "output/.drive_uploaded" ]; then
-            echo "Already uploaded directly to Google Drive in render job; skipping duplicate upload."
-          elif [ -f "output/final_review_video.mp4" ] && [ -n "$DRIVE_TOKEN_JSON" ]; then
-            python scripts/upload_drive.py --round '${{ github.event.inputs.round_folder }}' --channel '${{ matrix.channel }}' --timestamp '${{ needs.resolve.outputs.folder_timestamp }}'
-          else
-            echo "Skipping fallback Drive upload in deliver job (either already uploaded directly in render or artifact unavailable)."
+            echo "::error::Missing output/final_review_video.mp4 after Drive download."
+            exit 1
           fi
