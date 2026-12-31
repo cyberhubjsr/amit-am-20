@@ -22,7 +22,7 @@ Pulling a good steak 90 seconds late ruins dinner. We ranked five top sous vide 
 • Price / Rating: $82.99 | 4.4★ (289 reviews)
 • Key Specs: 1100W brushless motor, WiFi alerts, IPX7, angled display
 • What's Good: Quiet modern styling in the ~$83 budget tier
-• Trade-Off: Smaller review history (<300) & 5GHz quirks
+• Trade-Off: Smaller review history (under 300) & 5GHz quirks
 • BUY IF: You want quiet entry-level WiFi sous vide
 • SKIP IF: You want multi-year proven support
 • Amazon Link: https://link.amazon/B0aFUPcDv

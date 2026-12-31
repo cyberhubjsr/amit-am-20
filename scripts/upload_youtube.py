@@ -494,6 +494,19 @@ def compute_next_usa_long_slot(channel: str, youtube=None) -> str:
     return fallback.replace(hour=17, minute=10, second=0, microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def sanitize_youtube_description(description: str, max_chars: int = 4980) -> str:
+    """Strip characters forbidden by YouTube Data API v3 (`<`, `>`, null bytes) and keep <= 5000 chars."""
+    s = (description or "").replace("\x00", "")
+    s = re.sub(r"<=\s*(\$?\d)", r"up to \1", s)
+    s = re.sub(r">=\s*(\$?\d)", r"at least \1", s)
+    s = re.sub(r"<\s*(\$?\d)", r"under \1", s)
+    s = re.sub(r">\s*(\$?\d)", r"over \1", s)
+    s = s.replace("<", "").replace(">", "")
+    if len(s) > max_chars:
+        s = s[:max_chars].rstrip()
+    return s
+
+
 def upload_video(
     youtube,
     video_path: Path,
@@ -513,10 +526,13 @@ def upload_video(
     if publish_at:
         status_body["publishAt"] = publish_at
 
+    safe_title = title.replace("<", "").replace(">", "")[:100]
+    safe_desc = sanitize_youtube_description(description)
+
     body = {
         "snippet": {
-            "title": title[:100],
-            "description": description,
+            "title": safe_title,
+            "description": safe_desc,
             "tags": tags,
             "categoryId": category_id,
             "defaultLanguage": "en-US",
