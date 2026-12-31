@@ -1,0 +1,197 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Overcooking Steak by Two Minutes",
+      "text": "Pulling a pricey steak ninety seconds too late turns tender medium-rare into dry gray disappointment. A sous vide immersion circulator holds water to the exact degree so food stays edge-to-edge perfect every single night. We compared five top sellers on Amazon from around eighty-five bucks to two-hundred-fifty. One big name gets undercut sharply on price—let's see who wins your kitchen."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 KitchenBoss WiFi Sous Vide",
+      "text": "Number five is the KitchenBoss Ultra-Quiet WiFi Sous Vide Cooker, rated four-point-four stars across nearly three hundred reviews. Designed with a sleek stainless collar and angled color display, it heats fast on eleven hundred watts while running surprisingly quiet inside deep stockpots. WiFi app scheduling lets you check bath temperature straight from your couch, and full IPX7 waterproofing shrugs off sink splashes during cleanup. Its brushless motor avoids the annoying high-pitched whine found on cheap budget sticks. Built-in presets also simplify steaks, chicken breasts, and soft-boiled eggs for total beginners. Now here's the catch to consider. With under three hundred reviews, its long-term reliability record is thinner than Anova or INKBIRD. A few buyers also note occasional WiFi pairing quirks on crowded five-gigahertz routers. Still, pricing floats right around eighty-three bucks when stocked, making it an easy entry into app-controlled precision cooking. Buy KitchenBoss if you want quiet modern styling and WiFi alerts under ninety dollars. Skip it if you want multi-year proven support.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "angled color display",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "heats fast",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "WiFi app scheduling",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "full IPX7 waterproofing",
+          "media": "img_12.jpg"
+        },
+        {
+          "match": "stainless collar",
+          "media": "img_10.jpg"
+        },
+        {
+          "match": "Buy KitchenBoss if",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Greater Goods 1100W Cooker",
+      "text": "Number four is the Greater Goods eleven-hundred-watt Sous Vide Cooker at eighty-nine ninety-nine, earning a standout four-point-six stars across nearly two thousand reviews. Look at its best design choice: zero WiFi, zero mandatory app, zero account sign-ups. You just clamp it to a pot, spin the clean top dial to exact time and temperature, and press start. Its sturdy eleven-hundred-watt heater climbs quickly to steak temperature while staying whisper-quiet in small apartments. Cleanup takes ten seconds since the stainless sleeve twists right off. Color-coded status lights tell you from across the kitchen when water is preheating or ready. It even ships with a neat storage sleeve that keeps drawers scratch-free. What's the trade-off? You obviously lose remote phone alerts during twelve-hour pork shoulder cooks when you leave the house. Its chunky clamp can also crowd shallow saucepans. Even so, four-point-six stars speak volumes about hassle-free reliability. Buy Greater Goods if you hate buggy kitchen apps and want pure simple controls under ninety bucks. Skip it if you want remote phone tracking.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "spin the clean top dial",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "eleven-hundred-watt heater",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "remote phone alerts",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "whisper-quiet",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "chunky clamp",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "stainless sleeve",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 INKBIRD ISV-100W WiFi",
+      "text": "Number three is the INKBIRD ISV-one-hundred-W, backed by four-point-five stars across over fifty-four hundred reviews. That massive crowd proves you don't need to drop two hundred fifty bucks for dependable WiFi sous vide. One thousand watts circulate water evenly around thick ribeyes or salmon fillets, while the smooth mobile app ships with fourteen preset recipes right inside. It warns you when water drops low, tracks timers quietly, and holds rock-steady temperature within a fraction of a degree. Multiple family members can even monitor the same cook from their own phones. Here's the honest downside though. Only two-point-four-gigahertz WiFi connects—if your router hides separate bands, pairing takes an extra minute. Its bright blue screen also looks slightly more utilitarian than sleek brushed steel models. Still, priced under a hundred bucks historically, value is stellar. Buy INKBIRD for reliable long-cook phone monitoring without premium markup. Skip it if you refuse setting up two-point-four-gigahertz WiFi.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "fourteen preset recipes",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "mobile app",
+          "media": "vid_02.mp4"
+        },
+        {
+          "match": "circulate water evenly",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "rock-steady temperature",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "One thousand watts",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "Buy INKBIRD for",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Breville Joule Turbo",
+      "text": "Number two is the Breville Joule Turbo at two hundred forty-nine ninety-six, rated four-point-three stars across nearly eight hundred buyers. Compact design is Joule's superpower. It's barely taller than a spice mill, tucks effortlessly inside any utensil drawer, and latches upright onto steel pots via a strong magnetic base instead of a clunky plastic clamp. Its Turbo mode speeds up everyday cooks intelligently using real-time heat modeling inside Breville's slick visual-doneness app. Food quality is phenomenal. Preheating from cold tap water happens noticeably faster than budget wands too. Now here's the dealbreaker for plenty of cooks. There are zero buttons and zero screen on the stick itself—without your phone, you can't even set a temperature. Plus at two-fifty, it costs eighty bucks more than Anova and nearly triple Greater Goods. Buy Breville Joule Turbo for tiny drawer storage and guided Turbo recipes. Skip it if you ever want manual buttons on the unit.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "visual-doneness app",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "magnetic base",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "barely taller than",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "zero buttons",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Turbo mode",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Anova Precision Cooker 3.0",
+      "text": "Taking number one is the Anova Precision Cooker Three-Point-Zero at one hundred sixty-nine dollars, carrying four-point-four stars across sixteen hundred-plus owners. Anova basically invented home sous vide, and version three fixes almost every old annoyance. You get dual-band WiFi that connects smoothly on modern routers, eleven hundred watts of crisp circulation power, and a bright tilted two-line touchscreen so you can cook manually without grabbing your phone. Its adjustable stainless clamp locks solidly to deep Dutch ovens or polycarbonate tubs alike, and the skirt twists off fast for dishwashing. Water circulation stays impressively even across multi-steak dinner baths. The honest drawback? Anova's app now puts premium recipe guides behind an optional paid subscription, though manual controls stay completely free forever. Still, don't spend two-fifty on Breville just to lose on-device buttons. For power, build quality, and effortless daily use, Anova Three-Point-Zero takes first place.",
+      "visual_cues": [
+        {
+          "match": "Taking number one",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "bright tilted two-line",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "eleven hundred watts",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "adjustable stainless clamp",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "manual controls",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Dutch ovens",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "takes first place",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick kitchen tip before buying: clip any sous vide onto a silicone trivet so hot water never scorches quartz counters, and cover long baths with foil to cut evaporation overnight. Grab KitchenBoss for low-cost WiFi. Pick Greater Goods under ninety bucks if you want zero apps. Choose INKBIRD for proven budget phone alerts. Go Breville Joule Turbo strictly for ultra-tiny storage. And buy Anova Three-Point-Zero for the best mix of manual screen and dual-band WiFi. All five verified links sit below—subscribe for more honest kitchen tests."
+    }
+  ]
+}

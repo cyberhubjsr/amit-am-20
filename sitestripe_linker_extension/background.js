@@ -13,6 +13,27 @@ const STORAGE_KEYS = {
 };
 
 let stopRequested = false;
+let activeBatch = false;
+
+function withTimeout(promise, ms, label = "Operation") {
+  let timer;
+  const timeout = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`${label} timed out after ${Math.round(ms / 1000)}s`)), ms);
+  });
+  return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+}
+
+chrome.runtime.onStartup.addListener(() => {
+  if (!activeBatch) {
+    updateRunnerState({ running: false, lastMessage: "Ready." });
+  }
+});
+
+chrome.runtime.onInstalled.addListener(() => {
+  if (!activeBatch) {
+    updateRunnerState({ running: false, lastMessage: "Ready (extension reloaded)." });
+  }
+});
 
 async function getStorage(keys) {
   return chrome.storage.local.get(keys);
@@ -64,7 +85,7 @@ function extractAsinFromUrl(url) {
   return m ? m[1].toUpperCase() : "";
 }
 
-function waitForTabComplete(tabId, timeoutMs = 45000) {
+function waitForTabComplete(tabId, timeoutMs = 12000) {
   return new Promise((resolve) => {
     const timer = setTimeout(() => {
       chrome.tabs.onUpdated.removeListener(onUpdated);
@@ -528,21 +549,26 @@ async function saveLinkForAsin(asin, shortUrl, fullUrl = "", source = "sitestrip
   await setStorage({ [STORAGE_KEYS.saved]: saved, [STORAGE_KEYS.failed]: failed });
 }
 
-async function waitForSiteStripeReady(tabId, expectedAsin, timeoutMs = 15000) {
+async function waitForSiteStripeReady(tabId, expectedAsin, timeoutMs = 12000) {
   const start = Date.now();
   while (Date.now() - start < timeoutMs) {
+    if (stopRequested) return false;
     try {
       const tab = await chrome.tabs.get(tabId);
       const curAsin = extractAsinFromUrl(tab?.url || "");
       if (curAsin === expectedAsin) {
-        const probe = await chrome.scripting.executeScript({
-          target: { tabId },
-          world: "MAIN",
-          func: () => {
-            const btn = document.querySelector("#amzn-ss-get-link-button, #amzn-ss-text-link a, [id^='amzn-ss-get-link']");
-            return !!btn;
-          },
-        });
+        const probe = await withTimeout(
+          chrome.scripting.executeScript({
+            target: { tabId },
+            world: "MAIN",
+            func: () => {
+              const btn = document.querySelector("#amzn-ss-get-link-button, #amzn-ss-text-link a, [id^='amzn-ss-get-link']");
+              return !!btn;
+            },
+          }),
+          4000,
+          "SiteStripe probe"
+        );
         if (probe?.[0]?.result) {
           await sleep(180);
           return true;
@@ -553,7 +579,7 @@ async function waitForSiteStripeReady(tabId, expectedAsin, timeoutMs = 15000) {
         return true;
       }
     } catch (_e) {
-      // Tab still navigating — retry shortly
+      // Tab still navigating or briefly busy — retry shortly
     }
     await sleep(250);
   }
@@ -561,7 +587,13 @@ async function waitForSiteStripeReady(tabId, expectedAsin, timeoutMs = 15000) {
 }
 
 async function runBatch({ channel, videoKey, limit = 0, delayMs = 2000, trackingId = "", trackingMap = {} }) {
+  if (activeBatch) {
+    await updateRunnerState({ lastMessage: "Batch already running — click Pause first to reset." });
+    return;
+  }
+  activeBatch = true;
   stopRequested = false;
+  try {
   const mergedMap = { ...DEFAULT_TRACKING_MAP, ...(trackingMap || {}) };
   const allItems = await loadMergedQueue();
   const st = await getStorage([STORAGE_KEYS.saved, STORAGE_KEYS.failed]);
@@ -648,18 +680,26 @@ async function runBatch({ channel, videoKey, limit = 0, delayMs = 2000, tracking
       const tabNow = await chrome.tabs.get(targetTab.id);
       const alreadyThere = extractAsinFromUrl(tabNow?.url || "") === item.asin;
       if (!alreadyThere) {
-        await chrome.tabs.update(targetTab.id, { url: item.url });
-        await waitForSiteStripeReady(targetTab.id, item.asin, 15000);
+        await chrome.tabs.update(targetTab.id, { url: item.url, active: true });
+        await waitForSiteStripeReady(targetTab.id, item.asin, 12000);
       } else {
         await sleep(250);
       }
+      if (stopRequested) {
+        await updateRunnerState({ running: false, lastMessage: "Paused by user." });
+        return;
+      }
 
-      const execRes = await chrome.scripting.executeScript({
-        target: { tabId: targetTab.id },
-        world: "MAIN",
-        func: pageGrabSiteStripe,
-        args: [{ inspectOnly: false, trackingId: item._targetTag || trackingId }],
-      });
+      const execRes = await withTimeout(
+        chrome.scripting.executeScript({
+          target: { tabId: targetTab.id },
+          world: "MAIN",
+          func: pageGrabSiteStripe,
+          args: [{ inspectOnly: false, trackingId: item._targetTag || trackingId }],
+        }),
+        30000,
+        `Grab ${item.asin}`
+      );
       const res = execRes?.[0]?.result || { ok: false, error: "Empty script result." };
 
       if (res.ok && res.short_url) {
@@ -698,7 +738,7 @@ async function runBatch({ channel, videoKey, limit = 0, delayMs = 2000, tracking
         }
       }
     } catch (err) {
-      failed[item.asin] = err.message;
+      failed[item._chKey || item.asin] = err.message;
       await setStorage({ [STORAGE_KEYS.failed]: failed });
       await updateRunnerState({
         lastMessage: `Error ${item.asin}: ${err.message}`,
@@ -706,7 +746,7 @@ async function runBatch({ channel, videoKey, limit = 0, delayMs = 2000, tracking
       });
     }
 
-    if (idx < batchItems.length - 1) {
+    if (idx < batchItems.length - 1 && !stopRequested) {
       const jitter = Math.floor(Math.random() * 500);
       await sleep(Math.max(800, delayMs) + jitter);
     }
@@ -718,6 +758,15 @@ async function runBatch({ channel, videoKey, limit = 0, delayMs = 2000, tracking
     totalInBatch: batchItems.length,
     lastMessage: `Done! Saved ${doneCount}/${batchItems.length} SiteStripe short link(s).`,
   });
+  } catch (fatalErr) {
+    await updateRunnerState({
+      running: false,
+      lastMessage: `Stopped due to error: ${fatalErr?.message || String(fatalErr)}`,
+      lastDebug: JSON.stringify({ fatal: fatalErr?.message || String(fatalErr) }, null, 2),
+    }).catch(() => {});
+  } finally {
+    activeBatch = false;
+  }
 }
 
 chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
@@ -726,12 +775,18 @@ chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
       if (msg.type === "GET_STATE") {
       const items = await loadMergedQueue();
       const st = await getStorage([STORAGE_KEYS.saved, STORAGE_KEYS.failed, STORAGE_KEYS.runner]);
+      let runner = st[STORAGE_KEYS.runner] || { running: false, lastMessage: "Ready" };
+      // Heal stale MV3 state so UI never stays frozen on "Running (0/20)"
+      if (runner.running && !activeBatch) {
+        runner = { ...runner, running: false, lastMessage: "Ready (cleared stuck run state)." };
+        await setStorage({ [STORAGE_KEYS.runner]: runner });
+      }
       sendResponse({
         ok: true,
         items,
         saved: st[STORAGE_KEYS.saved] || {},
         failed: st[STORAGE_KEYS.failed] || {},
-        runner: st[STORAGE_KEYS.runner] || { running: false, lastMessage: "Ready" },
+        runner,
       });
     } else if (msg.type === "START_BATCH") {
       runBatch({
@@ -745,7 +800,11 @@ chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
       sendResponse({ ok: true });
     } else if (msg.type === "PAUSE_BATCH") {
       stopRequested = true;
-      await updateRunnerState({ running: false, lastMessage: "Pause requested..." });
+      if (!activeBatch) {
+        await updateRunnerState({ running: false, lastMessage: "Ready (cleared stuck state)." });
+      } else {
+        await updateRunnerState({ running: false, lastMessage: "Paused — stopping current step..." });
+      }
       sendResponse({ ok: true });
     } else if (msg.type === "OPEN_PRODUCT_URL") {
       const [active] = await chrome.tabs.query({ active: true, currentWindow: true });

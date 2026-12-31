@@ -1,0 +1,197 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Hunting Through Alt-Tab Menus",
+      "text": "Whether you edit video, stream live, or jump across Zoom calls all day, memorizing thirty keyboard shortcuts wears thin fast. A programmable LCD stream controller puts every action behind one crisp glowing button. We compared five popular decks on Amazon from fifty-five bucks to nearly one-fifty. One dominates creator setups worldwide—and costs less than Razer's pricier contender."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 VSDINSIDE 15-Key Macro Pad",
+      "text": "Number five is the VSDINSIDE fifteen-key Macro Keypad at fifty-four ninety-nine, rated four-point-four stars across over nine hundred reviews. For less than half an Elgato, you get fifteen customizable LCD keys on an angled stand with subtle RGB edge lighting. Drag actions inside its companion app to trigger OBS scenes, mute mics, launch apps, or fire multi-step work macros on Windows or Mac. Plug-and-play USB setup takes five minutes. You can even swap custom PNG icons so every button reads clearly in dim editing rooms. A solid braided cable helps keep desk routing tidy from day one. Here's where the budget price shows. Its plugin store is far smaller than Elgato's massive ecosystem, and the software interface feels clunky when building complex conditional macros. Some users also report occasional wake-from-sleep disconnects after major OS updates. Even so, it punches hard at fifty-five bucks. Buy VSDINSIDE if you want cheap glowing LCD shortcuts for everyday productivity. Skip it if you rely on dozens of niche broadcast plugins.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "fifteen customizable LCD",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "angled stand",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "trigger OBS scenes",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Windows or Mac",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "software interface",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "Buy VSDINSIDE if",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 FIFINE AmpliGame D6",
+      "text": "Number four is the FIFINE AmpliGame D6, earning a standout four-point-six stars from nine hundred fifty buyers. FIFINE keeps winning budget creator desks, and the D6 explains why. Fifteen crisp LCD buttons sit inside a clean slanted body wrapped with customizable RGB glow. One press fires chain actions—opening apps, switching camera scenes, pasting text snippets, or toggling audio channels cleanly. The buttons feel snappy without cheap mushy rattle, and the USB-C cable detaches cleanly for tidy desk routing. Rubber desk pads keep it from sliding back every time you tap keys mid-stream. Screen brightness adjusts cleanly so late-night streams never glare into your webcam. What's missing? There are zero rotary volume knobs, and its desktop software still trails Elgato in third-party app depth. Pricing also floats near sixty-five bucks, just a notch above VSDINSIDE. Still, its four-point-six rating shows strong reliability out of the box. Buy FIFINE D6 for crisp tactile feel and great budget RGB style. Skip it if physical mixing dials matter most.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "chain actions",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "opening apps",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "RGB glow",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "switching camera scenes",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "desktop software",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "USB-C cable detaches",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 ULANZI D200X Stream Controller",
+      "text": "Number three is the ULANZI D200X at one hundred nine ninety-nine, rated four-point-one stars across ninety-five reviews. Its big hook is clever hardware versatility. Besides fourteen LCD keys, ULANZI gives you three physical rotary knobs—awesome for scrolling timelines, zooming photos, or balancing mic gain—and builds an eight-in-one USB hub right underneath the stand with SD card slots. That saves desk cable clutter on laptop-driven editing rigs. One cable handles both your shortcuts and quick card transfers after shooting. Now here's why it sits at third instead of first. With under one hundred reviews and a four-point-one average, software polish lags noticeably behind Elgato and Loupedeck. Setting up custom icon packs takes extra tweaking, and priced at one-ten, it lands only ten bucks below Elgato MK.2. Don't expect the same plug-and-play polish on day one. Buy ULANZI D200X if you want built-in knobs plus an integrated desk dock in one shell. Skip it for rock-solid mainstream software.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "three physical rotary",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "eight-in-one USB hub",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "SD card slots",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "editing rigs",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "under one hundred",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "one shell",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Razer Stream Controller",
+      "text": "Number two is the Razer Stream Controller at one hundred forty-six eighty-five, carrying four-point-one stars across over four hundred twenty buyers. Built together with Loupedeck, this sleek slate combines twelve haptic touchscreen keys, eight programmable side buttons, and six smooth analog dials for live audio mixing or Premiere color grading. Those tactile dials feel genuinely pro when tweaking headphones, chat, and music tracks simultaneously without peeking away from your screen. The magnetic angled stand holds firm during heavy editing. Switching between editing workspaces, Zoom calls, and streaming profiles happens with one quick tap. Here's the honest catch though. At nearly one-forty-seven, it costs twenty-seven bucks more than Elgato MK.2 while running Loupedeck software that takes longer to learn—and occasionally hides settings behind deep menus. Some buyers also prefer crisp physical push-buttons over flat haptic touch keys. Buy Razer if you live in audio mixers and photo dials daily. Skip it for pure plug-and-play simplicity.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "twelve haptic touchscreen",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "six smooth analog dials",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "eight programmable side",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "live audio mixing",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "magnetic angled stand",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Elgato Stream Deck MK.2",
+      "text": "Number one is the Elgato Stream Deck MK.2 at one hundred nineteen ninety-nine, crushing the field with four-point-eight stars across over ten thousand seven hundred reviews. That isn't just marketing hype—it's software maturity. Fifteen crisp LCD buttons click cleanly inside a weighted detachable stand with removable USB-C cable and swappable faceplates. More importantly, Elgato's marketplace hosts thousands of one-click plugins for OBS, YouTube, Twitch, Premiere, DaVinci, Notion, Philips Hue, and Zoom. Setup actually takes minutes instead of hours of troubleshooting broken scripts. Folder nesting even lets you pack hundreds of shortcuts onto a compact desk footprint effortlessly. Wait—what's the downside? You don't get rotary volume dials on the standard MK.2—Elgato locks dials behind its pricier Plus model. Still, don't spend one-forty-seven on Razer just for knobs you rarely turn. For rock-solid daily reliability and unmatched plugin support, Elgato MK.2 earns the crown easily.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "software maturity",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "Fifteen crisp LCD",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "marketplace hosts",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "OBS, YouTube",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "removable USB-C",
+          "media": "img_10.jpg"
+        },
+        {
+          "match": "earns the crown",
+          "media": "img_11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Fast buying shortcut. Start with a quick check: decide whether you need physical volume dials or just crisp app buttons—that prevents overbuying right away. Grab VSDINSIDE at fifty-five bucks for basic shortcuts, or FIFINE D6 for tighter tactile keys. Choose ULANZI D200X if you want a built-in USB dock and knobs. Pick Razer strictly for six analog mixing dials. And buy Elgato Stream Deck MK.2 if you want the most reliable software on any desk. Links sit right below in the description and pinned comment. Subscribe for more honest setup gear comparisons."
+    }
+  ]
+}

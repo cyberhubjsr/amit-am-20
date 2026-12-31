@@ -1,0 +1,193 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Scrubbing Rings With a Toothbrush",
+      "text": "Cloudy rings, greasy glasses, and crusty watch bands take forever to scrub by hand. Ultrasonic cleaners shake dirt loose with tiny sound bubbles in water—zero harsh scratching. We ranked five top Amazon units ranging from compact twenty-buck tubs up to a two-hundred-thirty-six-dollar garage tank. Here's which size actually fits your home."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 UKOKE 3800S Ultrasonic Cleaner",
+      "text": "Number five is the UKOKE thirty-eight-hundred-S, holding four-point-three stars across more than eleven thousand ratings. For around twenty-five bucks, it gives you a zero-point-six-liter stainless steel tank designed for rings, eyeglasses, and watch straps. Operation is dead simple. Drop items into the plastic basket, add warm tap water with a drop of dish soap, and pick one of five timer presets. It cleans deep crevices around prongs and nose pads surprisingly well for the price. Auto shutoff kicks in cleanly when your selected cycle ends. Here's the catch though. There's zero built-in heater, so stubborn oily grease needs warm water straight from your sink. Its lightweight lid also feels a bit plasticky, and the tiny chamber fills up fast with large sunglasses. You'll also need to wipe droplets dry manually after rinsing. Buy UKOKE if you want a low-cost starter cleaner for everyday jewelry and glasses. Skip it if you clean big parts or greasy tools.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "timer presets",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "zero-point-six-liter",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "crevices around prongs",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "glasses",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "plastic basket",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "Buy UKOKE if",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 LifeBasis 600ml Ultrasonic Cleaner",
+      "text": "Number four is the LifeBasis six-hundred-milliliter cleaner at forty-one thirty-nine, carrying four-point-three stars across nearly six thousand reviews. Step up in price and the housing looks cleaner on a bathroom counter than bright aqua budget tubs. You get a crisp digital display, five timer cycles, and a smooth touch control panel that wipes clean easily. A removable basket keeps earrings and small studs from rattling directly against steel. Just fill with water, tap start, and let the cavitation bubbles loosen lotion and skin oil from everyday rings. The clear top window lets you watch cloudy dust drift away in real time. The honest downside? It's almost identical in tank size and raw power to the cheaper UKOKE, plus it still skips a heater. A few reviewers also report the touch buttons feeling less tactile when fingers are wet. Don't expect commercial shop power from a compact tub. Pick LifeBasis if you prefer sleek modern looks over budget styling. Skip it if you'd rather save money with Magnasonic ahead.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "cavitation bubbles",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "lotion and skin oil",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "touch control panel",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "removable basket",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "crisp digital display",
+          "media": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 VEVOR 30L Professional 40kHz",
+      "text": "Number three is the VEVOR thirty-liter Professional Ultrasonic Cleaner at two hundred thirty-five ninety, earning four-point-five stars across two hundred forty-plus buyers. Wait—why is a giant black steel tank in a home lineup? Because if you clean carburetors, heavy shop wrenches, bike cassettes, or trays of hardware, countertop jewelry tubs simply can't touch this. Forty-kilohertz transducers run strong alongside built-in heating and digital timer dials, and dual power settings let you dial back intensity for delicate parts. A drainage valve makes emptying dirty solvent easy. Side carry handles help shift the unit when emptying or reorganizing your bench. Now here's the obvious trade-off. Thirty liters is massive—it eats half a workbench, weighs plenty, and costs six times more than Magnasonic. It's also noticeably louder during long heated degreasing runs. Don't buy this just for a wedding ring and two pairs of glasses. Grab VEVOR strictly for heavy garage parts, repair shops, or bulk hardware cleaning. Skip it for small bathrooms.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Forty-kilohertz transducers",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "built-in heating",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "digital timer dials",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "dual power settings",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "heavy shop wrenches",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "drainage valve",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 CREWORKS 2L Heated Digital",
+      "text": "Number two is the CREWORKS two-liter Heated Ultrasonic Cleaner at fifty-five ninety-nine, rated four-point-three stars across nearly four thousand reviews. One thousand-plus buyers picked it up this past month. Here's why it hits such a strong middle ground. For just sixteen bucks more than compact plastic tubs, you jump up to thick stainless steel construction, triple the capacity, and a real built-in heater. Warm soapy water unlocks dramatically faster degreasing on bike chains, watch bracelets, razors, brass shells, and heavy sunglasses. Dual digital readouts let you lock exact temperature and runtime up to thirty minutes. It even includes a sturdy mesh basket and recessed handle. A quick tip: run a five-minute degas cycle first so bubbles clean evenly. What's the catch? It buzzes louder than mini countertop cleaners, and it lacks a bottom drain hose, so dumping dirty water means lifting the tank over a sink. Buy CREWORKS for heated versatility around fifty-six bucks. Skip it if you want silent bedroom-counter operation.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "triple the capacity",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "real built-in heater",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "heavy sunglasses",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Dual digital readouts",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "mesh basket",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Magnasonic 20oz Digital",
+      "text": "Number one is the Magnasonic twenty-ounce Stainless Steel Ultrasonic Cleaner at thirty-nine ninety-nine, backed by a massive four-point-three stars across over forty-seven thousand reviews. That review mountain beats everything else in this category by a mile. Why do buyers keep coming back to it? Magnasonic nails the home essentials without gimmicks. Its forty-two-kilohertz wave frequency clears hidden grime from diamond prongs, retainers, waterproof watches, and everyday glasses in under three minutes. Five digital preset cycles automatically shut off when finished, and the sleek brushed lid lets you watch bubbles work without splashing. Rubber bottom feet keep it quiet and steady on smooth vanity counters. The honest downside? There's zero built-in heater, and its twenty-ounce tank won't fit oversized shop tools or long chains all at once. Still, replacement baskets and support stay easy to find years later. Don't drop two-thirty-six on VEVOR if you only clean personal items—Magnasonic handles ninety percent of homes effortlessly for forty bucks. Just keep dish soap drops light so glass dries streak-free.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "clear",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "diamond prongs",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Five digital preset",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "watch bubbles work",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "twenty-ounce tank",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "forty bucks",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick wrap-up before you order. Always unplug your cleaner before pouring water out, and keep soft pearls, opals, or cracked emeralds away from ultrasonic vibrations—stick to hard stones, steel, and glass. Grab UKOKE for the cheapest basic starter. Pick LifeBasis for clean bathroom looks. Choose CREWORKS two-liter if you want a real heater for greasy parts. Go VEVOR thirty-liter strictly for garage shops. And grab Magnasonic for the proven everyday winner under forty bucks. All five verified Amazon links wait right below in the description and pinned comment."
+    }
+  ]
+}

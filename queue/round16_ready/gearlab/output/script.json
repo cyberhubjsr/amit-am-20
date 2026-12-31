@@ -1,0 +1,193 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Patching Unnecessary Drywall Holes",
+      "text": "Mounting a TV or heavy shelf only to hit air—or worse, a live wire—turns a ten-minute project into an expensive drywall repair. Accurate stud finders pay for themselves on your very first hang. We lined up five popular digital scanners on Amazon from twenty-one bucks up to ninety-nine. One tool dominates pro reviews without charging the highest price."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 DEWALT DW0100 Stud Finder",
+      "text": "Number five is the DEWALT DW-zero-one-hundred at twenty-one twenty-one, holding four-point-one stars across nearly fifty-eight hundred ratings. If you only hang picture frames twice a year, you don't need an expensive radar box. This bright yellow three-quarter-inch finder uses directional LED arrows and audible beeps to guide your hand straight to stud centers. Its center marking channel keeps pencils aligned cleanly without slipping sideways, and rubberized grips hold steady on painted drywall. Tossing it inside a junk drawer takes almost zero space. Fresh alkaline batteries also keep detections crisp over months of light home projects. Now here's what holds it back. Scanning depth maxes out at three-quarters of an inch, so thick plaster, tile, or double-layer drywall can confuse it easily. You also have to keep it completely flat while calibrating, or false beeps creep in. Buy DEWALT DW-zero-one-hundred as a cheap drawer staple for standard drywall. Skip it for old lath-and-plaster walls or heavy TV mounts.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "center marking channel",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "directional LED arrows",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "center",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Scanning depth maxes",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "keep it completely flat",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Zircon MultiScanner A200",
+      "text": "Number four is the Zircon MultiScanner A-two-hundred at forty-nine ninety-nine, rated four-point-four stars across nearly nine hundred reviews. One thousand-plus buyers grabbed one this past month. Step up here and safety jumps noticeably. Zircon scans wood studs up to one-and-a-half inches deep, switches into metal mode for copper pipes, and flashes a clear live AC wire alert so you don't drill into Romex. Its crisp backlit screen shows stud edges and center simultaneously with an arrow spotlight projecting straight onto the wall. That visual cue makes solo shelf layout faster and cleaner. DeepScan mode helps tackle thicker walls or heavy cabinet brackets confidently too. What's the catch? Zircon scanners demand slow, patient calibration and steady contact—rush your slide over textured knockdown drywall and readings can hop around. It also runs on nine-volt batteries rather than AA cells. Buy Zircon A-two-hundred for solid multi-mode scanning and live-wire safety around fifty bucks. Skip it if you hate calibrating single-sensor units.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "switches into metal",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "arrow spotlight",
+          "media": "vid_02.mp4"
+        },
+        {
+          "match": "backlit screen",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "textured knockdown",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "nine-volt batteries",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Buy Zircon",
+          "media": "img_08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 BLACK+DECKER BDL190S",
+      "text": "Number three is the BLACK+DECKER BDL-one-ninety-S at ninety-eight ninety-four, earning four-point-four stars across twenty-eight hundred buyers. This clever two-in-one pairs a digital stud finder with a self-leveling wall laser line. Hang gallery frames, floating shelves, or curtain brackets completely solo—mark the stud, flick the laser on, and shoot a crisp level line across the room without dragging out a four-foot torpedo level. Its backlit LCD readout highlights wood, metal, and live wire detection cleanly. Homeowners hanging long rows of kitchen art save serious measuring time. Rubber rear pads also keep freshly painted accent walls free from scuffs. Now here's the honest downside. At nearly ninety-nine bucks, it's the priciest option in this whole lineup while scanning slower than dedicated pro multi-sensor bars. The wall-pin hanger also leaves a tiny pinhole if you mount the laser freehand. Buy BLACK+DECKER if you hang rows of level frames by yourself. Skip it if you just want the fastest pure stud detector.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "self-leveling wall laser",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "backlit LCD readout",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Hang gallery frames",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "crisp level line",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "tiny pinhole",
+          "media": "img_08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Bosch GMS120-27 Wall Scanner",
+      "text": "Number two is the Bosch GMS-one-twenty-twenty-seven at eighty-seven fifty-nine, scoring three-point-eight stars across over four hundred thirty reviews. Wait—why does a lower-rated scanner sit at number two? Honesty matters here. Bosch packs real pro-grade detection for wood studs, ferrous and non-ferrous metal pipes, plus live electrical wires—marking centers cleanly through a glowing color-coded hole right inside the housing. Tradespeople love the rugged IP54 shell and dual-battery flexibility. Its crisp padded pouch keeps dust off the rear glide pads between job sites. Large backlit buttons also stay easy to press wearing thin work gloves. Here's why reviews drop to three-point-eight. Its interface has a genuine learning curve. Moving too fast, pressing unevenly, or scanning near foil-backed insulation confuses readings unless you understand each mode icon. For contractors willing to learn the tool, it's super capable. For impatient weekend DIYers who want zero guesswork, Franklin right ahead beats it hands down at a lower price.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "color-coded hole",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "live electrical wires",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "dual-battery flexibility",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "moving too fast",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Tradespeople love",
+          "media": "img_09.jpg"
+        },
+        {
+          "match": "rugged IP54",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Franklin Sensors ProSensor 710+",
+      "text": "Number one is the Franklin Sensors ProSensor Seven-Ten-Plus, crushing every competitor with four-point-six stars across nearly eleven thousand owners. Here's why every carpenter swears by this yellow bar. Instead of one finicky sensor needing slow calibration, Franklin packs thirteen sensors across a wide array. Just press the trigger flat anywhere on the wall—even right over a stud—and glowing red LEDs light up the entire width and exact center instantly. It even finds double studs and tricky fire blocks without guessing. You slide it once and immediately know exact framing spacing before lifting a drill. And it costs far less than Bosch or BLACK+DECKER, usually right around sixty bucks. What's the one real trade-off? It skips live AC wire detection and uses standard non-rechargeable AA batteries (never run lithium rechargeables, which drop voltage). Still, for speed and dead-on accuracy on wood and metal studs, nothing touches the Seven-Ten-Plus.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "thirteen sensors",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "glowing red LEDs",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "double studs",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "exact center instantly",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "AA batteries",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "nothing touches",
+          "media": "img_09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick wrap-up before you grab a drill. Always run a double pass sideways and scan at two heights to confirm every stud reading before punching holes. Grab DEWALT DW-zero-one-hundred for light budget drywall hangs. Pick Zircon A-two-hundred when live-wire alerts matter around fifty bucks. Choose BLACK+DECKER for built-in solo laser leveling. Go Bosch if you're a pro tracing metal pipes and wiring. And grab Franklin Seven-Ten-Plus for the fastest, most accurate stud finder most homes ever need. All five verified links wait below—subscribe for more honest garage gear tests."
+    }
+  ]
+}
