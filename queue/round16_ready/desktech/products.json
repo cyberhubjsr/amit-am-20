@@ -21,13 +21,18 @@
       "est_commission": "$1.40",
       "research_score": 87,
       "badge": "BUDGET PICK",
-      "key_specs": "4.4★ (926) | $54.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "15 LCD Keys | RGB | 4.4★ (926) | $54.99",
+      "specs": "15 LCD Keys | Angled Stand | RGB Trim | Win/Mac Macro App",
+      "pros": [
+        "Under half the price of an Elgato at $54.99",
+        "15 customizable LCD keys with RGB trim and angled stand"
+      ],
+      "con": "Smaller plugin store and clunky macro software",
+      "buy_if": "You want affordable glowing LCD shortcuts",
+      "skip_if": "You rely on dozens of niche broadcast plugins",
+      "image_order": [],
+      "short_url": "https://link.amazon/B0cj5cbth",
+      "tracking_id": "desktechusa-20"
     },
     {
       "id": "product_4",
@@ -44,13 +49,18 @@
       "est_commission": "$1.95",
       "research_score": 91,
       "badge": "BEST VALUE",
-      "key_specs": "4.6★ (950) | $64.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "15 Keys | USB-C | 4.6★ (950) | $64.99",
+      "specs": "15 LCD Keys | RGB Edge Glow | Chain Actions | Detachable USB-C",
+      "pros": [
+        "4.6★ across 950 reviews with snappy tactile buttons",
+        "Chain actions, RGB edge glow and detachable USB-C cable"
+      ],
+      "con": "No rotary knobs and thinner app depth than Elgato",
+      "buy_if": "You want reliable budget creator buttons",
+      "skip_if": "Physical mixing dials matter daily",
+      "image_order": [],
+      "short_url": "https://link.amazon/B04fEyur3",
+      "tracking_id": "desktechusa-20"
     },
     {
       "id": "product_3",
@@ -67,13 +77,18 @@
       "est_commission": "$3.00",
       "research_score": 82,
       "badge": "BEST KNOB VALUE",
-      "key_specs": "4.1★ (95) | $109.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "14 Keys | 3 Knobs | Hub | 4.1★ (95) | $109.99",
+      "specs": "14 LCD Keys | 3 Rotary Knobs | 8-in-1 USB Hub | SD Card Slots",
+      "pros": [
+        "Built-in 8-in-1 USB hub and SD slots cut desk cable clutter",
+        "Combines 14 LCD keys with 3 physical rotary knobs"
+      ],
+      "con": "Under 100 reviews (4.1★) with rougher software polish",
+      "buy_if": "You want dials plus an integrated USB desk dock",
+      "skip_if": "You demand mainstream plug-and-play software",
+      "image_order": [],
+      "short_url": "https://link.amazon/B01YEsz1J",
+      "tracking_id": "desktechusa-20"
     },
     {
       "id": "product_2",
@@ -90,13 +105,18 @@
       "est_commission": "$3.67",
       "research_score": 86,
       "badge": "CREATOR DIALS PICK",
-      "key_specs": "4.1★ (427) | $146.85",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "12 Haptic | 6 Dials | 4.1★ (427) | $146.85",
+      "specs": "12 Haptic Keys | 8 Side Buttons | 6 Analog Dials | Magnetic Stand",
+      "pros": [
+        "Built with Loupedeck for smooth pro audio and color-grading dials",
+        "12 haptic Switchblade keys plus 8 side buttons and 6 dials"
+      ],
+      "con": "Costs $146.85 ($27 more than Elgato Stream Deck MK.2)",
+      "buy_if": "You mix multi-track audio and grade color daily",
+      "skip_if": "You prefer crisp mechanical click keys",
+      "image_order": [],
+      "short_url": "https://link.amazon/B0djm9cid",
+      "tracking_id": "desktechusa-20"
     },
     {
       "id": "product_1",
@@ -113,13 +133,18 @@
       "est_commission": "$3.30",
       "research_score": 97,
       "badge": "BEST OVERALL",
-      "key_specs": "4.8★ (10,715) | $119.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "15 LCD | Plugins | 4.8★ (10,715) | $119.99",
+      "specs": "15 LCD Keys | Weighted Stand | Swappable Plates | Huge Plugin Store",
+      "pros": [
+        "4.8★ across 10,715 reviews with unmatched plugin ecosystem",
+        "Weighted stand, swappable faceplates and rock-solid software"
+      ],
+      "con": "No rotary dials on the standard MK.2 model",
+      "buy_if": "You want the most reliable creator deck on Amazon",
+      "skip_if": "You strictly need built-in physical volume knobs",
+      "image_order": [],
+      "short_url": "https://link.amazon/B0ivd4HYO",
+      "tracking_id": "desktechusa-20"
     }
   ]
 }

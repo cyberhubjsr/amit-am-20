@@ -21,13 +21,18 @@
       "est_commission": "$0.45",
       "research_score": 87,
       "badge": "BUDGET PICK",
-      "key_specs": "4.1★ (5,797) | $21.21",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "3/4\" | LED Arrows | 4.1★ (5,797) | $21.21",
+      "specs": "3/4 in Depth | LED Directional Arrows | Center Marking Groove",
+      "pros": [
+        "$21.21 toolbox staple backed by 5,797 reviews",
+        "Simple LED directional arrows with center marking groove"
+      ],
+      "con": "Shallow depth confuses thick plaster and double drywall",
+      "buy_if": "You hang light frames on standard drywall",
+      "skip_if": "You mount heavy TVs or scan old plaster",
+      "image_order": [],
+      "short_url": "https://link.amazon/B0fsgLB3B",
+      "tracking_id": "gearlabusa-20"
     },
     {
       "id": "product_4",
@@ -44,13 +49,18 @@
       "est_commission": "$1.50",
       "research_score": 89,
       "badge": "LIVE-WIRE SAFETY",
-      "key_specs": "4.4★ (890) | $49.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "1.5\" | Live AC | 4.4★ (890) | $49.99",
+      "specs": "1.5 in Wood | Metal Pipe + Live AC Alert | Arrow Spotlight | 9V",
+      "pros": [
+        "Adds live AC wire alerts and metal scanning at $49.99",
+        "1.5-inch depth with arrow spotlight marker (4.4★)"
+      ],
+      "con": "Needs slow patient calibration and uses a 9V battery",
+      "buy_if": "Live-wire alerts and metal scan matter at $50",
+      "skip_if": "You hate single-sensor calibration",
+      "image_order": [],
+      "short_url": "https://link.amazon/B0gJpBHQB",
+      "tracking_id": "gearlabusa-20"
     },
     {
       "id": "product_3",
@@ -67,13 +77,18 @@
       "est_commission": "$3.00",
       "research_score": 88,
       "badge": "LASER COMBO",
-      "key_specs": "4.4★ (2,801) | $98.94",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "Stud+Laser | AC | 4.4★ (2,801) | $98.94",
+      "specs": "Stud/Metal/AC Scanner | Auto-Leveling Line Laser | Wall Mount",
+      "pros": [
+        "Hang rows of shelves or frames solo without a separate level",
+        "Combines stud, metal and AC scanning with auto-leveling laser"
+      ],
+      "con": "Priciest pick ($98.94) and slower than multi-sensor bars",
+      "buy_if": "You hang gallery walls and curtain rods alone",
+      "skip_if": "You just want the fastest pure stud detector",
+      "image_order": [],
+      "short_url": "https://link.amazon/B06j0MCta",
+      "tracking_id": "gearlabusa-20"
     },
     {
       "id": "product_2",
@@ -90,13 +105,18 @@
       "est_commission": "$2.67",
       "research_score": 80,
       "badge": "PRO SCANNER",
-      "key_specs": "3.8★ (436) | $87.59",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "Multi-Mode | IP54 | 3.8★ (436) | $87.59",
+      "specs": "Wood/Ferrous/Non-Ferrous/AC | Color Marking Hole | IP54 | Pouch",
+      "pros": [
+        "Rugged IP54 pro scanner with padded pouch and glove buttons",
+        "Detects wood, ferrous metal, copper and live AC with marking hole"
+      ],
+      "con": "3.8★ rating due to steeper mode learning curve",
+      "buy_if": "You're a pro tracing pipes, steel and wiring",
+      "skip_if": "You want effortless zero-guess DIY scans",
+      "image_order": [],
+      "short_url": "https://link.amazon/B01VLDTfR",
+      "tracking_id": "gearlabusa-20"
     },
     {
       "id": "product_1",
@@ -113,13 +133,18 @@
       "est_commission": "$1.80",
       "research_score": 96,
       "badge": "BEST OVERALL",
-      "key_specs": "4.6★ (10,928) | $59.97",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "13-Sensor | No Cal | 4.6★ (10,928) | $59.97",
+      "specs": "13-Sensor LED Array | Zero Calibration | Wood/Metal | Double Studs",
+      "pros": [
+        "4.6★ across 10,928 owners; fastest accurate stud read",
+        "13-sensor LED array shows full stud width with zero calibration"
+      ],
+      "con": "No live AC wire alert; requires standard alkaline AA batteries",
+      "buy_if": "You want instant zero-guess stud accuracy",
+      "skip_if": "Built-in live wire alerts are mandatory",
+      "image_order": [],
+      "short_url": "https://link.amazon/B04kBFZpY",
+      "tracking_id": "gearlabusa-20"
     }
   ]
 }

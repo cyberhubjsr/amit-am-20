@@ -21,13 +21,18 @@
       "est_commission": "$3.73",
       "research_score": 86,
       "badge": "BUDGET WIFI",
-      "key_specs": "4.4★ (289) | $82.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "1100W | WiFi | IPX7 | 4.4★ (289) | $82.99",
+      "specs": "1100W Brushless Motor | WiFi Alerts | IPX7 Waterproof | Angled Display",
+      "pros": [
+        "Quiet brushless styling around $83 with WiFi alerts",
+        "1100W power, IPX7 rating and easy-read angled display"
+      ],
+      "con": "Smaller review history (<300) and occasional 5GHz quirks",
+      "buy_if": "You want quiet entry-level WiFi sous vide",
+      "skip_if": "You want multi-year proven support",
+      "image_order": [],
+      "short_url": "https://link.amazon/B0aFUPcDv",
+      "tracking_id": "homelabusa-20"
     },
     {
       "id": "product_4",
@@ -44,13 +49,18 @@
       "est_commission": "$4.05",
       "research_score": 91,
       "badge": "BEST SIMPLE VALUE",
-      "key_specs": "4.6★ (1,949) | $89.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "1100W | No App | 4.6★ (1,949) | $89.99",
+      "specs": "1100W | Zero App/WiFi | Physical Dial | Removable Steel Sleeve",
+      "pros": [
+        "4.6★ (~2K reviews) at $89.99 with zero app frustration",
+        "Physical dial control and removable stainless steel sleeve"
+      ],
+      "con": "No remote phone alerts and bulky pot clamp",
+      "buy_if": "You hate mandatory apps and accounts",
+      "skip_if": "You monitor 12-hour cooks away from home",
+      "image_order": [],
+      "short_url": "https://link.amazon/B08D4tHWW",
+      "tracking_id": "homelabusa-20"
     },
     {
       "id": "product_3",
@@ -67,13 +77,18 @@
       "est_commission": "$4.32",
       "research_score": 92,
       "badge": "BEST WIFI VALUE",
-      "key_specs": "4.5★ (5,405) | $95.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "1000W | WiFi | 4.5★ (5,405) | $95.99",
+      "specs": "1000W | 2.4GHz WiFi | 14 Preset Recipes | Low-Water Alert",
+      "pros": [
+        "5,405 buyer reviews (4.5★) prove long-term reliability",
+        "14 built-in preset recipes plus automatic low-water alert"
+      ],
+      "con": "2.4GHz WiFi only with basic blue LCD styling",
+      "buy_if": "You want dependable budget WiFi monitoring",
+      "skip_if": "You refuse tweaking 2.4GHz router bands",
+      "image_order": [],
+      "short_url": "https://link.amazon/B07C1VCAW",
+      "tracking_id": "homelabusa-20"
     },
     {
       "id": "product_2",
@@ -90,13 +105,18 @@
       "est_commission": "$10.04",
       "research_score": 89,
       "badge": "PREMIUM COMPACT",
-      "key_specs": "4.3★ (782) | $249.96",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "Turbo | Compact | 4.3★ (782) | $249.96",
+      "specs": "Compact Wand | Turbo Mode | Magnetic Base | Visual-Doneness App",
+      "pros": [
+        "Fastest Turbo preheat and fits tiny utensil drawers",
+        "Magnetic pot base with guided visual-doneness app"
+      ],
+      "con": "Costs $249.96 with zero buttons or screen on the wand",
+      "buy_if": "Tiny storage and guided Turbo cooking matter most",
+      "skip_if": "You ever want manual buttons on the wand",
+      "image_order": [],
+      "short_url": "https://link.amazon/B02RezKIK",
+      "tracking_id": "homelabusa-20"
     },
     {
       "id": "product_1",
@@ -113,13 +133,18 @@
       "est_commission": "$4.93",
       "research_score": 96,
       "badge": "BEST OVERALL",
-      "key_specs": "4.4★ (1,614) | $169.00",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "1100W | 2-Band WiFi | 4.4★ (1,614) | $169.00",
+      "specs": "1100W | Dual-Band WiFi | Tilted 2-Line Touchscreen | Steel Clamp",
+      "pros": [
+        "Best blend of manual touchscreen controls and dual-band WiFi",
+        "1100W heating with sturdy steel clamp and $80 savings vs Joule"
+      ],
+      "con": "Optional paid subscription for extra recipe guides",
+      "buy_if": "You want the best everyday all-around cooker",
+      "skip_if": "You need ultra-tiny drawer portability",
+      "image_order": [],
+      "short_url": "https://link.amazon/B03QxjlLL",
+      "tracking_id": "homelabusa-20"
     }
   ]
 }

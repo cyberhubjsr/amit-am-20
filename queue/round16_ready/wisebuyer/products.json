@@ -21,13 +21,18 @@
       "est_commission": "$0.72",
       "research_score": 86,
       "badge": "BUDGET PICK",
-      "key_specs": "4.3★ (11,460) | $23.84",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "0.6L | 5 Presets | 4.3★ (11,460) | $23.84",
+      "specs": "0.6L Steel Tank | 5 Timer Presets | Removable Basket | Auto Shutoff",
+      "pros": [
+        "Compact starter around $24 with 11,460 buyer ratings",
+        "0.6L steel tank with 5 timer presets and removable basket"
+      ],
+      "con": "No built-in heater; lightweight lid and tight for large shades",
+      "buy_if": "You want a low-cost starter for rings and everyday glasses",
+      "skip_if": "You degrease large metal parts or oily hardware",
+      "image_order": [],
+      "short_url": "https://link.amazon/B06mUlGdL",
+      "tracking_id": "wisebuyerpick-20"
     },
     {
       "id": "product_4",
@@ -44,13 +49,18 @@
       "est_commission": "$1.12",
       "research_score": 85,
       "badge": "HOME VALUE",
-      "key_specs": "4.3★ (5,967) | $41.39",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "600ml | Digital | 4.3★ (5,967) | $41.39",
+      "specs": "600ml Steel Tank | Digital Screen | 5 Cycles | Touch Panel",
+      "pros": [
+        "Sleek bathroom styling with wipe-clean touch controls",
+        "Digital screen with 5 timed cleaning cycles and steel tank"
+      ],
+      "con": "Similar power to cheaper UKOKE with no built-in heater",
+      "buy_if": "Clean modern counter aesthetics matter most",
+      "skip_if": "You prefer maximum proven reviews for less money",
+      "image_order": [],
+      "short_url": "https://link.amazon/B0imC4lCh",
+      "tracking_id": "wisebuyerpick-20"
     },
     {
       "id": "product_3",
@@ -67,13 +77,18 @@
       "est_commission": "$7.08",
       "research_score": 87,
       "badge": "HEAVY-DUTY PRO",
-      "key_specs": "4.5★ (244) | $235.90",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "30L | 40kHz | Heater | 4.5★ (244) | $235.90",
+      "specs": "30L Tank | 40kHz Transducers | Dual Power | Heater | Drain Valve",
+      "pros": [
+        "Massive shop-grade 30L tank with dual power and drain valve",
+        "40kHz transducers plus built-in heater for heavy auto degreasing"
+      ],
+      "con": "Huge footprint, loud operation and $235.90 price (overkill for jewelry)",
+      "buy_if": "You clean carburetors, tools or bulk hardware",
+      "skip_if": "You only clean personal rings and glasses",
+      "image_order": [],
+      "short_url": "https://link.amazon/B02Hjz1pJ",
+      "tracking_id": "wisebuyerpick-20"
     },
     {
       "id": "product_2",
@@ -90,13 +105,18 @@
       "est_commission": "$1.68",
       "research_score": 91,
       "badge": "RUNNER UP",
-      "key_specs": "4.3★ (3,971) | $55.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "2L | Heated | Degas | 4.3★ (3,971) | $55.99",
+      "specs": "2L Heated Steel Tank | Dual Digital Readouts | Degas Mode | Mesh Basket",
+      "pros": [
+        "Real built-in heater with 3x capacity for $55.99",
+        "Dual digital readouts, degas mode and mesh basket included"
+      ],
+      "con": "Louder buzz and no bottom drain hose",
+      "buy_if": "You degrease chains, razors, brass or watch straps",
+      "skip_if": "You want silent compact vanity operation",
+      "image_order": [],
+      "short_url": "https://link.amazon/B03nZIqux",
+      "tracking_id": "wisebuyerpick-20"
     },
     {
       "id": "product_1",
@@ -113,13 +133,18 @@
       "est_commission": "$1.05",
       "research_score": 95,
       "badge": "BEST OVERALL",
-      "key_specs": "4.3★ (47,091) | $39.99",
-      "specs": "",
-      "pros": [],
-      "con": "",
-      "buy_if": "",
-      "skip_if": "",
-      "image_order": []
+      "key_specs": "20oz | 42kHz | 5 Presets | 4.3★ (47,091) | $39.99",
+      "specs": "20oz (600ml) SUS 304 Tank | 42kHz | 5 Digital Presets | Quiet Feet",
+      "pros": [
+        "47,091 buyer reviews at $39.99; proven everyday home winner",
+        "42kHz frequency with SUS 304 steel tank and 5 digital presets"
+      ],
+      "con": "No built-in heater and 20oz limit for big tools",
+      "buy_if": "You want the best all-around jewelry and glasses cleaner",
+      "skip_if": "You need heated degreasing for heavy grease",
+      "image_order": [],
+      "short_url": "https://link.amazon/B00iP0rlD",
+      "tracking_id": "wisebuyerpick-20"
     }
   ]
 }
