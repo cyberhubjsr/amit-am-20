@@ -1,0 +1,169 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Paying $180 Just to Test One Stuck Actuator",
+      "text": "Cheap thirty-dollar code readers only tell you a symptom—never whether the solenoid, fan, or fuel pump actually failed. Bidirectional scan tools command car parts live right from your driver's seat. We ranked five top models from sixty-two bucks to four-forty-nine—let's pick smart. Pay close attention to yearly update fees too, because hidden renewals change the real price fast."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 TOPDON TopScan Lite Bluetooth",
+      "text": "Number five is the TOPDON TopScan Lite at sixty-one ninety-nine, carrying four-point-zero stars across over sixty-five hundred owners. Slip this tiny Bluetooth dongle into your glovebox and your smartphone instantly gains full-system scans, eight maintenance resets, and genuine bidirectional active tests for cooling fans, windows, and fuel injectors. At sixty-two bucks, nothing else brings live command control this cheaply to weekend car owners. Live data graphs also record misfire counters cleanly while test-driving around the block. Built-in repair guides even translate cryptic fault codes into plain English before you buy parts. Here's the honest trade-off explaining its four-star rating. Full software stays free only during year one—after that, an annual subscription fee kicks in to keep active tests unlocked. Don't skip reading that fine print before checking out. Buy TOPDON TopScan Lite for ultra-cheap glovebox diagnostics on your phone. Skip it if you refuse yearly software renewals.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "bidirectional active tests",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "eight maintenance resets",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "full-system scans",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "software stays free",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "misfire counters",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 GEARWRENCH GWSMARTBT No-Fee Bluetooth",
+      "text": "Number four is the GEARWRENCH GW-Smart-BT at ninety-seven thirty-nine, earning four-point-three stars across eight hundred thirty-three mechanics. Here's the single biggest reason DIYers jump straight past TOPDON to GEARWRENCH: zero subscription fees ever. Pay under one hundred bucks once and enjoy free lifetime updates covering full-system scans, live graphing, twenty-three reset services, and true bidirectional active tests across major domestic, Asian, and European vehicles. Compact rugged orange rubber armor survives dropped garage floors comfortably, and the app connects smoothly to both iOS and Android phones. You can even export PDF health reports straight to customers or sellers. Auto-VIN detection reads most modern dashboards inside seconds without manual typing. What keeps it below top three? Relying on your personal phone drains battery on long diagnostics and feels less rugged inside oily shop bays than a dedicated seven-inch tablet. Buy GEARWRENCH for unbeatable no-fee wireless diagnostics under one hundred bucks. Skip it for heavy commercial shop tablets.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "zero subscription fees",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "free lifetime updates",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "twenty-three reset services",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "rugged orange rubber",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 LAUNCH X431 CRP919E Tablet",
+      "text": "Number three is the LAUNCH X-Four-Three-One CRP-Nine-One-Nine-E at four-forty-nine, holding four-point-zero stars on this newer listing with eighty-three reviews so far. On raw protocol muscle, LAUNCH packs heavy dealership-style features onto a crisp seven-inch touchscreen. You get online and offline ECU coding across major brands, thirty-five-plus hot maintenance services, full CAN-FD and DoIP support for newer vehicles, plus FCA AutoAuth gateway compatibility straight out of the case. Two years of included software updates give modern independent techs serious headroom before renewals apply. Coverage spans over one hundred sixty global makes without forcing extra dongle packs. Its sturdy kick-stand props neatly on fender covers while checking live fuel trims under the hood. Here's why it sits third behind XTOOL and Autel. With only eighty-three reviews at four stars, proven long-term owner feedback trails both rivals heavily, and XTOOL D7 saves you over one hundred bucks upfront. Buy LAUNCH CRP-Nine-One-Nine-E if modern DoIP and ECU coding depth matter most. Skip it for maximum review proof.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "thirty-five-plus hot",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "online and offline ECU",
+          "media": "img_08.jpg"
+        },
+        {
+          "match": "CAN-FD and DoIP",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 XTOOL D7 Bidirectional Tablet",
+      "text": "Number two is the XTOOL D-Seven Bidirectional Scan Tool at three-thirty-nine ninety-nine, carrying four-point-three stars across over seventeen hundred fifty mechanics and serious DIYers. XTOOL nails the prosumer sweet spot—saving one hundred nine dollars under Autel MK-Eight-Zero-Eight-S while packing massive capability. Thirty-nine-plus special resets cover EPB, ABS bleeding, injector coding, crank relearns, and oil resets effortlessly. Built-in CAN-FD, FCA AutoAuth, ECU coding, and fast charging keep modern trucks and sedans diagnosing smoothly without awkward external adapters. Its crisp seven-inch screen graphs up to eight live data PIDs together so spotting sluggish oxygen sensors takes seconds flat. Three years of free updates sweeten the ownership math dramatically compared to rivals. Even beginners navigate its icon-driven menu smoothly on the very first weekend. The honest catch? A wired OBD-Two cable tethers you inside the cab during active tests instead of roaming under the hood wirelessly. Still, for features per dollar, XTOOL D-Seven wins massive praise.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "thirty-nine-plus special",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "active tests",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "CAN-FD, FCA AutoAuth",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "eight live data PIDs",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "wired OBD-Two",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Autel MaxiCOM MK808S Tablet",
+      "text": "Number one is the Autel MaxiCOM MK-Eight-Zero-Eight-S at four-forty-nine, earning four-point-four stars across nearly four thousand professional technicians and home wrenchers. Ask ten independent mechanics which diagnostic tablet stays plugged in every day—most point straight at Autel. Over three thousand crisp bidirectional active tests let you cycle radiator fans, ABS solenoids, EVAP valves, and injectors reliably across domestic, Asian, and European makes without buggy crashes. Its snappy quad-core Android hardware handles AutoVIN sweeps fast, while twenty-eight-plus core resets cover nearly every routine garage repair cleanly. A hard blow-molded carrying case protects the seven-inch screen between shop bays too. Software updates install right over Wi-Fi without hooking up to a desktop PC first. Fast boot times and crisp live freeze-frame snapshots speed up tough intermittent hunts dramatically. Yes, four-forty-nine stings next to XTOOL D-Seven—and yearly updates apply after the initial free term—plus it stays wired. Still, for trusted accuracy, polished menus, and huge mechanic proof, Autel MK-Eight-Zero-Eight-S claims first place.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "twenty-eight-plus core",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "three thousand crisp",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "AutoVIN sweeps",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "independent mechanics",
+          "media": "img_07.jpg"
+        },
+        {
+          "match": "carrying case",
+          "media": "img_10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick recap before ordering. Remember: active tests isolate bad parts BEFORE you throw money at random replacements. Run a full scan and save a baseline report before clearing any fault code. Grab TOPDON TopScan for sixty-two-dollar pocket basics. Pick GEARWRENCH near ninety-seven bucks for zero subscription fees ever. Choose LAUNCH CRP-Nine-One-Nine-E for newer CAN-FD and DoIP coding. Step up to XTOOL D-Seven for maximum tablet value at three-forty. And buy Autel MK-Eight-Zero-Eight-S for unmatched shop-proven software. Drop your car brand below—all links and deals sit right underneath."
+    }
+  ]
+}

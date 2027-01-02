@@ -1,0 +1,179 @@
+{
+  "channel": "desktech",
+  "voice": "en-US-AndrewNeural",
+  "category_id": "28",
+  "render_mode": "hook_first",
+  "no_sfx": true,
+  "niche": "electric precision screwdriver set",
+  "video_title": "Best 5 Precision Screwdriver Sets on Amazon | Fanttik vs HOTO vs Wowstick",
+  "deals_url": "https://www.amazon.com/s?k=electric+precision+screwdriver+set&tag=desktechusa-20",
+  "products": [
+    {
+      "id": "product_5",
+      "rank": 5,
+      "asin": "B0C6M45VS7",
+      "name": "ARROWMAX SES MAX 74-in-1 Mini Electric Precision Screwdriver",
+      "short_name": "ARROWMAX SES MAX",
+      "brand": "ARROWMAX",
+      "url": "https://www.amazon.com/dp/B0C6M45VS7",
+      "price": "$69.99",
+      "rating": "4.0",
+      "rating_count": "154",
+      "bought_past_month": "",
+      "est_commission": "$2.10",
+      "research_score": 84,
+      "badge": "OLED PRO PICK",
+      "key_specs": "4.0★ (154) | $69.99",
+      "specs": "",
+      "pros": [
+        "Packs 74 S2 steel bits with 5 torque modes and aluminum pop-up case",
+        "Compact cubic grip handles camera lenses, drones, and tiny PC screws"
+      ],
+      "con": "4.0 stars across 154 buyers — lower torque ceiling on tight screws",
+      "buy_if": "You want maximum specialty bits and compact precision aesthetics",
+      "skip_if": "You want huge review history or higher electric stall torque",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0gwWpOMC"
+    },
+    {
+      "id": "product_4",
+      "rank": 4,
+      "asin": "B07H27G9NF",
+      "name": "Wowstick 1F+ 64-in-1 Cordless Mini Electric Precision Screwdriver",
+      "short_name": "Wowstick 1F+ 64-in-1",
+      "brand": "Wowstick",
+      "url": "https://www.amazon.com/dp/B07H27G9NF",
+      "price": "$39.99",
+      "rating": "4.3",
+      "rating_count": "4,819",
+      "bought_past_month": "",
+      "est_commission": "$1.20",
+      "research_score": 89,
+      "badge": "BUDGET ELECTRIC",
+      "key_specs": "4.3★ (4,819) | $39.99",
+      "specs": "",
+      "pros": [
+        "64-in-1 dual-mode aluminum pen driver with magnetic pad and 3 LEDs",
+        "4.3 stars across 4,819 owners making it a longtime maker favorite"
+      ],
+      "con": "Older micro-USB charging feel and lighter battery life than Fanttik",
+      "buy_if": "You want a proven pen-style electric driver with tons of extras",
+      "skip_if": "You prefer USB-C fast charging and crisp magnetic pop-up storage",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0aa9ANPn"
+    },
+    {
+      "id": "product_3",
+      "rank": 3,
+      "asin": "B09MR5HFPB",
+      "name": "HOTO 25-in-1 Mini Electric Precision Screwdriver Set",
+      "short_name": "HOTO 25-in-1 Electric",
+      "brand": "HOTO",
+      "url": "https://www.amazon.com/dp/B09MR5HFPB",
+      "price": "$29.69",
+      "rating": "4.4",
+      "rating_count": "1,583",
+      "bought_past_month": "",
+      "est_commission": "$1.50",
+      "research_score": 92,
+      "badge": "SLEEK DESK PICK",
+      "key_specs": "4.4★ (1,583) | $29.69",
+      "specs": "",
+      "pros": [
+        "Clean 25-in-1 S2 steel bit case with magnetic lid under $30",
+        "4.4 stars across 1,583 buyers with comfortable grippy aluminum body"
+      ],
+      "con": "Fewer bits (25) than Fanttik or STREBITO for odd game-console screws",
+      "buy_if": "You want a minimal, affordable USB-C driver for phones and glasses",
+      "skip_if": "You repair laptops, consoles, and specialty Torx devices often",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0ivtadkC"
+    },
+    {
+      "id": "product_2",
+      "rank": 2,
+      "asin": "B0BGWRWRX2",
+      "name": "Fanttik E1 MAX 53-in-1 Electric Precision Screwdriver",
+      "short_name": "Fanttik E1 MAX",
+      "brand": "Fanttik",
+      "url": "https://www.amazon.com/dp/B0BGWRWRX2",
+      "price": "$39.99",
+      "rating": "4.5",
+      "rating_count": "8,215",
+      "bought_past_month": "",
+      "est_commission": "$1.50",
+      "research_score": 95,
+      "badge": "BEST ELECTRIC",
+      "key_specs": "4.5★ (8,215) | $39.99",
+      "specs": "",
+      "pros": [
+        "50 S2 steel bits, 200 RPM motor, and crisp magnetic pop-up alloy case",
+        "4.5 stars across 8,215 reviews at just $39.99 with USB-C charging"
+      ],
+      "con": "Still needs manual hand-turn for stubborn factory-threadlocked screws",
+      "buy_if": "You want the best all-around electric precision screwdriver under $45",
+      "skip_if": "You prefer a 142-piece manual kit with pry tools and flex shaft",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B09IFwmYr"
+    },
+    {
+      "id": "product_1",
+      "rank": 1,
+      "asin": "B08SGM6F79",
+      "name": "STREBITO 142-Piece Electronics Precision Screwdriver Set",
+      "short_name": "STREBITO 142-Piece",
+      "brand": "STREBITO",
+      "url": "https://www.amazon.com/dp/B08SGM6F79",
+      "price": "$27.99",
+      "rating": "4.8",
+      "rating_count": "21,913",
+      "bought_past_month": "",
+      "est_commission": "$0.90",
+      "research_score": 97,
+      "badge": "BEST OVERALL",
+      "key_specs": "4.8★ (21,913) | $27.99",
+      "specs": "",
+      "pros": [
+        "Massive 4.8 stars across 21,913 buyers with 120 CRV precision bits",
+        "Includes flex shaft, tweezers, suction cup, spudgers, and roll bag at $27.99"
+      ],
+      "con": "Manual handle only — no electric motor for repetitive laptop screws",
+      "buy_if": "You want one bulletproof kit that opens literally every device",
+      "skip_if": "You strictly want motorized speed — pair it with Fanttik E1 MAX",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B07fHi0mA"
+    }
+  ]
+}

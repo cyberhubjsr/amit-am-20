@@ -1,0 +1,181 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Stripping Tiny Laptop & Phone Screws",
+      "text": "One cheap sloppy screwdriver strips a MacBook pentalobe screw—and turns a ten-minute battery swap into a nightmare. Today's precision screwdriver sets pair hardened steel bits with smooth magnetic pop-up cases. We ranked five proven options from twenty-eight bucks to seventy—let's pick smart. Pay close attention to bit steel hardness and charging ports, because those decide how long a kit lasts."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 ARROWMAX SES MAX 74-in-1 Electric",
+      "text": "Number five is the ARROWMAX SES MAX Seventy-Four-in-One Electric Precision Screwdriver, holding four-point-zero stars across one hundred fifty-four owners. Designed with gadget nerds in mind, its sleek cubic aluminum barrel feels steadier between fingertips than round pens when opening mirrorless lenses, drones, or tiny RC rigs. Watch this crisp hands-on clip—five adjustable torque settings step cleanly from ultra-delicate electronics up to firmer chassis bolts, powered by a two-hundred-eighty-RPM motor rated for nine hundred screws per charge. Its crisp side OLED screen shows rotation direction and battery level cleanly in dim rooms. An integrated magnetic pop-up alloy case organizes seventy-plus S-two steel bits effortlessly on clean desks. Here's the honest downside that explains its four-star score. It requires a USB-A-to-C cable rather than modern C-to-C bricks, and raw stall torque trails manual drivers on tight factory screws. Buy ARROWMAX for specialty bit depth and OLED style. Skip it for massive review history. Remember, always seat every magnetic bit fully straight before squeezing.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch this crisp hands-on",
+          "media": "vid_02.mp4"
+        },
+        {
+          "match": "five adjustable torque",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "two-hundred-eighty-RPM",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "mirrorless lenses",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "tiny RC rigs",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Wowstick 1F+ 64-in-1 Electric",
+      "text": "Number four is the Wowstick One-F-Plus Sixty-Four-in-One Electric Screwdriver, earning four-point-three stars across over forty-eight hundred buyers. Wowstick basically invented the sleek aluminum pen-style driver craze, and thousands of PC builders still swear by its lightweight comfort. Look at its official demo—three shadowless LED lights ring the nose cleanly to light dark motherboard standoffs, while dual electric-and-manual modes let you break stubborn screws loose by hand before letting the motor spin them out swiftly. Inside the kit you even get a magnetic screw mat, suction cup, triangle picks, magnetizer block, and vertical desk stand. Having that vertical stand keeps the driver ready beside your monitor between quick builds. What holds it back today? Its battery capacity and charging interface feel older next to Fanttik's newer USB-C pop-up brick. Still, buy Wowstick for classic pen ergonomics and tons of bench accessories. Skip it if modern USB-C charging tops your checklist.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Look at its official demo",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "three shadowless LED",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "magnetic screw mat",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "dual electric-and-manual",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "vertical desk stand",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 HOTO 25-in-1 Mini Electric",
+      "text": "Number three is the HOTO Twenty-Five-in-One Electric Precision Screwdriver at twenty-nine sixty-nine, backed by four-point-four stars across nearly sixteen hundred owners. HOTO wins cleanly on minimalist design and everyday value under thirty bucks. Watch how effortlessly this magnetic case clicks shut—twenty-five hardened S-two steel bits rated to sixty HRC cover phones, glasses, keyboards, and game controllers cleanly without soft tips rounding out. Soft-touch ribbed aluminum prevents slipping during delicate swaps, while USB-C charging shares your laptop cable effortlessly on the go. One single button rocks cleanly forward and reverse with instant response. That ultra-slim silhouette vanishes easily inside tech backpacks too. Even its inner magnetic tray holds bits firmly upside down without spilling. The honest trade-off? Twenty-five bits won't cover exotic security Torx or deep recessed automotive clusters like STREBITO's massive kit. Buy HOTO for clean minimalist everyday carry under thirty bucks. Skip it if you tear down dozens of different electronics weekly.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch how effortlessly",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "twenty-five hardened",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "magnetic",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "sixty HRC",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "glasses, keyboards",
+          "media": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Fanttik E1 MAX 53-in-1 Electric",
+      "text": "Number two is the Fanttik E-One MAX Fifty-Three-in-One Electric Screwdriver at thirty-nine ninety-nine, carrying four-point-five stars across over eighty-two hundred thrilled buyers. If you strictly want motorized speed, Fanttik sits right at the top. Check out this PC-building showcase—push the anodized sleeve and fifty crisp S-two steel bits pop out smoothly on a magnetic carousel alongside pry bars and precision tweezers. Its two-hundred-RPM motor offers smart dual torque settings—delicate low mode protects fragile camera optics, high mode zips out stubborn desktop case screws, and manual lock handles extra leverage cleanly. Built-in ring LEDs illuminate dark ITX corners effortlessly, and USB-C recharges fast from any desk hub. That solid pop-up aluminum case also doubles as a sturdy drawer block that never spills bits across your mat. Obviously, thirty-nine ninety-nine runs twelve bucks above STREBITO and carries fewer bits. Still, for daily motorized comfort and slick engineering, Fanttik E-One MAX owns silver easily.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Check out this PC-building",
+          "media": "vid_02.mp4"
+        },
+        {
+          "match": "dual torque settings",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "anodized sleeve",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "two-hundred-RPM",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "pry bars and precision",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 STREBITO 142-Piece Precision Set",
+      "text": "Number one is the STREBITO One-Forty-Two-Piece Precision Screwdriver Set at just twenty-seven ninety-nine, earning a jaw-dropping four-point-eight stars across nearly twenty-two thousand verified owners. That rating speaks louder than any marketing slogan. Yes, it's manual rather than motorized—and that's exactly why repair pros keep it front and center beside electric drivers. Inside the compact zip pouch live one hundred twenty precision bits covering pentalobe, tri-wing, hex, Torx, and gamebit sizes, plus a magnetic ergonomic handle, flexible ninety-degree extension shaft, ESD tweezers, suction cup, spudgers, and magnetic parts mat. Watch it open consoles and phones cleanly right here. Nothing strips when you feel exact hand feedback on delicate aluminum threads. Even better, that fabric roll tucks neatly beside laptops during travel repairs. Best move for serious desk builders? Grab STREBITO first at twenty-eight bucks—then add Fanttik when you crave motorized speed. Unmatched value crowns STREBITO number one.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch it open consoles",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "one hundred twenty",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "magnetic ergonomic handle",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "flexible ninety-degree",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "parts mat",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick recap before ordering. Always match the exact bit tip snug before twisting so soft laptop screws never round out. Store removed screws on a magnetic mat so tiny bolts never vanish into carpet. Grab ARROWMAX for tiny specialty drone work. Pick Wowstick for classic pen comfort. Choose HOTO under thirty bucks for minimalist everyday carry. Grab Fanttik E-One MAX for the sharpest electric driver under forty dollars. And buy STREBITO's twenty-eight-dollar master kit for unbeatable versatility and review proof. Tell us below whether you're team electric or manual—all links and deals sit right underneath."
+    }
+  ]
+}

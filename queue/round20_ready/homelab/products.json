@@ -1,0 +1,181 @@
+{
+  "channel": "homelab",
+  "voice": "en-US-BrianNeural",
+  "category_id": "26",
+  "render_mode": "hook_first",
+  "no_sfx": true,
+  "niche": "digital soldering station",
+  "video_title": "Best 5 Digital Soldering Stations on Amazon | Weller vs YIHUA vs X-Tronic",
+  "deals_url": "https://www.amazon.com/s?k=digital+soldering+station&tag=homelabusa-20",
+  "products": [
+    {
+      "id": "product_5",
+      "rank": 5,
+      "asin": "B096X6SG13",
+      "name": "PINECIL V2 Smart Mini Portable USB-C Soldering Iron",
+      "short_name": "PINECIL V2 Smart",
+      "brand": "PINECIL",
+      "url": "https://www.amazon.com/dp/B096X6SG13",
+      "price": "$39.99",
+      "rating": "4.6",
+      "rating_count": "2,655",
+      "bought_past_month": "",
+      "est_commission": "$1.20",
+      "research_score": 89,
+      "badge": "BEST PORTABLE",
+      "key_specs": "4.6★ (2,655) | $39.99",
+      "specs": "",
+      "pros": [
+        "USB-C smart pocket iron heats fast with open-source firmware and temp control",
+        "4.6 stars across 2,655 makers at just $39.99"
+      ],
+      "con": "Needs your own PD wall brick or power bank plus silicone stand",
+      "buy_if": "You repair drones, keyboards, or wiring away from a workbench",
+      "skip_if": "You want an all-in-one weighted desktop station ready out of the box",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "short_url": "https://link.amazon/B091zmv8o"
+    },
+    {
+      "id": "product_4",
+      "rank": 4,
+      "asin": "B082F1WKP9",
+      "name": "YIHUA 926 III 60W Digital Display Soldering Station Kit",
+      "short_name": "YIHUA 926 III 60W",
+      "brand": "YIHUA",
+      "url": "https://www.amazon.com/dp/B082F1WKP9",
+      "price": "$44.99",
+      "rating": "4.4",
+      "rating_count": "7,401",
+      "bought_past_month": "",
+      "est_commission": "$1.35",
+      "research_score": 91,
+      "badge": "BEST BUDGET KIT",
+      "key_specs": "4.4★ (7,401) | $44.99",
+      "specs": "",
+      "pros": [
+        "60W station with one-knob digital control, sleep mode, and solder spool",
+        "4.4 stars across 7,401 buyers packing 6-in-1 accessories at $44.99"
+      ],
+      "con": "Lightweight base slides slightly unless anchored with both hands",
+      "buy_if": "You want the most complete starter soldering station under $50",
+      "skip_if": "You solder heavy ground planes daily and need pro recovery speed",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0c8NIybI"
+    },
+    {
+      "id": "product_3",
+      "rank": 3,
+      "asin": "B082HP4513",
+      "name": "TOAUTO DS90 90W Dual Digital Display Soldering Station",
+      "short_name": "TOAUTO DS90 90W",
+      "brand": "TOAUTO",
+      "url": "https://www.amazon.com/dp/B082HP4513",
+      "price": "$44.99",
+      "rating": "4.5",
+      "rating_count": "2,697",
+      "bought_past_month": "",
+      "est_commission": "$1.80",
+      "research_score": 92,
+      "badge": "90W VALUE PICK",
+      "key_specs": "4.5★ (2,697) | $44.99",
+      "specs": "",
+      "pros": [
+        "Higher 90W PID heater with dual °F/°C display and auto sleep mode",
+        "4.5 stars across 2,697 owners plus five spare tips at $44.99"
+      ],
+      "con": "Bulkier plastic housing and stiffer iron cord than Weller",
+      "buy_if": "You want high 90W wattage and dual display readout under $50",
+      "skip_if": "You value ultra-flexible cables and decades-long brand parts support",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0aAik9xq"
+    },
+    {
+      "id": "product_2",
+      "rank": 2,
+      "asin": "B01DGZFSNE",
+      "name": "X-Tronic 3020-XTS 75W Digital LED Soldering Iron Station",
+      "short_name": "X-Tronic 3020-XTS",
+      "brand": "X-Tronic",
+      "url": "https://www.amazon.com/dp/B01DGZFSNE",
+      "price": "$54.75",
+      "rating": "4.5",
+      "rating_count": "2,410",
+      "bought_past_month": "",
+      "est_commission": "$1.80",
+      "research_score": 94,
+      "badge": "HOBBY FAVORITE",
+      "key_specs": "4.5★ (2,410) | $54.75",
+      "specs": "",
+      "pros": [
+        "75W station includes silicone mat, brass sponge, flux, and helping hands",
+        "4.5 stars across 2,410 buyers with 10-minute sleep and 3-year warranty"
+      ],
+      "con": "Costs ~$10 more than YIHUA without true pro thermal recovery",
+      "buy_if": "You want one tidy bench kit with mat and helping hands at $54.75",
+      "skip_if": "You already own bench accessories and want Weller pro build quality",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0fxTVHHU"
+    },
+    {
+      "id": "product_1",
+      "rank": 1,
+      "asin": "B077JDGY1J",
+      "name": "Weller WE1010NA 70W Digital Soldering Station",
+      "short_name": "Weller WE1010NA",
+      "brand": "Weller",
+      "url": "https://www.amazon.com/dp/B077JDGY1J",
+      "price": "$139.00",
+      "rating": "4.6",
+      "rating_count": "4,743",
+      "bought_past_month": "",
+      "est_commission": "$4.17",
+      "research_score": 98,
+      "badge": "BEST OVERALL",
+      "key_specs": "4.6★ (4,743) | $139.00",
+      "specs": "",
+      "pros": [
+        "Crisp 70W Weller heater, backlit LCD, password lock, and supple heat-proof cord",
+        "4.6 stars across 4,743 pros with easy low-cost ET replacement tips"
+      ],
+      "con": "Costs $139 — nearly triple YIHUA — and omits solder/tweezers extras",
+      "buy_if": "You solder regularly and want a reliable lifetime bench station",
+      "skip_if": "You fix one broken wire a year — grab YIHUA or PINECIL",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B09FNSVPH"
+    }
+  ]
+}

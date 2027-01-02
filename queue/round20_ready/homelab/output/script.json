@@ -1,0 +1,177 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Wrecking Circuit Boards With Cheap Plug-In Irons",
+      "text": "A cheap wall-plug soldering iron swings wildly in heat, lifting copper PCB pads and leaving cold ugly joints. A regulated digital station makes clean shiny solder flow effortlessly. We ranked five proven models from forty bucks to one-thirty-nine—let's pick smart. Look closely at wattage, cord flexibility, and replacement tip cost before ordering."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 PINECIL V2 Smart Mini Soldering Iron",
+      "text": "Number five is the PINECIL V-Two Smart Mini Soldering Iron at thirty-nine ninety-nine, carrying four-point-six stars across over twenty-six hundred makers. Think of PINECIL as the modern pocket miracle for repairing drone leads, mechanical keyboards, or car harness splices right off a USB-C power bank. Its tiny OLED screen tracks exact temperature smoothly with open-source firmware, rapid heat-up, and auto-sleep so you never scorch a wooden table by accident. At just a few inches long, it tucks inside any backpack tool roll effortlessly. It even supports barrel-jack laptop adapters if you prefer bench power over USB-C banks. Slip-on cartridge tips swap fast whenever you switch fine SMD work to chunky wire splices. Here's the honest trade-off compared to full desktop stations. PINECIL ships iron-only—you'll supply your own sixty-five-watt-plus USB-C brick, silicone stand, and brass tip cleaner separately before plugging in. Buy PINECIL V-Two for unbeatable portable soldering power. Skip it if you want a weighted desktop kit ready out of the box.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "USB-C power bank",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "tiny OLED screen",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "ships iron-only",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "auto-sleep",
+          "media": "img_03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 YIHUA 926 III 60W Digital Soldering Station",
+      "text": "Number four is the YIHUA Nine-Two-Six Mark Three Sixty-Watt Station at forty-four ninety-nine, earning four-point-four stars across over seventy-four hundred buyers. Few starter kits under fifty dollars pack this much practical bench utility onto one tiny footprint. One clean rotary dial adjusts temperatures from one-ninety-four up to eight-ninety-six degrees smoothly, with Celsius or Fahrenheit toggle, built-in sleep mode, and easy digital calibration. YIHUA builds the iron stand, brass wool cup, damp sponge, solder-wire dispenser, tweezers, and spare tips straight onto a neat six-in-one housing—zero tangled clutter eating up your apartment desk. That vertical base keeps hot metal tucked safely away from stray elbow bumps too. Its fair downside? That lightweight plastic body shifts slightly when wiping stiff tips aggressively, and thermal recovery lags pro seventy-watt Weller units on thick ground planes. Still, buy YIHUA for unbeatable all-in-one beginner value under fifty bucks. Skip it for nonstop daily pro production.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "rotary dial adjusts",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "six-in-one housing",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "solder-wire dispenser",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "spare tips straight",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "apartment desk",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 TOAUTO DS90 90W Digital Station",
+      "text": "Number three is the TOAUTO DS-Ninety Ninety-Watt Soldering Station at forty-four ninety-nine, holding four-point-five stars across nearly twenty-seven hundred owners. At the exact same forty-five-dollar price as YIHUA, TOAUTO trades compact style for extra muscle. Ninety watts of PID-controlled heating rockets up to working temp quickly and fights heat-sink drop cleanly on thicker twelve-gauge speaker wires or XT-sixty connectors. Check out this official demo—bright dual Fahrenheit and Celsius displays sit side-by-side so you confirm lock-mode settings effortlessly without squinting, while auto-standby cools the tip after ten idle minutes. Five extra welded ceramic-core tips ship inside the box alongside an integrated solder spool holder. A password lock prevents roommates or kids from bumping temperatures upward by mistake. The honest catch? Its bright blue box eats extra desk depth and carries a stiffer handle cord than Weller's supple silicone lead. Buy TOAUTO for raw ninety-watt muscle under fifty bucks. Skip it for ultra-compact minimalist benches.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Check out this official",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "dual Fahrenheit and Celsius",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "auto-standby cools",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "ninety watts of PID",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "five extra welded",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 X-Tronic 3020-XTS 75W Station",
+      "text": "Number two is the X-Tronic Thirty-Twenty-XTS Seventy-Five-Watt Station at fifty-four seventy-five, backed by four-point-five stars across over twenty-four hundred owners. If you're starting from scratch with zero soldering accessories on your workbench, X-Tronic hands you a complete electronics lab inside one box. You get a full seventy-five-watt PID digital station paired with a protective silicone soldering mat, rosin flux tin, brass wool cup, solder spool, damp sponge, and dual helping-hand alligator clips that hold wiggling wires dead steady while both hands work. Those side-mounted clips alone save hours of clumsy tape setups on tiny PCB boards. A ten-minute sleep timer and three-year warranty add genuine peace of mind for weekend tinkerers. Honest catch? At roughly ten bucks above YIHUA and TOAUTO, you're mainly buying better accessories and warranty rather than pro-tier iron ergonomics. Buy X-Tronic for the tidiest complete hobby bench bundle near fifty-five bucks. Skip it if you already own mats and holders.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "protective silicone",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "three-year warranty",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "wiggling wires dead",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "ten-minute sleep timer",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "brass wool cup",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Weller WE1010NA 70W Digital Station",
+      "text": "Number one is the Weller WE-Ten-Ten-NA Seventy-Watt Digital Soldering Station at one-thirty-nine dollars, carrying four-point-six stars across over forty-seven hundred engineers and hobbyists. Once you pick up Weller's pencil handle, budget stations feel clumsy overnight. Watch Weller's official walkthrough—its featherlight ergonomic grip stays cool during marathon sessions, while a flexible heat-resistant silicone cable never drags light circuit boards across your mat. Seventy watts delivers crisp instant recovery, password-protected standby protects shared workshops, and genuine low-cost ET replacement tips stay stocked everywhere years later. Clean front-facing LCD buttons switch temperature presets inside a second flat. Changing worn tips takes seconds without waiting for heavy wrench nuts either. That heavy weighted base stays anchored firmly when scrubbing oxide off hot copper tips. Obviously, one-thirty-nine costs nearly triple YIHUA and skips bonus mats or tweezers. Still, for daily reliability, supple cord comfort, and decades-long durability, Weller WE-Ten-Ten-NA wins first place convincingly.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch Weller's official",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "featherlight ergonomic grip",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "marathon sessions",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "ET replacement tips",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "first place",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick recap before ordering. Always tin your tip slightly with fresh solder before shutting off to prevent oxidation. Open a window or run a small fan whenever rosin flux smoke builds up. Grab PINECIL V-Two for USB-C field repairs. Pick YIHUA for the tidiest starter station under fifty bucks. Choose TOAUTO for ninety-watt power on heavy wires. Grab X-Tronic if you need the mat, flux, and helping hands bundled together. And invest in Weller WE-Ten-Ten-NA for a lifetime desktop workhorse. Drop a comment below with your next repair project—all links and deals sit right underneath."
+    }
+  ]
+}

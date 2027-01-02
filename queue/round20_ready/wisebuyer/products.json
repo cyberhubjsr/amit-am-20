@@ -1,0 +1,174 @@
+{
+  "channel": "wisebuyer",
+  "voice": "en-US-ChristopherNeural",
+  "category_id": "26",
+  "render_mode": "hook_first",
+  "no_sfx": true,
+  "niche": "cordless pole saw tree pruner",
+  "video_title": "Best 5 Cordless Pole Saws on Amazon | Milwaukee vs DEWALT vs WORX",
+  "deals_url": "https://www.amazon.com/s?k=cordless+pole+saw+tree+pruner&tag=wisebuyerpick-20",
+  "products": [
+    {
+      "id": "product_5",
+      "rank": 5,
+      "asin": "B07KMPXLWR",
+      "name": "CRAFTSMAN V20 8-Inch Cordless Pole Saw Kit CMCCSP20M1",
+      "short_name": "CRAFTSMAN V20 8-Inch",
+      "brand": "CRAFTSMAN",
+      "url": "https://www.amazon.com/dp/B07KMPXLWR",
+      "price": "$179.00",
+      "rating": "4.4",
+      "rating_count": "3,097",
+      "bought_past_month": "",
+      "est_commission": "$5.37",
+      "research_score": 87,
+      "badge": "BUDGET KIT",
+      "key_specs": "4.4★ (3,097) | $179.00",
+      "specs": "",
+      "pros": [
+        "Ships complete with 4.0Ah V20 battery, charger, and 14-ft max reach",
+        "4.4 stars across 3,097 homeowners making up to 325 cuts per charge"
+      ],
+      "con": "Pole flexes slightly at full length and skips pro automatic chain oiling",
+      "buy_if": "You want a complete battery-included pole saw kit under $180",
+      "skip_if": "You cut thick overhead hardwood limbs every week",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0ergHXLz"
+    },
+    {
+      "id": "product_4",
+      "rank": 4,
+      "asin": "B01ID88KUW",
+      "name": "Greenworks 40V 8-Inch Pole Saw and 20-Inch Hedge Trimmer Combo",
+      "short_name": "Greenworks 40V Combo",
+      "brand": "Greenworks",
+      "url": "https://www.amazon.com/dp/B01ID88KUW",
+      "price": "$159.99",
+      "rating": "4.3",
+      "rating_count": "3,442",
+      "bought_past_month": "",
+      "est_commission": "$6.60",
+      "research_score": 91,
+      "badge": "BEST 2-IN-1 KIT",
+      "key_specs": "4.3★ (3,442) | $159.99",
+      "specs": "",
+      "pros": [
+        "Pairs an 8-inch pole saw and 20-inch hedge trimmer on one 40V pack",
+        "4.3 stars across 3,442 reviews with auto-oiler and tool-free tensioning"
+      ],
+      "con": "40V combo adds extra weight and tops out at an 11-ft reach",
+      "buy_if": "You trim tall hedges AND overhead branches in one yard kit",
+      "skip_if": "You only want the lightest dedicated pole chainsaw possible",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0eJ9UrqE"
+    },
+    {
+      "id": "product_3",
+      "rank": 3,
+      "asin": "B075MZ7Y6K",
+      "name": "WORX WG323 20V Power Share 10-Inch Cordless Pole Saw",
+      "short_name": "WORX WG323 20V",
+      "brand": "WORX",
+      "url": "https://www.amazon.com/dp/B075MZ7Y6K",
+      "price": "$169.99",
+      "rating": "4.4",
+      "rating_count": "4,540",
+      "bought_past_month": "",
+      "est_commission": "$5.67",
+      "research_score": 92,
+      "badge": "BEST HOME PICK",
+      "key_specs": "4.4★ (4,540) | $169.99",
+      "specs": "",
+      "pros": [
+        "Detachable 10-inch chainsaw converts from pole saw in seconds",
+        "4.4 stars across 4,540 buyers with auto chain tension and lubrication"
+      ],
+      "con": "Included 2.0Ah battery drains fast on big storm-cleanup weekends",
+      "buy_if": "You want both a ground chainsaw and pole saw in one affordable kit",
+      "skip_if": "You need a heavy brushless arborist shaft over 12 feet high",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "short_url": "https://link.amazon/B03aptK2H"
+    },
+    {
+      "id": "product_2",
+      "rank": 2,
+      "asin": "B07VQHQD2H",
+      "name": "DEWALT 20V MAX XR 8-Inch Brushless Cordless Pole Saw DCPS620B",
+      "short_name": "DEWALT DCPS620B XR",
+      "brand": "DEWALT",
+      "url": "https://www.amazon.com/dp/B07VQHQD2H",
+      "price": "$189.00",
+      "rating": "4.6",
+      "rating_count": "8,081",
+      "bought_past_month": "",
+      "est_commission": "$5.07",
+      "research_score": 95,
+      "badge": "BEST XR VALUE",
+      "key_specs": "4.6★ (8,081) | $189.00",
+      "specs": "",
+      "pros": [
+        "Brushless 20V MAX XR motor reaches 15 ft with auto-oiling 8-inch bar",
+        "Top 4.6 stars across 8,081 owners for strong torque and balance"
+      ],
+      "con": "Bare-tool price ($189) excludes battery and charger inside the box",
+      "buy_if": "You already own DEWALT 20V batteries and want proven reach",
+      "skip_if": "You need a battery-included starter kit for under $200",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "short_url": "https://link.amazon/B03rOQqWg"
+    },
+    {
+      "id": "product_1",
+      "rank": 1,
+      "asin": "B0CBT4NMDD",
+      "name": "Milwaukee M18 FUEL 10-Inch QUIK-LOK Pole Saw 2825-20PS",
+      "short_name": "Milwaukee M18 QUIK-LOK",
+      "brand": "Milwaukee",
+      "url": "https://www.amazon.com/dp/B0CBT4NMDD",
+      "price": "$399.00",
+      "rating": "4.5",
+      "rating_count": "71",
+      "bought_past_month": "",
+      "est_commission": "$9.87",
+      "research_score": 97,
+      "badge": "BEST OVERALL",
+      "key_specs": "4.5★ (71) | $399.00",
+      "specs": "",
+      "pros": [
+        "Commercial-grade M18 FUEL brushless torque drives a 10-inch bar",
+        "Modular QUIK-LOK shaft swaps trimmers, edgers, and saws instantly"
+      ],
+      "con": "Steep $399 bare-tool price and only 71 reviews on this listing",
+      "buy_if": "You run Milwaukee M18 and demand zero-flex commercial cutting power",
+      "skip_if": "You prune three backyard branches twice a year — grab WORX or DEWALT",
+      "image_order": [
+        "img_01.jpg"
+      ],
+      "short_url": "https://link.amazon/B0iZzGEob"
+    }
+  ]
+}
