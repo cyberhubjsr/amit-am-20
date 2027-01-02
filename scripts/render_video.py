@@ -1939,7 +1939,7 @@ def main():
     log_file = open("logs/build.log", "w", encoding="utf-8")
     segment_files = []
     xfade_sec = float(profile.get("xfade_sec", 0.25 if is_hook_first else 0.35))
-    use_sfx = bool(profile.get("subtle_sfx", is_hook_first))
+    use_sfx = bool(profile.get("subtle_sfx", False)) and not bool(products_cfg.get("no_sfx", False))
     sfx_wav = ensure_transition_sfx(work_dir, theme.get("sfx_style", "soft_whoosh")) if use_sfx else None
 
     sub_style = "FontName=Inter,FontSize=17,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H66000000,Outline=2,Shadow=1,MarginV=24"

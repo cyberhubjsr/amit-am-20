@@ -171,7 +171,7 @@
       "bumper_sec": 1.2,
       "xfade_sec": 0.25,
       "max_video_clips_per_product": 3,
-      "subtle_sfx": true,
+      "subtle_sfx": false,
       "script_rules": {
         "intro_target_words": [24, 36],
         "avg_sentence_words_max": 17,

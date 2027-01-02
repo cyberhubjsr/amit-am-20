@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       round_folder:
-        description: "Round folder inside queue/ (e.g. round15_ready)"
+        description: "Round folder inside queue/ (e.g. round18_ready)"
         required: true
-        default: "round15_ready"
+        default: "round18_ready"
       channels:
         description: "all | single (e.g. desktech) | comma-separated (e.g. homelab,gearlab)"
         required: false
@@ -95,7 +95,7 @@ jobs:
           shutil.copytree(src / 'assets', 'assets', dirs_exist_ok=True)
           pathlib.Path('output').mkdir(exist_ok=True)
           pathlib.Path('logs').mkdir(exist_ok=True)
-          for fn in ('script.json', 'shorts_meta.json', 'youtube_seo_and_description.md', 'thumbnail.jpg'):
+          for fn in ('script.json', 'shorts_meta.json', 'youtube_seo_and_description.md', 'pinned_comment.txt', 'thumbnail.jpg'):
               if (src / 'output' / fn).exists():
                   shutil.copy2(src / 'output' / fn, pathlib.Path('output') / fn)
           "

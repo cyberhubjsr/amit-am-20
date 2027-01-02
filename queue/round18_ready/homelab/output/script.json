@@ -1,0 +1,181 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Paying $7 for Stale Grocery Store Loaves",
+      "text": "Fresh warm bread filling your kitchen before breakfast beats store-bought sliced loaves every time. Toss in flour, yeast, and water at night—modern bread makers knead, rise, and bake automatically while you sleep. We ranked five top machines on Amazon from one-ten to four-fifty-four. Let's pick the right fit for your counter."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Hamilton Beach Digital Bread Maker",
+      "text": "Number five is the Hamilton Beach Automatic Digital Bread Maker at one-oh-nine ninety-five, carrying four-point-three stars across over fourteen hundred bakers. If you're testing homemade baking for the first time without dropping three hundred bucks, this keeps things delightfully simple. Twelve preset cycles cover white, French, whole wheat, gluten-free, quick breads, and pizza dough—all controlled through one crisp digital display with a delay timer. Pick between one, one-point-five, or two-pound loaves plus three crust shades easily. Dishwasher-safe bread pan and kneading paddle take the dread out of Sunday cleanup. An included measuring cup and spoon get new bakers moving on day one without guessing. Here's where the budget build shows. Its lighter outer body vibrates slightly on smooth laminate counters during thick whole-wheat kneading, and there's no automatic nut dispenser—you drop mix-ins in manually after the beep. Still, at one-ten, it's the easiest starter machine. Buy Hamilton Beach for occasional baking. Skip it for heavy weekly artisan loaves.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Twelve preset cycles",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "one crisp digital display",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "three crust shades",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Dishwasher-safe",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "easiest starter machine",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 KBS 17-in-1 Convection Bread Maker",
+      "text": "Number four is the KBS Seventeen-in-One Convection Bread Maker at one-thirty-nine ninety-nine, earning four-point-four stars across nearly fifty-five hundred reviews. On pure feature-per-dollar, KBS punches well above its price tag. First, you get a non-toxic ceramic coated inner pan instead of traditional Teflon non-stick—a huge draw for health-focused kitchens. Second, dual surround heaters bake evenly without pale floppy tops, and the automatic fruit-and-nut dispenser drops seeds or walnuts right mid-cycle while you're out of the room. Watch how tidy that top loading looks right here. Seventeen one-touch programs stretch beyond bread straight into yogurt, jam, cake, and sourdough starter. It also includes a handy fifteen-hour delay timer so warm loaves greet you right after waking up. What's the catch? Its touch menu feels busier than Cuisinart's minimalist dials, and long-term parts support lags legacy brands. Buy KBS for maximum features and a ceramic pan at one-forty. Skip it if you prefer simple dials and US brand longevity.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "non-toxic ceramic",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "dual surround heaters",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Watch how tidy",
+          "media": "vid_02.mp4"
+        },
+        {
+          "match": "fruit-and-nut dispenser",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Seventeen one-touch",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Cuisinart Compact CBK-110",
+      "text": "Number three is the Cuisinart Compact Automatic Bread Maker CBK-one-ten at one-twenty-nine ninety-five, backed by a massive four-point-four stars across over seventeen thousand five hundred bakers. Think about that review proof for a second. Ten bucks cheaper than KBS, this vertical stainless tower saves precious countertop real estate—sliding effortlessly under tight upper cabinets while still baking full two-pound loaves. Watch this clean hands-on demo right here. Twelve dependable programs cover basic, artisan dough, gluten-free, and jam, plus a thirteen-hour delay timer and sixty-minute keep-warm cycle mean warm bread wakes you up right on schedule. Three crust settings deliver reliably golden edges without babysitting. Here's the trade-off. Vertical pans yield taller square slices with a single paddle hole underneath, and you drop mix-ins manually at the beep. Buy Cuisinart CBK-one-ten for unbeatable compact value. Skip it if you crave traditional horizontal bakery loaves.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "saves precious countertop",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Watch this clean",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "delay timer",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "golden edges",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "unbeatable compact value",
+          "media": "img_03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Cuisinart Convection CBK-210",
+      "text": "Number two is the Cuisinart Convection Bread Maker CBK-two-ten at two-oh-six seventy-one, holding four-point-four stars across over six hundred buyers. Cuisinart takes everything loved about the compact classic and bolts on two big upgrades: a built-in convection fan for superior crispy even crusts, and an automatic top-mounted fruit-and-nut dispenser. Check out that convection airflow demo right now—zero gummy soggy sides, even on dense multigrain or raisin walnut loaves. Sixteen menu programs add a dedicated sourdough starter setting and low-carb flexibility inside crisp brushed stainless steel. Plus the removable bread pan cleans in seconds, and an interior viewing light lets you peek mid-rise without cracking the lid open. Now here's why it sits second. At two-oh-seven, it costs seventy-seven bucks more than Cuisinart's own CBK-one-ten—a steep jump if you mostly bake plain sandwich bread. Buy CBK-two-ten for crisp convection crusts and hands-free mix-ins. Skip it if basic daily loaves keep you happy.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Check out that convection",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "fruit-and-nut dispenser",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "Sixteen menu programs",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "gummy soggy sides",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "crispy even crusts",
+          "media": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Zojirushi Virtuoso Plus BB-PDC20BA",
+      "text": "Number one is the Zojirushi Home Bakery Virtuoso Plus at four-fifty-four dollars, crushing the field with four-point-six stars across nearly five thousand devoted owners. Serious bakers call this the buy-it-for-life benchmark—and one slice explains why. Instead of one vertical paddle leaving tall boxy blocks, Zojirushi builds dual kneading blades and a second heating element right inside the lid. Every traditional horizontal two-pound loaf browns evenly top to bottom with airy bakery-grade crumb. Fifteen menu courses include dedicated sourdough starter, vegan, salt-free, sugar-free, plus three custom memory settings where you dial exact knead, rise, and bake minutes. Crisp LCD buttons stay dead simple decade after decade. Replacement pans and paddles stay easy to order directly from Zojirushi years down the line too. Be honest before paying four-fifty-four: it's big, heavy, and overkill if you bake once a month—grab the one-thirty Cuisinart instead. If you bake fresh loaves every week, Zojirushi Virtuoso Plus stands alone at number one.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "custom memory settings",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "Crisp LCD buttons",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "second heating element",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "dual kneading blades",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "big, heavy",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick baking tip before ordering. Weigh flour on a cheap digital scale instead of scooping cups—that single habit prevents dense brick loaves immediately. Grab Hamilton Beach at one-ten to test baking casually. Pick KBS for a ceramic pan and auto dispenser at one-forty. Choose Cuisinart CBK-one-ten for unbeatable compact value backed by seventeen thousand reviews. Go CBK-two-ten for convection crusts. And buy Zojirushi Virtuoso Plus for authentic weekly bakery perfection. All five verified links sit below."
+    }
+  ]
+}

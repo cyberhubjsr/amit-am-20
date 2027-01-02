@@ -1,0 +1,165 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Dragging Extension Cords for Heat Shrink & Paint",
+      "text": "Pulling out a hundred-foot extension cord just to shrink two wire butt connectors or thaw a frozen latch wastes time. Modern cordless heat guns pack serious temperature right on your existing battery platform. We ranked five options on Amazon from thirty bucks to one-thirty-nine—including a three-point-eight-star budget trap. Let's pick smart."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 SEEKONE 20V Cordless Heat Gun",
+      "text": "Number five is the SEEKONE Twenty-Volt Cordless Heat Gun at twenty-nine ninety-nine, carrying a modest three-point-eight stars across over three hundred buyers. Thirty bucks makes it tempting when you already have compatible twenty-volt lithium packs lying around the garage—and yes, no battery ships inside the box. Two heat settings climb up to one thousand twenty-two degrees on high, plenty for light shrink tubing, craft vinyl, or loosening stuck bumper stickers outdoors. A handy lock-on switch frees both hands safely on quick bench jobs, and lightweight balance prevents wrist fatigue. Four basic slip-on nozzles cover concentrated shrinking and wider drying tasks straight out of the box. Here's the honest downside that explains that three-point-eight score. Long-term trigger durability and airflow consistency trail pro brands badly, and heavy jobs drain batteries rapidly. Buy SEEKONE only for occasional ultra-cheap weekend work under thirty bucks. Skip it if you rely on cordless heat daily.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "compatible twenty-volt",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "lock-on switch",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "Two heat settings",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "lightweight balance",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "no battery ships",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Ryobi ONE+ 18V Cordless Heat Gun",
+      "text": "Number four is the Ryobi ONE-Plus Eighteen-Volt Cordless Heat Gun at sixty-nine ninety-eight, holding four-point-two stars across over thirteen hundred homeowners. If your garage wall already glows lime green with Ryobi batteries, this is the obvious budget-friendly major-brand pick. Compact ergonomics slip neatly inside engine bays and under dash wiring harnesses where bulky corded guns snag cables. Included deflector and concentrator nozzles focus warmth tightly around copper pipes, frozen padlocks, or adhesive decals without scorching nearby trim. Pair it with a four-amp-hour pack and runtime feels comfortable for weekend vehicle wiring repairs. A neat rear hang hook keeps hot nozzles off wooden benches between passes too. What holds it back? It skips variable temperature control completely—one fixed blast setting—and reaches operating heat noticeably slower than Milwaukee or Bosch. Still, seventy bucks for real major-brand support beats generic knockoffs easily. Buy Ryobi for affordable ONE-Plus DIY repairs. Skip it for heavy pro speed.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "engine bays",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "adhesive decals",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "deflector and concentrator",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "weekend vehicle",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "major-brand support",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Bosch GHG18V-50N 18V",
+      "text": "Number three is the Bosch Eighteen-Volt Cordless Heat Gun at one-thirty-nine dollars, earning four-point-five stars across one hundred fourteen pro buyers. Watch this industrial demo right now—Bosch built this gun like a real shop tool, not a hobby gadget. It rockets up to five-hundred-seventy degrees in just six seconds flat, pushing a brisk one-hundred-seventy-five liters per minute of steady airflow for stripping stubborn caulk, bending PVC conduit, or thawing frozen valves fast. Two clear temperature settings reach up to nine-hundred-thirty degrees, and AMPShare battery compatibility lets you share eighteen-volt packs across compatible trade brands. On a hefty eight-amp-hour pack, runtime stretches up to twenty-one continuous minutes. Included reduction and reflector nozzles help focus intense warmth directly onto tight solder sleeves without scorching nearby wire looms. The honest trade-off? At one-thirty-nine bare tool, it's the priciest option here and carries fewer Amazon reviews than DEWALT or Milwaukee. Buy Bosch for crisp industrial airflow. Skip it if you run strictly red or yellow batteries.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch this industrial",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "six seconds flat",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "continuous minutes",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "stripping stubborn caulk",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "AMPShare battery",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Milwaukee M18 2688-20",
+      "text": "Number two is the Milwaukee M-Eighteen Compact Cordless Heat Gun at one-twenty-two forty-eight, scoring four-point-four stars across thirteen hundred fifty tradespeople. Electricians love this tool for one simple reason: speed. Pull the trigger and the high-efficiency coil hits full working temperature in roughly seven seconds—amazing when you're standing on a fiberglass ladder terminating thirty crimp sleeves without wanting to drag a heavy extension cord overhead. Its compact guarded nozzle protects fingers and adjacent Romex insulation inside cramped breaker panels, while the built-in ladder hook hangs cleanly off rungs between cuts. An LED light illuminates dark junction boxes immediately too. What's the honest catch? Milwaukee skips a flat upright lock-on stand for hands-free shrink work on workbenches, and it runs twenty bucks pricier than DEWALT's DCE-five-thirty-B. Buy Milwaukee M-Eighteen if speed and tight-space ergonomics rule your workday. Skip it for hands-free bench work.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "ladder hook",
+          "media": "img_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 DEWALT 20V MAX DCE530B",
+      "text": "Number one is the DEWALT Twenty-Volt MAX Cordless Heat Gun DCE-five-thirty-B at one-oh-one ninety-nine, dominating review volume with four-point-four stars across over sixty-three hundred owners. Watch its spec walkthrough and real workshop action right now. DEWALT nails the sweet spot for almost every garage and jobsite buyer. It delivers up to nine-hundred-ninety degrees of punchy heat, a flat stable heel that stands upright on benches hands-free, and a true lock-on button so you feed heat-shrink tubing comfortably with both hands free. An integrated LED work light brightens cramped wheel wells, and both flat and hook nozzles come right inside the box for pipe wrapping and decal peeling. Rubber overmolding protects the frame from concrete shop drops without cracking seams too. Notice one fair limitation: battery and charger sell separately, and there's no fine digital degree dial. Still, getting proven DEWALT build quality with six thousand-plus ratings twenty bucks under Milwaukee puts DCE-five-thirty-B comfortably on top.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch its spec walkthrough",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "lock-on button",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "flat and hook nozzles",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "wheel wells",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "sell separately",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick garage tip before pulling the trigger. Cordless heat guns chew through small two-amp batteries rapidly—always grab a four-amp-hour pack or larger for steady heat. Skip SEEKONE unless budget tops everything under thirty bucks. Pick Ryobi ONE-Plus if green batteries already hang on your wall. Choose Bosch for crisp industrial airflow. Go Milwaukee M-Eighteen for rapid seven-second ladder speed. And buy DEWALT DCE-five-thirty-B for the strongest hands-free all-around value. All five verified links wait below."
+    }
+  ]
+}

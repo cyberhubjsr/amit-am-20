@@ -1,0 +1,181 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Dropping Frames With Cheap Capture Dongles",
+      "text": "Nothing kills a gaming stream or crisp camera feed faster than blurry compression, washed-out colors, and audio drift. Today's HDMI capture cards span twenty-one bucks to two-fifty—and buying wrong locks out four-K one-twenty gaming monitors. We ranked five real options on Amazon so you match the right card to your exact setup."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Guermok 4K USB 3.0 Capture Card",
+      "text": "Number five is the Guermok Four-K USB Three-Point-Zero Capture Card at twenty-ninety-nine, carrying four-point-four stars across nearly thirty-nine hundred reviews. For barely twenty bucks, it's the easiest zero-risk entry into plugging a Nintendo Switch, DSLR camera, or spare PC straight into OBS without installing drivers. Look at this quick setup clip—plug HDMI in, attach USB-C or USB-A to your laptop, and video pops right up inside seconds. It accepts a four-K input signal and outputs reliable ten-eighty-P sixty-FPS footage for Zoom calls, basic tutorials, or starter Twitch streams. Its slim aluminum dongle slips right inside a laptop sleeve, and its braided short tail resists desk strain. Now here's the honest limitation. There is no HDMI passthrough output port, zero HDR support, and noticeable latency if you try playing fast shooters inside the preview window. Buy Guermok for ultra-cheap camera or casual capture. Skip it for competitive console gaming.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "quick setup clip",
+          "media": "vid_02.mp4"
+        },
+        {
+          "match": "plug HDMI in",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "outputs reliable",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Zoom calls",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "casual capture",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 UGREEN 4K60 HDMI Capture Card",
+      "text": "Number four is the UGREEN Four-K Sixty Capture Card at ninety-nine ninety-nine, rated four-point-one stars across five hundred twenty-one buyers. Jump to a hundred bucks and you gain the single upgrade console gamers need most: zero-lag HDMI passthrough. Your monitor gets crisp four-K sixty HDR video untouched while your PC records smooth ten-eighty-P up to two-forty frames per second for sharp action replays. UGREEN even builds dual three-point-five-millimeter mic and headset jacks directly onto the machined aluminum body, cutting extra splitter clutter off your desk. Compatibility stretches across PS5, Xbox, Switch, Windows, Mac, and Linux. Side vents keep it running cool during long Saturday stream marathons too. Here's why it sits in fourth. With a four-point-one rating across five hundred reviews, a few buyers report occasional firmware resets and pickier USB cable sensitivity than Elgato hardware. Buy UGREEN for high-refresh passthrough features under one hundred bucks. Skip it if rock-solid driver polish tops your priority.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "zero-lag HDMI passthrough",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "mic and headset jacks",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "machined aluminum body",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "four-K sixty",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "Windows, Mac, and Linux",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Elgato HD60 X",
+      "text": "Number three is the Elgato HD-Sixty-X at one-seventy-nine dollars, backed by four-point-five stars across over fifty-five hundred owners. If stability means everything during live broadcasts, HD-Sixty-X has earned its reputation as the creator workhorse. Plug it into PS5, Xbox Series X, Switch, or a camera—OBS picks it up reliably every single stream without crackling audio or mystery black screens. Check out how clean its latency-free workflow looks right here. You get four-K sixty HDR-ten passthrough with Variable Refresh Rate support, zero watermarks, and instant flash-back recording right inside Elgato's utility. Compact rubberized housing stays flat behind busy monitor stands, and USB Three-Point-Zero cables ship inside the box. Rear-facing HDMI ports also keep cable bends tucked completely out of sight on clean desks. The only real catch? Because it's HDMI Two-Point-Zero, you miss out on four-K one-twenty and one-forty-four-Hz console modes. Buy HD-Sixty-X for rock-solid ten-eighty-P sixty streaming. Skip it if you game on a high-refresh four-K display.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Check out how clean",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "Variable Refresh Rate",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "OBS picks it up",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "cables ship inside",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "high-refresh four-K",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 AVerMedia Live Gamer Ultra 2.1",
+      "text": "Number two is the AVerMedia Live Gamer Ultra Two-Point-One at one-eighty-nine ninety-nine, carrying four-point-one stars across three hundred forty-six buyers. On raw spec-per-dollar, AVerMedia swings hard directly at Elgato's flagship—undercutting Four-K X by sixty full bucks while packing true HDMI Two-Point-One bandwidth. That means four-K one-forty-four-Hz passthrough, full VRR and HDR, plus ultra-high ten-eighty-P frame rates for competitive PC and console streamers. Better yet, AVerMedia adds a physical four-pole party chat jack directly on the shell so you skip tangled third-party audio splitters. Watch how cleanly it pairs with OBS audio routing right here. What holds it back from the crown? Driver polish and RECentral software still feel slightly less refined than Elgato's ecosystem, and its four-point-one rating trails Elgato's crowd. Buy AVerMedia for maximum HDMI Two-Point-One value at one-ninety. Skip it if you want effortless Mac and PC polish.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch how cleanly",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "four-pole party chat jack",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "tangled third-party",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "four-K one-forty-four-Hz",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "HDMI Two-Point-One value",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Elgato 4K X",
+      "text": "Taking number one is the Elgato Four-K X at two-forty-nine ninety-nine, leading the lineup at four-point-six stars across over thirteen hundred creators. If you own a modern PS5, Xbox Series X, or dual-PC gaming rig paired with a fast four-K monitor, this is the external capture card to buy once. Watch how crisp full HDMI Two-Point-One capture looks right now—true four-K one-forty-four-Hz VRR passthrough, ultra-low latency preview, and stunning HDR tone mapping without choking frames. It even connects to Windows, Mac, and USB-C iPads with zero sketchy third-party drivers. Every cable stays neatly tucked in one sleek beveled puck that takes almost no desk space. Elgato's free recording app saves instant highlight clips without slapping annoying watermarks across footage. Yes, two-fifty costs sixty bucks over AVerMedia and omits an analog headset jack. Still, rock-solid software stability and future-proof four-K bandwidth make Elgato Four-K X our clear winner.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch how crisp",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "HDMI Two-Point-One",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "HDR tone mapping",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "USB-C iPads",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "our clear winner",
+          "media": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Fast buying tip before ordering. Disable HDCP in your PS5 settings before your first capture session or you'll see a black screen—classic rookie trap. Grab Guermok at twenty-one bucks for cheap cameras or casual Switch streams. Pick UGREEN under a hundred for passthrough on a budget. Choose Elgato HD-Sixty-X for rock-solid ten-eighty-P broadcasts. Go AVerMedia Ultra Two-Point-One for HDMI Two-Point-One specs sixty bucks cheaper. And buy Elgato Four-K X for the best future-proof creator rig. All five verified links sit right below."
+    }
+  ]
+}
