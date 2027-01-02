@@ -1,0 +1,181 @@
+{
+  "channel": "desktech",
+  "voice": "en-US-AndrewNeural",
+  "category_id": "28",
+  "render_mode": "hook_first",
+  "no_sfx": true,
+  "niche": "digital microscope hdmi lcd",
+  "video_title": "Best 5 Digital Soldering Microscopes on Amazon | Andonstar vs Elikliv vs TOMLOV",
+  "deals_url": "https://www.amazon.com/s?k=digital+microscope+hdmi+lcd&tag=desktechusa-20",
+  "products": [
+    {
+      "id": "product_5",
+      "rank": 5,
+      "asin": "B00XNYXQHE",
+      "name": "Plugable USB 2.0 Digital Microscope 250x with Flexible Arm",
+      "short_name": "Plugable USB 250x",
+      "brand": "Plugable",
+      "url": "https://www.amazon.com/dp/B00XNYXQHE",
+      "price": "$39.95",
+      "rating": "4.2",
+      "rating_count": "6,595",
+      "bought_past_month": "",
+      "est_commission": "$1.20",
+      "research_score": 85,
+      "badge": "BUDGET USB PICK",
+      "key_specs": "4.2★ (6,595) | $39.95",
+      "specs": "",
+      "pros": [
+        "Hybrid USB-A and USB-C cable with 6,595 buyer reviews under $40",
+        "Flexible gooseneck arm inspects coins, plants, and basic solder pads"
+      ],
+      "con": "No built-in LCD screen and 2MP USB 2.0 sensor softens fine SMD work",
+      "buy_if": "You want a cheap plug-and-play laptop magnifier for casual inspection",
+      "skip_if": "You solder tiny circuit boards and need lag-free HDMI display",
+      "image_order": [
+        "img_01.jpg",
+        "img_03.jpg",
+        "img_02.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B07ysQFe6"
+    },
+    {
+      "id": "product_4",
+      "rank": 4,
+      "asin": "B08K7FGY9Q",
+      "name": "Dcorn 7-Inch LCD 1080P 1200X Digital Soldering Microscope",
+      "short_name": "Dcorn 7-Inch LCD",
+      "brand": "Dcorn",
+      "url": "https://www.amazon.com/dp/B08K7FGY9Q",
+      "price": "$69.99",
+      "rating": "4.4",
+      "rating_count": "1,274",
+      "bought_past_month": "",
+      "est_commission": "$2.10",
+      "research_score": 88,
+      "badge": "STARTER LCD",
+      "key_specs": "4.4★ (1,274) | $69.99",
+      "specs": "",
+      "pros": [
+        "Built-in 7-inch 1080p screen with dual adjustable LED gooseneck lights",
+        "Solid 4.4 stars across 1,274 buyers plus wired remote to reduce shake"
+      ],
+      "con": "Short working distance crowds hot soldering irons on taller boards",
+      "buy_if": "You want an affordable standalone LCD coin and board viewer",
+      "skip_if": "You need true 4K sharpness or external HDMI monitor output",
+      "image_order": [
+        "img_01.jpg",
+        "img_03.jpg",
+        "img_02.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "short_url": "https://link.amazon/B02DeGILv"
+    },
+    {
+      "id": "product_3",
+      "rank": 3,
+      "asin": "B08G4Y6C65",
+      "name": "TOMLOV DM9 7-Inch HDMI LCD 1080P 1200X Soldering Microscope",
+      "short_name": "TOMLOV DM9 7-Inch",
+      "brand": "TOMLOV",
+      "url": "https://www.amazon.com/dp/B08G4Y6C65",
+      "price": "$69.99",
+      "rating": "4.4",
+      "rating_count": "4,131",
+      "bought_past_month": "",
+      "est_commission": "$2.10",
+      "research_score": 92,
+      "badge": "BEST VALUE",
+      "key_specs": "4.4★ (4,131) | $69.99",
+      "specs": "",
+      "pros": [
+        "Proven 4.4 stars across 4,131 owners with crisp 7-inch screen and metal stand",
+        "Includes 16GB SD card, side fill lights, and wide PCB workspace under $70"
+      ],
+      "con": "1080p optics trail 4K models when reading microscopic QFN chip markings",
+      "buy_if": "You want the best-proven soldering and coin scope around $70",
+      "skip_if": "You want live HDMI 4K output to a big bench monitor",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0hcs7i3R"
+    },
+    {
+      "id": "product_2",
+      "rank": 2,
+      "asin": "B0CG8PP3M3",
+      "name": "Elikliv EM4K 4K 8-Inch IPS HDMI Digital Soldering Microscope",
+      "short_name": "Elikliv EM4K 4K",
+      "brand": "Elikliv",
+      "url": "https://www.amazon.com/dp/B0CG8PP3M3",
+      "price": "$151.99",
+      "rating": "4.4",
+      "rating_count": "208",
+      "bought_past_month": "",
+      "est_commission": "$4.56",
+      "research_score": 94,
+      "badge": "BEST 4K SCREEN",
+      "key_specs": "4.4★ (208) | $151.99",
+      "specs": "",
+      "pros": [
+        "True 4K sensor with vibrant 8-inch IPS screen and tri-screen HDMI output",
+        "Includes UV lens guard and 16GB card for cleaner electronics benchwork"
+      ],
+      "con": "Only 208 Amazon reviews so far and costs more than double TOMLOV DM9",
+      "buy_if": "You want vivid 4K detail and big-screen color accuracy near $150",
+      "skip_if": "You prefer a multi-lens kit backed by over a thousand reviews",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0dGetWdr"
+    },
+    {
+      "id": "product_1",
+      "rank": 1,
+      "asin": "B09VPPS96M",
+      "name": "Andonstar AD246S-M 3-Lens 2160P HDMI Soldering Digital Microscope",
+      "short_name": "Andonstar AD246S-M",
+      "brand": "Andonstar",
+      "url": "https://www.amazon.com/dp/B09VPPS96M",
+      "price": "$179.99",
+      "rating": "4.6",
+      "rating_count": "1,350",
+      "bought_past_month": "",
+      "est_commission": "$5.40",
+      "research_score": 97,
+      "badge": "BEST OVERALL",
+      "key_specs": "4.6★ (1,350) | $179.99",
+      "specs": "",
+      "pros": [
+        "Three swappable lenses cover soldering, full coins, and biological slides",
+        "4.6 stars across 1,350 owners with HDMI 2160p output and pro boom stand"
+      ],
+      "con": "Swapping physical lenses takes a few seconds and fills more desk space",
+      "buy_if": "You want the most versatile 3-lens HDMI soldering microscope on Amazon",
+      "skip_if": "You only glance at coins once in a while — grab Plugable or DM9",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B02pTrL85"
+    }
+  ]
+}

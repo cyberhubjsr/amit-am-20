@@ -1,0 +1,182 @@
+{
+  "channel": "homelab",
+  "voice": "en-US-BrianNeural",
+  "category_id": "26",
+  "render_mode": "hook_first",
+  "no_sfx": true,
+  "niche": "wire cable tracker underground locator",
+  "video_title": "Best 5 Underground Wire Trackers on Amazon | Klein ET450 vs Fluke vs NOYAFA",
+  "deals_url": "https://www.amazon.com/s?k=wire+cable+tracker+underground+locator&tag=homelabusa-20",
+  "products": [
+    {
+      "id": "product_5",
+      "rank": 5,
+      "asin": "B000FTADX0",
+      "name": "Fluke Networks Pro3000 Tone Generator and Probe Kit",
+      "short_name": "Fluke Pro3000 Kit",
+      "brand": "Fluke Networks",
+      "url": "https://www.amazon.com/dp/B000FTADX0",
+      "price": "$109.99",
+      "rating": "4.7",
+      "rating_count": "3,677",
+      "bought_past_month": "",
+      "est_commission": "$3.30",
+      "research_score": 91,
+      "badge": "PRO TONE PICK",
+      "key_specs": "4.7★ (3,677) | $109.99",
+      "specs": "",
+      "pros": [
+        "Trusted 4.7 stars across 3,677 telecom pros with SmartTone five-cadence audio",
+        "Clean alligator clips, RJ11 plug, and loud rugged probe speaker"
+      ],
+      "con": "Strictly for de-energized low-voltage wires — never clip onto live AC",
+      "buy_if": "You trace network, phone, or sprinkler cables indoors reliably",
+      "skip_if": "You need to trace live 120V breaker circuits in a panel",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B0dnJUbuE"
+    },
+    {
+      "id": "product_4",
+      "rank": 4,
+      "asin": "B01GDZLZOU",
+      "name": "KOLSOL F02 Underground Wire Locator and Cable Tracker with Earphone",
+      "short_name": "KOLSOL F02 Locator",
+      "brand": "KOLSOL",
+      "url": "https://www.amazon.com/dp/B01GDZLZOU",
+      "price": "$42.99",
+      "rating": "4.0",
+      "rating_count": "5,756",
+      "bought_past_month": "",
+      "est_commission": "$1.32",
+      "research_score": 89,
+      "badge": "BEST YARD VALUE",
+      "key_specs": "4.0★ (5,756) | $42.99",
+      "specs": "",
+      "pros": [
+        "Under $43 with headphones included to trace 1,000 ft up to 3 ft deep",
+        "Massive 5,756 buyer reviews for locating pet fences and sprinkler breaks"
+      ],
+      "con": "4.0 stars reflects picky depth limits in wet clay and zero live-AC safety",
+      "buy_if": "You want the cheapest underground dog-fence or irrigation break finder",
+      "skip_if": "You work on live home electrical panels or commercial runs",
+      "image_order": [
+        "img_01.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B09AdZ9iT"
+    },
+    {
+      "id": "product_3",
+      "rank": 3,
+      "asin": "B083Z7V7C2",
+      "name": "Tempo Communications 701K-G Professional Tone Generator and Probe Kit",
+      "short_name": "Tempo 701K-G Kit",
+      "brand": "Tempo",
+      "url": "https://www.amazon.com/dp/B083Z7V7C2",
+      "price": "$79.90",
+      "rating": "4.6",
+      "rating_count": "509",
+      "bought_past_month": "",
+      "est_commission": "$2.97",
+      "research_score": 92,
+      "badge": "PRO LOW-VOLTAGE",
+      "key_specs": "4.6★ (509) | $79.90",
+      "specs": "",
+      "pros": [
+        "4.6 stars across 509 buyers with water-resistant speaker and dual LEDs",
+        "Assembled in USA with strong strain-relief clips and carry pouch at $79.90"
+      ],
+      "con": "Built strictly for unpowered telecom and low-voltage runs, not deep earth",
+      "buy_if": "You want Tempo durability below Fluke pricing for low-voltage wiring",
+      "skip_if": "You need buried yard-line depth detection or live AC tracing",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_06.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "short_url": "https://link.amazon/B08cWnMBI"
+    },
+    {
+      "id": "product_2",
+      "rank": 2,
+      "asin": "B08CKFKX7N",
+      "name": "NOYAFA NF-826 Underground Cable and Wall Pipe Wire Locator",
+      "short_name": "NOYAFA NF-826",
+      "brand": "NOYAFA",
+      "url": "https://www.amazon.com/dp/B08CKFKX7N",
+      "price": "$121.59",
+      "rating": "4.1",
+      "rating_count": "1,424",
+      "bought_past_month": "",
+      "est_commission": "$3.65",
+      "research_score": 93,
+      "badge": "DEEP BURIED PICK",
+      "key_specs": "4.1★ (1,424) | $121.59",
+      "specs": "",
+      "pros": [
+        "Traces energized or dead buried cables up to 4 ft deep with built-in NCV",
+        "Rechargeable 1400mAh USB-C battery saves replacing AA cells constantly"
+      ],
+      "con": "4.1 stars across 1,424 reviews — steeper learning curve on dense conduit",
+      "buy_if": "You want versatile underground and wall-wire tracing near $122",
+      "skip_if": "You demand Klein US safety heritage for live breaker panels",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B01zFHL3S"
+    },
+    {
+      "id": "product_1",
+      "rank": 1,
+      "asin": "B09XG38XLP",
+      "name": "Klein Tools ET450 Advanced Circuit Breaker Finder and Wire Tracer Kit",
+      "short_name": "Klein Tools ET450",
+      "brand": "Klein Tools",
+      "url": "https://www.amazon.com/dp/B09XG38XLP",
+      "price": "$285.46",
+      "rating": "4.7",
+      "rating_count": "1,590",
+      "bought_past_month": "",
+      "est_commission": "$6.57",
+      "research_score": 97,
+      "badge": "BEST OVERALL",
+      "key_specs": "4.7★ (1,590) | $285.46",
+      "specs": "",
+      "pros": [
+        "Traces live or dead wires up to 480V AC/DC through drywall and soil",
+        "Top 4.7 stars across 1,590 electricians with 8 sensitivity levels and case"
+      ],
+      "con": "Highest price at $285.46 — overkill if you only fix one dog fence wire",
+      "buy_if": "You want one pro kit that safely finds breakers, pipes, and buried lines",
+      "skip_if": "You just need a sub-$50 pet-fence tracer — grab KOLSOL F02",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B02VOGLjj"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "channel": "wisebuyer",
+  "voice": "en-US-ChristopherNeural",
+  "category_id": "26",
+  "render_mode": "hook_first",
+  "no_sfx": true,
+  "niche": "cordless mini chainsaw 6 inch",
+  "video_title": "Best 5 Cordless Mini Chainsaws on Amazon | Milwaukee M12 vs DEWALT vs WORX",
+  "deals_url": "https://www.amazon.com/s?k=cordless+mini+chainsaw+6+inch&tag=wisebuyerpick-20",
+  "products": [
+    {
+      "id": "product_5",
+      "rank": 5,
+      "asin": "B0BNQBJZGS",
+      "name": "Saker Mini Chainsaw 6-Inch Cordless Electric Chainsaw Kit",
+      "short_name": "Saker 6-Inch Kit",
+      "brand": "Saker",
+      "url": "https://www.amazon.com/dp/B0BNQBJZGS",
+      "price": "$59.99",
+      "rating": "4.5",
+      "rating_count": "4,840",
+      "bought_past_month": "",
+      "est_commission": "$1.80",
+      "research_score": 86,
+      "badge": "BUDGET KIT",
+      "key_specs": "4.5★ (4,840) | $59.99",
+      "specs": "",
+      "pros": [
+        "Includes two 20V packs, charger, gloves, goggles, and hard case under $60",
+        "4.5 stars across 4,840 buyers for quick backyard limb cleanup"
+      ],
+      "con": "Requires manual bar-oil drops and slower cutting on thick hardwood logs",
+      "buy_if": "You want a ready-to-cut starter kit for light branches under $60",
+      "skip_if": "You prune dense oak limbs daily or already own pro tool batteries",
+      "image_order": [
+        "img_01.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_02.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B00di1rUO"
+    },
+    {
+      "id": "product_4",
+      "rank": 4,
+      "asin": "B0C7HNSJ4R",
+      "name": "CRAFTSMAN V20 Mini Cordless 6-Inch Pruning Chainsaw",
+      "short_name": "CRAFTSMAN V20 6-Inch",
+      "brand": "CRAFTSMAN",
+      "url": "https://www.amazon.com/dp/B0C7HNSJ4R",
+      "price": "$89.00",
+      "rating": "4.6",
+      "rating_count": "381",
+      "bought_past_month": "",
+      "est_commission": "$2.67",
+      "research_score": 89,
+      "badge": "DIY VALUE",
+      "key_specs": "4.6★ (381) | $89.00",
+      "specs": "",
+      "pros": [
+        "Oil-free design with tool-free belt-lock chain tensioning on V20 packs",
+        "4.6 stars across 381 owners and 14 percent lighter than prior loppers"
+      ],
+      "con": "Small 6-inch bar tops out around 4-inch limbs and skips pro auto-oiling",
+      "buy_if": "You already run CRAFTSMAN V20 batteries for weekend yard trimming",
+      "skip_if": "You cut thick firewood logs or want built-in automatic chain oiling",
+      "image_order": [
+        "img_01.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_02.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B03k8h7ji"
+    },
+    {
+      "id": "product_3",
+      "rank": 3,
+      "asin": "B094NVGDZH",
+      "name": "WORX WG324 20V Power Share 5-Inch Cordless Pruning Saw",
+      "short_name": "WORX WG324 20V",
+      "brand": "WORX",
+      "url": "https://www.amazon.com/dp/B094NVGDZH",
+      "price": "$119.99",
+      "rating": "4.6",
+      "rating_count": "1,055",
+      "bought_past_month": "",
+      "est_commission": "$3.60",
+      "research_score": 91,
+      "badge": "BEST HOME KIT",
+      "key_specs": "4.6★ (1,055) | $119.99",
+      "specs": "",
+      "pros": [
+        "Balanced 3.9-lb body with offset guard and full 20V Power Share kit",
+        "4.6 stars across 1,055 homeowners cutting up to 100 limbs per charge"
+      ],
+      "con": "Shorter 5-inch bar feels tight when tackling heavy storm-fallen branches",
+      "buy_if": "You want a safe, lightweight all-in-one pruning saw for family yards",
+      "skip_if": "You need an 8-inch bar or faster brushless torque on oak",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "short_url": "https://link.amazon/B01GovO0M"
+    },
+    {
+      "id": "product_2",
+      "rank": 2,
+      "asin": "B0C2R4H6YK",
+      "name": "DEWALT 20V MAX 8-Inch Brushless Cordless Pruning Chainsaw DCCS623B",
+      "short_name": "DEWALT 20V DCCS623B",
+      "brand": "DEWALT",
+      "url": "https://www.amazon.com/dp/B0C2R4H6YK",
+      "price": "$139.99",
+      "rating": "4.5",
+      "rating_count": "1,175",
+      "bought_past_month": "",
+      "est_commission": "$4.20",
+      "research_score": 94,
+      "badge": "HEAVY LIMB PICK",
+      "key_specs": "4.5★ (1,175) | $139.99",
+      "specs": "",
+      "pros": [
+        "Full 8-inch brushless bar slices thicker storm branches with auto-oiling",
+        "4.5 stars across 1,175 reviews right inside the DEWALT 20V MAX lineup"
+      ],
+      "con": "Tool-only listing omits battery and feels slightly heavier overhead",
+      "buy_if": "You own DEWALT 20V batteries and tackle thicker 6-to-8-inch limbs",
+      "skip_if": "You want an ultra-light kit that ships with a battery and charger",
+      "image_order": [
+        "img_01.jpg",
+        "img_06.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "short_url": "https://link.amazon/B03cKu7zc"
+    },
+    {
+      "id": "product_1",
+      "rank": 1,
+      "asin": "B08CS12N6H",
+      "name": "Milwaukee M12 FUEL HATCHET 6-Inch Brushless Pruning Saw 2527-20",
+      "short_name": "Milwaukee M12 HATCHET",
+      "brand": "Milwaukee",
+      "url": "https://www.amazon.com/dp/B08CS12N6H",
+      "price": "$150.14",
+      "rating": "4.6",
+      "rating_count": "633",
+      "bought_past_month": "",
+      "est_commission": "$5.37",
+      "research_score": 97,
+      "badge": "BEST OVERALL",
+      "key_specs": "4.6★ (633) | $150.14",
+      "specs": "",
+      "pros": [
+        "Brushless M12 FUEL torque with steel bucking spikes and translucent auto-oiler",
+        "4.6 stars across 633 tradespeople at just $150.14 bare tool"
+      ],
+      "con": "Battery sold separately and M12 packs drain quickly under heavy nonstop cuts",
+      "buy_if": "You want the sharpest one-handed pro pruning saw on Amazon",
+      "skip_if": "You need a battery-included budget kit under $100",
+      "image_order": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg"
+      ],
+      "short_url": "https://link.amazon/B09zonqBj"
+    }
+  ]
+}

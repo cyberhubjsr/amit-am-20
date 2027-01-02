@@ -1,0 +1,177 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Squinting at Tiny Solder Joints & PCB Traces",
+      "text": "Trying to inspect a hairline solder bridge or tiny resistor with a handheld loupe kills your neck fast. Modern digital soldering microscopes put razor-sharp magnification right on an LCD or HDMI monitor. We ranked five proven models from forty bucks to one-eighty—let's pick smart."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 Plugable USB 250x Digital Microscope",
+      "text": "Number five is the Plugable USB Digital Microscope near forty bucks, earning four-point-two stars across nearly sixty-six hundred buyers. That huge track record makes it the easiest low-cost magnifier for hobby desks and students. A clever hybrid cable switches cleanly between USB-A and USB-C laptops, MacBooks, or Android devices with zero extra dongles. Its flexible gooseneck arm bends cleanly over coins, circuit boards, plant leaves, or fabric weaves while built-in white LEDs banish shadows automatically. It stores flat inside a tiny desk drawer in seconds too. Now here's the honest trade-off for electronics techs. Plugable relies on a two-megapixel USB-Two sensor with no built-in LCD display and slight computer preview lag. For soldering hot surface-mount chips live under a magnifying lens, you'll want direct screen output instead. Buy Plugable for casual USB inspection under forty bucks. Skip it for real-time PCB repair. Mac, Windows, and ChromeOS recognize Plugable instantly with zero sketchy driver hunting.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "hybrid cable switches",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "flexible gooseneck arm",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "two-megapixel",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "coins, circuit boards",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "casual USB inspection",
+          "media": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 Dcorn 7-Inch LCD Soldering Microscope",
+      "text": "Number four is the Dcorn Seven-Inch LCD Digital Microscope near seventy bucks, carrying four-point-four stars across over twelve hundred seventy reviewers. Stepping up adds the two features hobbyists miss most on cheap USB wands: a bright built-in screen and a sturdy metal stand. Dual flexible side lights angle around shiny metallic solder joints to kill distracting glare immediately, while the wired remote snaps sharp photos without vibrating the lens barrel. It also tilts smoothly to reduce neck strain and hooks into a laptop when you want a bigger reference view. On coins, watches, and through-hole hobby boards, crisp ten-eighty-P imaging performs far above its modest price. What holds it back? Working distance under the lens gets tight when maneuvering hot-air stations or tall capacitors, and it skips standalone HDMI output. Buy Dcorn for straightforward LCD bench viewing near seventy bucks. Skip it for deep micro-soldering clearance. A crisp focus wheel turns smoothly with one thumb so switching board heights feels effortless.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "dual flexible side lights",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "tilts smoothly",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "hooks into a laptop",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "wired remote snaps",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 TOMLOV DM9 7-Inch Digital Microscope",
+      "text": "Number three is the TOMLOV DM-Nine Seven-Inch Digital Microscope near seventy bucks, backed by four-point-four stars across over forty-one hundred verified owners. Few repair scopes under one hundred dollars match TOMLOV's track record. Watch its crisp live bench footage here—smooth ten-eighty-P optics reveal clean solder pads, tiny insects, and stamped coin errors with zero lag on the sharp rotatable screen. Eleven adjustable LEDs plus dual side gooseneck lamps light deep shadow pockets cleanly, while a solid aluminum base survives hot soldering splatter effortlessly. TOMLOV even drops a sixteen-gigabyte SD card inside the box so you record teardown videos straight away. Honest catch? Resolution caps at ten-eighty-P rather than true four-K, so ultra-tiny phone board traces won't match Elikliv or Andonstar. Still, at seventy bucks, buy TOMLOV DM-Nine for proven everyday value. Skip it if you demand four-K HDMI monitors. That sturdy metal column stops annoying screen wobble every time your hands touch the desk.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch its crisp live",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "sharp rotatable screen",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "dual side gooseneck lamps",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "sixteen-gigabyte SD card",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "everyday value",
+          "media": "img_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 Elikliv EM4K 4K HDMI Microscope",
+      "text": "Number two is the Elikliv EM-Four-K Digital Soldering Microscope near one-fifty-two, holding four-point-four stars across over two hundred buyers. Jump here when color accuracy and razor-sharp four-K clarity matter on dense modern circuit boards. Look at this Sony sensor demo—true four-K video renders crisp gold traces and micro-solder fillets effortlessly on the vibrant eight-inch IPS display without washed-out viewing angles. Tri-screen output pushes live feeds across HDMI monitors and PC software simultaneously, making repair tutorials or team troubleshooting dead simple. Elikliv even includes a smoke-resistant UV lens protector and built-in battery so flux fumes won't cloud optics after ten projects. Two drawbacks to note honestly. Only two hundred eight Amazon reviews live on this listing so far, and it costs over twice TOMLOV DM-Nine. Buy Elikliv EM-Four-K for crisp four-K IPS beauty under one-sixty. Skip it if huge community proof matters most. Its built-in battery also lets you inspect boards cleanly away from crowded wall outlets.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Look at this Sony sensor",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "vibrant eight-inch IPS",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Tri-screen output",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "dense modern circuit boards",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "flux fumes won't cloud",
+          "media": "img_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 Andonstar AD246S-M 3-Lens HDMI",
+      "text": "Number one is the Andonstar AD-Two-Four-Six-S-M Three-Lens HDMI Microscope near one-eighty, earning four-point-six stars across thirteen hundred fifty serious makers and techs. Check out this live dual-screen HDMI feed right here—zero stutter while probing surface-mount pins directly under the lens. What crowns Andonstar first overall is its clever three-lens system. Lens L gives generous long working clearance for soldering irons, Lens A captures full silver dollars and macro textures cleanly, and Lens D dives deep into microscope slides. That replaces two separate bench scopes effortlessly. A rugged metal boom arm, thirty-two-gigabyte memory card, and infrared remote ship inside the box too. The honest downside? Swapping physical lenses takes a few extra seconds and requires more permanent desk height. Still, for unbeatable versatility, crisp twenty-one-sixty-P HDMI output, and rock-solid reliability, Andonstar takes first place. Pro makers love how reliably it films smooth repair clips without burning an extra webcam.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Check out this live",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "three-lens system",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "HDMI output",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "rugged metal boom arm",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "takes first place",
+          "media": "img_03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick recap before ordering. Remember: HDMI output beats USB previews whenever you solder live. Grab Plugable near forty bucks for simple laptop inspection. Pick Dcorn for a starter standalone screen. Choose TOMLOV DM-Nine around seventy dollars for unbeatable proven value. Step up to Elikliv EM-Four-K for sharp eight-inch IPS color. And buy Andonstar AD-Two-Four-Six-S-M for three-lens pro versatility and smooth HDMI output. All links and today's best deals sit below—subscribe for honest bench gear reviews. Tell us in the comments whether you use yours for soldering boards, coin grading, or hobby repair."
+    }
+  ]
+}

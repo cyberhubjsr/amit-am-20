@@ -1,0 +1,181 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "title": "Hook — Stop Guessing Hot Breakers, Leaks & Misfires Blindly",
+      "text": "Tracking down an overheating breaker, hidden roof leak, or dead engine cylinder with your bare hand wastes hours—and risks burns. Thermal imaging cameras expose invisible heat faults instantly. We ranked five top models on Amazon from one-sixty bucks to three-fifty—let's pick smart."
+    },
+    {
+      "id": "product_5",
+      "type": "product",
+      "product_id": "product_5",
+      "title": "#5 MILESEEY TR10 Thermal Camera",
+      "text": "Number five is the MILESEEY TR-Ten Handheld Thermal Imaging Camera near one-sixty, earning four-point-five stars across five hundred twenty owners. For homeowners and weekend mechanics tired of guessing where winter drafts leak, TR-Ten delivers serious clarity without pro sticker shock. Watch MILESEEY's field clip—a smooth twenty-five-hertz refresh rate eliminates laggy panning while super-resolution boosts live imagery up to two-forty by two-forty pixels on a bright two-point-eight-inch screen. Eight color palettes spot cold wall voids, radiant floor tubes, and dragging brake calipers cleanly from minus four up to one thousand twenty-two degrees. A hefty thirty-two-hundred milliamp-hour battery stretches eight full hours per charge too. The honest trade-off? TR-Ten skips visible-light camera MSX blending and lacks wireless cloud apps. Buy MILESEEY TR-Ten for sharp starter home and shop scans under one-sixty. Skip it if you want crisp edge-blended labels for client reports. You spot cold rim joists around drafty basement sills inside thirty seconds flat.",
+      "visual_cues": [
+        {
+          "match": "Number five is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch MILESEEY's field clip",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "cold wall voids",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "two-forty by two-forty",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "eight full hours",
+          "media": "img_06.jpg"
+        },
+        {
+          "match": "dragging brake calipers",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_4",
+      "type": "product",
+      "product_id": "product_4",
+      "title": "#4 KAIWEETS KTI-W02 Dual-Light Thermal",
+      "text": "Number four is the KAIWEETS KTI-W-Zero-Two near two hundred bucks, holding four-point-three stars on a newer listing with thirty-four reviews so far. On raw spec sheet value, KAIWEETS packs heavy features under two hundred. Look at this official drop test—two-meter durability, Type-C charging, and a crisp two-fifty-six by one-ninety-two IR sensor combine with four display modes including picture-in-picture and dual-light fusion. Six color palettes highlight faulty fuses fast, while a handy built-in non-contact voltage detector alerts electricians before touching live panels. Even better, onboard memory stores over one hundred twenty thousand snapshots alongside PC analysis software and a sixteen-hour rated battery. Here's why it sits fourth. With just thirty-four owner ratings today, long-term reliability proof trails Klein, TOPDON, and FLIR dramatically. Buy KAIWEETS if high pixel specs and NCV detection under two hundred excite you. Skip it if you want proven multi-year reviews. That makes checking hot relays inside tight fuse boxes much safer before grabbing tools.",
+      "visual_cues": [
+        {
+          "match": "Number four is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Look at this official",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "six color palettes",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "four display modes",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "sixteen-hour rated",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "PC analysis software",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_3",
+      "type": "product",
+      "product_id": "product_3",
+      "title": "#3 Klein Tools TI250 Thermal Imager",
+      "text": "Number three is the Klein Tools TI-Two-Fifty Rechargeable Thermal Imager near two-fifty, backed by four-point-four stars across over nine hundred forty reviewers. Tradespeople trust Klein's orange rubberized housing because real jobsites chew fragile plastic gadgets up quickly. Watch TI-Two-Fifty in action right inside electrical panels—compact grip ergonomics slip straight into tool bags alongside multimeters, capturing temperatures from minus four to seven-fifty-two degrees with instant high-and-low hot-spot alarms. Three clean color palettes keep reading breaker loads intuitive in bright basements, and micro-SD storage offloads images rapidly to your laptop. No finicky subscription apps stand in your way. What's the honest downside? At nineteen thousand two hundred pixels, pure thermal sharpness looks noticeably blockier than TOPDON's super-resolution screen for roughly thirty bucks more. Buy Klein TI-Two-Fifty for rugged jobsite heritage and fast breaker checks. Skip it for maximum pixel detail. You also avoid delicate flip lenses breaking inside stuffed electrician tool pouches.",
+      "visual_cues": [
+        {
+          "match": "Number three is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch TI-Two-Fifty",
+          "media": "vid_01.mp4"
+        },
+        {
+          "match": "electrical panels",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "tool bags alongside",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "high-and-low hot-spot",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "fast breaker checks",
+          "media": "img_05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_2",
+      "type": "product",
+      "product_id": "product_2",
+      "title": "#2 TOPDON TC004 256x192 TISR",
+      "text": "Number two is the TOPDON TC-Zero-Zero-Four Handheld Thermal Camera near two-seventy-nine, earning an impressive four-point-six stars across nearly nine hundred real owners. That makes TOPDON the highest-rated camera in this entire lineup. Its secret is resolution per dollar. A sharp two-fifty-six by one-ninety-two infrared core upscales cleanly via TISR to five-twelve by three-eighty-four effective clarity across a large three-point-five-inch display. Hot coolant hoses, loose lugs, and buried moisture stand out razor crisp compared to cramped entry screens. You also get eight-and-a-half hours of battery life on a five-thousand milliamp-hour pack, fast eighteen-watt USB-C charging, Wi-Fi image transfer, and clean PC reporting tools for 2D or 3D inspection charts. The only reason it lands second? Its pistol grip fills bulky pockets more than FLIR's sleek compact unit. Buy TOPDON TC-Zero-Zero-Four for unbeatable thermal sharpness per dollar. Skip it if pocketability rules everything. Inspectors saving hundreds of shots appreciate how cleanly TOPDON organizes folders by job.",
+      "visual_cues": [
+        {
+          "match": "Number two is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "three-point-five-inch display",
+          "media": "img_03.jpg"
+        },
+        {
+          "match": "effective clarity",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "fast eighteen-watt",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "Wi-Fi image transfer",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "PC reporting tools",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product_1",
+      "type": "product",
+      "product_id": "product_1",
+      "title": "#1 FLIR C5 Compact Wi-Fi MSX",
+      "text": "Number one is the FLIR C-Five Compact Thermal Camera near three-fifty, carrying over one thousand sixty reviews across home inspectors, HVAC pros, and mechanics nationwide. Watch FLIR's official demo—pocket-sized portability changes how often you actually grab a thermal camera instead of leaving it buried inside the truck. Drop it straight into jeans alongside your phone with IP-fifty-four dust protection and a six-foot drop rating. FLIR's signature MSX dual-camera overlay stamps real physical edges like breaker labels and wire numbers right on top of heat signatures, making confusing blobs instantly readable. Built-in Wi-Fi syncs straight into FLIR Ignite cloud storage so you attach annotated inspection shots to customer estimates in under a minute. Honest catch? At three-fifty and four-point-two stars, its raw one-sixty by one-twenty IR sensor sits behind TOPDON's sharper gun. Still, for everyday pocket ergonomics, MSX readability, and pro client workflow, FLIR C-Five earns first place. Real photos stamped inside heat maps also help explain costly repairs clearly to homeowners.",
+      "visual_cues": [
+        {
+          "match": "Number one is",
+          "media": "img_01.jpg"
+        },
+        {
+          "match": "Watch FLIR's official demo",
+          "media": "vid_02.mp4"
+        },
+        {
+          "match": "pocket-sized portability",
+          "media": "img_02.jpg"
+        },
+        {
+          "match": "signature MSX",
+          "media": "img_04.jpg"
+        },
+        {
+          "match": "FLIR Ignite cloud",
+          "media": "img_05.jpg"
+        },
+        {
+          "match": "six-foot drop rating",
+          "media": "img_06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "title": "Quick Verdict",
+      "text": "Quick recap before ordering. Remember: shiny bare metal reflects false temperatures, so stick black electrical tape on polished pipes for accurate readings. Grab MILESEEY TR-Ten under one-sixty for crisp starter scans. Pick KAIWEETS near two hundred for raw specs and NCV detection. Choose Klein TI-Two-Fifty for rugged jobsite heritage. Grab TOPDON TC-Zero-Zero-Four for the sharpest pixels per dollar. And buy FLIR C-Five if pocketability, MSX labels, and instant cloud reports matter most. All links and today's best deals sit below—subscribe for honest tool tests. Drop a comment below telling us whether you're buying for home drafts, electrical, or auto repair."
+    }
+  ]
+}
